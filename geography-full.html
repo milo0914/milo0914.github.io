@@ -1,0 +1,1045 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>九年級地理全冊高效記憶版｜康軒第五冊 L1–L4 會考總複習</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#f4f6f3; --panel:#ffffff; --panel2:#eef3ee; --ink:#1c2b26; --ink2:#43564e;
+  --line:#cfdcd2; --teal:#0d6e63; --teal-soft:#dcefe9; --rust:#bc5227; --rust-soft:#fbe9dd;
+  --gold:#a97b12; --gold-soft:#f7ecd2; --blue:#2b5f8a; --blue-soft:#e0ecf5;
+  --good:#177245; --good-soft:#e2f3e8; --bad:#b3352b; --bad-soft:#fbe7e4;
+  --shadow:0 2px 10px rgba(20,50,40,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#101613; --panel:#182019; --panel2:#1e2a20; --ink:#e8efe9; --ink2:#b3c4b6;
+    --line:#33473a; --teal:#4cc2b0; --teal-soft:#173b34; --rust:#eda06f; --rust-soft:#40281a;
+    --gold:#e3bc55; --gold-soft:#3d3417; --blue:#84b6dd; --blue-soft:#1d3247;
+    --good:#6fd598; --good-soft:#173527; --bad:#f0937f; --bad-soft:#402019;
+    --shadow:0 2px 10px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.75;font-size:16px}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px 64px}
+h1,h2,h3{font-family:"Noto Serif TC","Noto Sans TC",serif;line-height:1.35}
+h1{font-size:clamp(1.7rem,5.5vw,2.6rem);margin:.2em 0 .3em;font-weight:900}
+h2{font-size:clamp(1.35rem,4vw,1.8rem);margin:0 0 .4em}
+h3{font-size:1.12rem;margin:0 0 .35em}
+p{margin:.4em 0}
+.small{font-size:.88rem;color:var(--ink2)}
+.hero{padding:28px 0 8px}
+.hero .scope{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--rust);border-radius:10px;padding:14px 18px;box-shadow:var(--shadow)}
+.hero .scope strong{color:var(--rust)}
+.lede{font-size:1.06rem;color:var(--ink2);max-width:46em}
+.master{background:var(--teal);color:#fff;border-radius:12px;padding:16px 20px;margin:18px 0 6px}
+.master .big{font-size:1.15rem;font-weight:900}
+.master p{color:#eafaf5}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+nav.toc a{display:inline-flex;align-items:center;min-height:2.25rem;padding:4px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}
+nav.toc a:hover{border-color:var(--teal);color:var(--teal)}
+section{margin-top:44px}
+.sec-head{border-bottom:3px solid var(--teal);padding-bottom:6px;margin-bottom:14px}
+.sec-head .kicker{color:var(--teal);font-weight:900;font-size:.85rem;letter-spacing:.12em}
+figure.diagram{margin:14px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--shadow)}
+figure.diagram svg{width:100%;height:auto;display:block}
+figure.diagram figcaption{font-size:.88rem;color:var(--ink2);margin-top:8px}
+.station{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:22px 0;box-shadow:var(--shadow)}
+.station .st-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;border-bottom:2px dashed var(--line);padding-bottom:10px;margin-bottom:12px}
+.station .st-no{background:var(--rust);color:#fff;font-weight:900;border-radius:8px;padding:2px 12px;font-size:.95rem}
+.station .st-where{color:var(--ink2);font-size:.9rem;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:12px 0}
+.mcard{background:var(--panel2);border-radius:10px;padding:14px 16px;border-top:5px solid var(--teal)}
+.mcard h3{color:var(--teal)}
+.mcard .story{font-size:.96rem}
+.mcard .vs{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:.92rem;margin:8px 0}
+.mcard .vs b{color:var(--rust)}
+.mcard .kou{background:var(--gold-soft);border-radius:8px;padding:8px 12px;font-weight:700;font-size:.95rem}
+.mcard .kou .kou-label{color:var(--gold);font-weight:900}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags .tag{font-size:.78rem;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--teal-soft);color:var(--teal)}
+table.cmp{width:100%;border-collapse:collapse;margin:12px 0;font-size:.94rem;background:var(--panel)}
+table.cmp caption{text-align:left;font-weight:900;padding:6px 2px;color:var(--teal)}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.cmp thead th{background:var(--teal-soft);color:var(--ink)}
+.tblwrap{overflow-x:auto}
+.chain-note{background:var(--blue-soft);border-radius:10px;padding:12px 16px;font-size:.95rem}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.flip{display:block;perspective:900px;background:none;border:none;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+.flip .flip-inner{display:block;position:relative;width:100%;min-height:235px;transform-style:preserve-3d;transition:transform .55s}
+.flip .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.flip .front{background:var(--panel)}
+.flip .back{background:var(--teal-soft);transform:rotateY(180deg)}
+.flip .lesson{align-self:flex-start;font-size:.75rem;font-weight:900;border-radius:999px;padding:1px 10px;background:var(--rust-soft);color:var(--rust)}
+.flip .q{font-weight:700;font-size:1rem}
+.flip .a{font-size:.95rem}
+.flip .hint{margin-top:auto;font-size:.78rem;color:var(--ink2)}
+.flip-on .flip-inner{transform:rotateY(180deg)}
+@media (prefers-color-scheme: dark){ figure.diagram{background:#edf1ea} figure.diagram figcaption{color:#43564e} }
+@media (prefers-reduced-motion: reduce){ .flip .flip-inner{transition:none} html{scroll-behavior:auto} }
+.quizbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.quizbox .qmeta{display:flex;flex-wrap:wrap;gap:8px;font-size:.82rem;font-weight:700}
+.quizbox .qmeta .pill{border-radius:999px;padding:2px 12px;background:var(--blue-soft);color:var(--blue)}
+.quizbox .qmeta .pill-lesson{background:var(--rust-soft);color:var(--rust)}
+.quizbox .stem{font-size:1.08rem;font-weight:700;margin:12px 0}
+.opts{display:grid;gap:10px}
+.opts .opt{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--panel2);border:2px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit;cursor:pointer;color:var(--ink);width:100%}
+.opts .opt .letter{font-weight:900;color:var(--teal);flex:none}
+.opts .opt:hover{border-color:var(--teal)}
+.opts .opt-right{border-color:var(--good);background:var(--good-soft)}
+.opts .opt-wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opts .opt:disabled{cursor:default;opacity:.92}
+.feedback{border-radius:10px;padding:12px 16px;margin-top:14px;font-size:.95rem;display:none}
+.fb-show{display:block}
+.fb-ok{background:var(--good-soft)}
+.fb-no{background:var(--bad-soft)}
+.feedback .verdict{font-weight:900}
+.progress{height:10px;background:var(--panel2);border-radius:99px;overflow:hidden;margin:10px 0}
+.progress .bar{height:100%;background:var(--teal);width:0%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--teal);color:#fff;border:none;border-radius:10px;padding:10px 22px;font:inherit;font-weight:900;cursor:pointer;min-height:2.75rem}
+.btn-sub{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.score-big{font-size:2rem;font-weight:900;color:var(--teal)}
+.actgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.act{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:var(--shadow)}
+.act .time{font-weight:900;color:var(--rust)}
+.why{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:10px;padding:14px 18px;margin:12px 0}
+.why .step{margin:6px 0}
+.why .arrow{color:var(--gold);font-weight:900}
+ul.checks{list-style:none;padding:0;margin:10px 0}
+ul.checks li{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}
+ul.checks li::before{content:"□ ";font-weight:900;color:var(--teal)}
+.phase{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
+.phase h3 .ph-total{color:var(--rust)}
+.phase .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.phase .col{background:var(--panel2);border-radius:10px;padding:12px 16px}
+.phase .col h4{margin:0 0 6px;font-size:1rem}
+.phase ul{margin:6px 0;padding-left:1.2em}
+.phase .min{font-weight:700;color:var(--teal)}
+.totalbar{background:var(--rust);color:#fff;border-radius:12px;padding:16px 20px;font-weight:700}
+.totalbar .grand{font-size:1.25rem;font-weight:900}
+.strat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
+.strat h3{color:var(--teal)}
+.strat .lbl{font-weight:900;color:var(--rust)}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:14px;color:var(--ink2);font-size:.88rem}
+.redline{background:var(--bad-soft);border-radius:10px;padding:12px 16px;font-size:.94rem}
+.inquiry{background:var(--gold-soft);border-radius:10px;padding:12px 16px;font-size:.95rem;margin:14px 0}
+.inquiry p{margin:.3em 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>九年級地理全冊高效記憶版</h1>
+  <p class="lede">康軒地理第五冊 L1–L4 總複習：把四課重組成一條「位置記憶路徑」——沿著六個站走一遍，自然、文化、產業、整合全部串起來。</p>
+  <div class="scope">
+    <p><strong>考試：</strong>116 年國中教育會考，2027 年 5 月 15 日（六）～16 日（日），<strong>社會科在 5 月 15 日第一天</strong>。</p>
+    <p><strong>本頁範圍：</strong>只做第五冊 L1 歐洲（一）、L2 歐洲（二）與俄羅斯、L3 北美洲、L4 中南美洲。<strong>L5 大洋洲、L6 兩極地區不在本頁範圍</strong>，請另排進度複習。</p>
+    <p><strong>提醒：</strong>會考地理涵蓋第一冊到第五冊，本頁是第五冊的總複習，跨冊對照在文末題型攻略與衝刺計畫中一併處理。</p>
+  </div>
+  <div class="master">
+    <p class="big">全冊一句話主線</p>
+    <p>自然條件決定產業，殖民與移民決定文化，區域組織決定競爭力。歐洲是最早走向區域整合的工商核心，俄羅斯幅員最大卻天寒地凍、靠能源出口；北美洲是移民塑造的發達經濟體，中南美洲是拉丁文化的初級產品出口大陸。</p>
+  </div>
+  <nav class="toc">
+    <a href="#chain">因果鏈・六站路徑</a>
+    <a href="#stations">六站組塊</a>
+    <a href="#master-tables">對照總表・陷阱表</a>
+    <a href="#flips">翻牌卡 20 張</a>
+    <a href="#quiz">測驗 40 題</a>
+    <a href="#coding">編碼活動</a>
+    <a href="#plan">會考衝刺計畫</a>
+    <a href="#strategy">題型攻略</a>
+  </nav>
+</header>
+
+<section id="chain">
+  <div class="sec-head"><span class="kicker">位置記憶法 ・ LOCI</span><h2>全冊因果鏈：六站位置記憶路徑</h2></div>
+  <p>把整冊想成一趟由西向東、再跨洋的旅程：從歐洲出發，經過歐盟總部，搭上橫貫俄羅斯的鐵路，飛越北美大平原，最後沿安地斯山南下。每到一站，站裡的知識就掛在那個地點上——回想時只要在腦中重走這條路，六站依序浮現。這條路徑本身就是<strong>位置記憶法</strong>：每個組塊標頭都標明「本站是第 N 站」，測驗前先在腦中走一遍路線，再開始作答。</p>
+  <figure class="diagram">
+    <svg viewBox="0 0 960 240" role="img" aria-label="六站因果鏈路徑圖：歐洲自然、歐洲人口產業、歐盟、俄羅斯、北美洲、中南美洲">
+      <path d="M70 150 C 220 60, 320 190, 470 110 S 760 60, 890 130" fill="none" stroke="#0d6e63" stroke-width="4" stroke-dasharray="10 7"/>
+      <circle cx="70" cy="150" r="26" fill="#bc5227"/><text x="70" y="157" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">1</text>
+      <circle cx="230" cy="105" r="26" fill="#bc5227"/><text x="230" y="112" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">2</text>
+      <circle cx="390" cy="150" r="26" fill="#bc5227"/><text x="390" y="157" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">3</text>
+      <circle cx="550" cy="100" r="26" fill="#bc5227"/><text x="550" y="107" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">4</text>
+      <circle cx="710" cy="145" r="26" fill="#bc5227"/><text x="710" y="152" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">5</text>
+      <circle cx="880" cy="125" r="26" fill="#bc5227"/><text x="880" y="132" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">6</text>
+      <text x="70" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">歐洲自然</text>
+      <text x="230" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">歐洲人口・產業</text>
+      <text x="390" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">歐盟整合</text>
+      <text x="550" y="47" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">俄羅斯</text>
+      <text x="710" y="200" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">北美洲</text>
+      <text x="880" y="180" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">中南美洲</text>
+      <text x="480" y="228" text-anchor="middle" font-size="13" fill="#43564e">因果方向：自然條件 → 產業型態 → 人口與文化 → 區域整合與競爭力</text>
+    </svg>
+    <figcaption>圖 1：六站位置記憶路徑。站與站之間是因果，不是並列：上一站的自然條件，決定下一站的產業與生活方式。</figcaption>
+  </figure>
+  <div class="chain-note">
+    <p><strong>走路徑的口訣：</strong>「海風暖流起歐洲，少子精緻四區分；布魯塞爾手牽手，西伯利亞油氣行；三縱移民矽谷亮，拉丁混血咖啡香。」六句對應六站，邊念邊在腦中走路。</p>
+  </div>
+</section>
+
+<section id="stations">
+  <div class="sec-head"><span class="kicker">組塊 ・ CHUNKS</span><h2>六站組塊：每一站都是一組因果</h2></div>
+  <p>每一站都用五種方法組織：先<strong>組塊</strong>成站、掛上<strong>位置</strong>（站號）、編成<strong>故事</strong>圖像、收成一句<strong>口訣</strong>、再用<strong>對照</strong>句釘住最容易混淆的差別，每一站另配一張共用的<strong>對比表</strong>。每個記憶點下方的標籤，是該站用到的五種方法總覽。</p>
+
+  <!-- STATION 1 -->
+  <article class="station" id="st1">
+    <div class="st-head"><span class="st-no">本站是第 1 站</span><h3>L1-1 歐洲的自然環境：破碎海岸＋西風暖流</h3><span class="st-where">位置記憶：站在歐亞大陸西北角的海邊，風從大西洋吹來</span></div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>記憶點 1-1：三面環海的破碎大陸</h3>
+        <p class="story">想像歐洲是一塊被海水咬得坑坑洞洞的餅乾：北、西、南三面環海，半島和島嶼一堆，海岸線曲折——每一道凹口都是一座港口，船可以直接開進內陸做生意。</p>
+        <p class="vs"><b>對照：</b>歐洲三面環海、海岸曲折 ↔ 內陸地區無港可用；破碎海岸是航運貿易的先天優勢。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>三面環海半島多，海岸曲折船好走。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 1 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 1-2：西風＋暖流，西歐冬天不冷</h3>
+        <p class="story">想像一台天然暖氣：盛行西風把大西洋的空氣往陸地吹，北大西洋暖流像一條熱水管沿著海岸流——兩台暖氣一起開，西歐溫暖溼潤、冬季不冷；愈往東離暖氣愈遠，大陸性愈強、溫差愈大。</p>
+        <p class="vs"><b>對照：</b>西歐溫帶海洋性（終年溫和多雨）↔ 東歐溫帶大陸性（冬冷夏熱、溫差大）。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>西風吹、暖流來，西歐冬天不穿棉；愈往東、溫差大。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 1 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 1-3：平原為主，北有峽灣、南有高山</h3>
+        <p class="story">想像在歐洲平原上散步：腳下幾乎全是平原；走到北邊斯堪地那維亞半島，看見冰河刻出的挪威峽灣像刀痕；走到南邊，撞上年輕又高峻的阿爾卑斯山。萊茵河、多瑙河在平原上負責水運與灌溉。</p>
+        <p class="vs"><b>對照：</b>挪威峽灣是冰蝕地形 ↔ 阿爾卑斯山是年輕褶曲山；一個是冰刻的、一個是擠出來的。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>北峽灣冰刻痕，南阿爾卑斯擠出山。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 1 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：歐洲氣候五型（第 1 站）</caption>
+      <thead><tr><th>氣候型</th><th>分布</th><th>關鍵線索</th></tr></thead>
+      <tbody>
+        <tr><td>溫帶海洋性</td><td>西歐</td><td>西風＋北大西洋暖流，溫暖溼潤、冬季不冷</td></tr>
+        <tr><td>地中海型</td><td>南歐</td><td>夏乾冬雨，發展地中海型農業</td></tr>
+        <tr><td>溫帶大陸性</td><td>東歐</td><td>愈往東大陸性愈強，溫差愈大</td></tr>
+        <tr><td>寒帶</td><td>北歐高緯</td><td>緯度高、冬季漫長</td></tr>
+        <tr><td>高地氣候</td><td>山區（阿爾卑斯山等）</td><td>地勢高，氣溫隨高度下降</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 300" role="img" aria-label="西風與北大西洋暖流造成西歐溫暖溼潤的因果圖">
+        <rect x="30" y="60" width="250" height="150" rx="12" fill="#e0ecf5"/>
+        <text x="155" y="105" text-anchor="middle" font-size="16" font-weight="900" fill="#2b5f8a">大西洋</text>
+        <text x="155" y="135" text-anchor="middle" font-size="13" fill="#2b5f8a">北大西洋暖流（熱水管）</text>
+        <text x="155" y="160" text-anchor="middle" font-size="13" fill="#2b5f8a">盛行西風（送風機）</text>
+        <path d="M285 110 L 430 110" stroke="#bc5227" stroke-width="5" marker-end="url(#arr1)"/>
+        <path d="M285 165 L 430 165" stroke="#2b5f8a" stroke-width="5" marker-end="url(#arr1)"/>
+        <defs><marker id="arr1" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#43564e"/></marker></defs>
+        <rect x="440" y="60" width="220" height="150" rx="12" fill="#dcefe9"/>
+        <text x="550" y="105" text-anchor="middle" font-size="16" font-weight="900" fill="#0d6e63">西歐</text>
+        <text x="550" y="135" text-anchor="middle" font-size="13" fill="#1c2b26">溫帶海洋性氣候</text>
+        <text x="550" y="160" text-anchor="middle" font-size="13" fill="#1c2b26">溫暖溼潤、冬季不冷</text>
+        <path d="M665 135 L 770 135" stroke="#43564e" stroke-width="5" marker-end="url(#arr1)"/>
+        <rect x="780" y="60" width="160" height="150" rx="12" fill="#f7ecd2"/>
+        <text x="860" y="105" text-anchor="middle" font-size="16" font-weight="900" fill="#a97b12">愈往東</text>
+        <text x="860" y="135" text-anchor="middle" font-size="13" fill="#1c2b26">大陸性愈強</text>
+        <text x="860" y="160" text-anchor="middle" font-size="13" fill="#1c2b26">年溫差愈大</text>
+        <text x="480" y="255" text-anchor="middle" font-size="13" fill="#43564e">成因鏈：暖流加熱空氣 → 西風把暖溼空氣送進陸地 → 西歐溫和；離海愈遠，海洋調節愈弱</text>
+      </svg>
+      <figcaption>圖 2：西歐溫暖溼潤的成因鏈。考「成因」題，答案永遠是這一對：盛行西風＋北大西洋暖流。</figcaption>
+    </figure>
+  </article>
+
+  <!-- STATION 2 -->
+  <article class="station" id="st2">
+    <div class="st-head"><span class="st-no">本站是第 2 站</span><h3>L1-2／1-3 歐洲的人口、產業與四區：少子精緻、四區分工</h3><span class="st-where">位置記憶：走進歐洲的城市與市集，四個方向四種招牌</span></div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>記憶點 2-1：少子化＋高齡化，人從東邊來補</h3>
+        <p class="story">想像一座歐洲城市：嬰兒車很少、銀髮族很多，平均壽命很長。工廠和農場缺工，於是打開東邊的門，引進東歐勞動力補上人力。這裡的老化來得很早——1950 年代前已進入高齡社會。</p>
+        <p class="vs"><b>對照：</b>歐洲是少子化、高齡化、人口成長停滯 ↔ 不是人口快速成長；缺工靠引進東歐勞動力，不是靠多生。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>少子又高齡，壽命長；缺工開東門，勞力來補上。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 2 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 2-2：精緻農業，都市旁邊養牛種菜</h3>
+        <p class="story">想像歐洲農夫像經營精品店：平原種麥類、玉米、馬鈴薯；都市周邊圍一圈酪農與園藝農業，新鮮牛奶和蔬菜直接進城；到了南歐，地中海型農業靠灌溉種出蔬果。</p>
+        <p class="vs"><b>對照：</b>都市周邊是酪農與園藝（易腐、要近市場）↔ 南歐地中海型農業是灌溉蔬果產區（夏乾、要灌溉）。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>城邊牛奶園藝鮮，南歐灌溉蔬果甜。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 2 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 2-3：四區四塊招牌</h3>
+        <p class="story">想像逛一座四個展廳的博覽會：西歐展廳是汽車、機械、化工、光學的工商科技核心；南歐展廳掛滿古蹟照片，靠文化觀光；北歐展廳寫著高福利、高賦稅，靠針葉林、礦產、漁業與地熱；東歐展廳是轉型中的工廠，憑高素質、低工資勞工做代工與汽車。</p>
+        <p class="vs"><b>對照：</b>西歐是工商科技核心 ↔ 東歐是新興工業區；南歐靠文化觀光 ↔ 北歐靠環境與社會福利。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>西工商、南觀光、北福利、東代工。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 2 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：歐洲的人口、農業與工業（1-2，第 2 站）</caption>
+      <thead><tr><th>面向</th><th>內容</th><th>關鍵線索</th></tr></thead>
+      <tbody>
+        <tr><td>人口</td><td>分布較平均，集中於溫帶平原與都市；出生率下降、死亡率低、平均壽命長</td><td>少子化、高齡化嚴重（1950 年代前已進入高齡社會）；勞動力不足，引進東歐勞動力</td></tr>
+        <tr><td>農業</td><td>精緻農業：麥類、玉米、馬鈴薯；都市周邊酪農與園藝農業</td><td>南歐地中海型農業是蔬果產區，仰賴灌溉</td></tr>
+        <tr><td>工業</td><td>西歐發展程度最高；南歐以義大利最好</td><td>產業結構以服務業與高科技為主</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：歐洲四區（第 2 站）</caption>
+      <thead><tr><th>分區</th><th>關鍵詞</th><th>代表內容</th></tr></thead>
+      <tbody>
+        <tr><td>西歐</td><td>工商科技核心</td><td>英、法、德、荷；德國汽車、機械、化工、光學；工業最發達</td></tr>
+        <tr><td>南歐</td><td>文化觀光</td><td>西班牙、葡萄牙扼直布羅陀海峽；義大利是南歐工業最發達；希臘是歐洲文明搖籃、奧運發源地</td></tr>
+        <tr><td>北歐</td><td>環境與社會福利</td><td>高緯、針葉林、礦產、峽灣；高福利、高賦稅；冰島地熱</td></tr>
+        <tr><td>東歐</td><td>轉型中的新興工業</td><td>計畫經濟轉自由市場經濟；高素質、低工資勞工；代工與汽車生產重鎮</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 300" role="img" aria-label="歐洲氣候五型與四區位置示意圖">
+        <rect x="60" y="40" width="380" height="220" rx="14" fill="#e0ecf5"/>
+        <text x="250" y="75" text-anchor="middle" font-size="15" font-weight="900" fill="#2b5f8a">北歐：寒帶・針葉林・峽灣</text>
+        <rect x="60" y="120" width="180" height="90" rx="10" fill="#dcefe9"/>
+        <text x="150" y="158" text-anchor="middle" font-size="14" font-weight="700" fill="#0d6e63">西歐</text>
+        <text x="150" y="182" text-anchor="middle" font-size="12" fill="#1c2b26">溫帶海洋性</text>
+        <rect x="250" y="120" width="190" height="90" rx="10" fill="#f7ecd2"/>
+        <text x="345" y="158" text-anchor="middle" font-size="14" font-weight="700" fill="#a97b12">東歐</text>
+        <text x="345" y="182" text-anchor="middle" font-size="12" fill="#1c2b26">溫帶大陸性</text>
+        <rect x="130" y="218" width="240" height="42" rx="10" fill="#fbe9dd"/>
+        <text x="250" y="245" text-anchor="middle" font-size="14" font-weight="700" fill="#bc5227">南歐：地中海型氣候（夏乾冬雨）</text>
+        <rect x="520" y="40" width="400" height="220" rx="14" fill="#ffffff" stroke="#cfdcd2"/>
+        <text x="720" y="75" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">四區招牌對照</text>
+        <text x="545" y="115" font-size="13.5" fill="#1c2b26">西歐＝工商科技核心（德國汽車、機械）</text>
+        <text x="545" y="150" font-size="13.5" fill="#1c2b26">南歐＝文化觀光（希臘文明搖籃）</text>
+        <text x="545" y="185" font-size="13.5" fill="#1c2b26">北歐＝環境與福利（高賦稅、高福利）</text>
+        <text x="545" y="220" font-size="13.5" fill="#1c2b26">東歐＝新興工業（代工、汽車）</text>
+        <text x="480" y="288" text-anchor="middle" font-size="13" fill="#43564e">左圖是氣候與分區的位置關係：先定位東西南北，再把氣候型與招牌掛上去</text>
+      </svg>
+      <figcaption>圖 3：歐洲氣候五型中的四個平面型與四區招牌。山區另有高地氣候，不占平面位置。</figcaption>
+    </figure>
+  </article>
+
+  <!-- STATION 3 -->
+  <article class="station" id="st3">
+    <div class="st-head"><span class="st-no">本站是第 3 站</span><h3>L2-1 歐盟：布魯塞爾的手牽手大市場</h3><span class="st-where">位置記憶：走進布魯塞爾的歐盟總部，門口插著十二星旗</span></div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>記憶點 3-1：三個數字先釘死：1993、布魯塞爾、27 國</h3>
+        <p class="story">想像歐盟總部大門上有三個大字牌：1993 年正式成立、總部在比利時布魯塞爾、現在有 27 個會員國——英國在 2020 年脫歐離場後，就是 27 國。</p>
+        <p class="vs"><b>對照：</b>英國已在 2020 年脫歐、不在歐盟內 ↔ 法、德等國仍是會員；也不是所有歐洲國家都在歐盟內。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>九三成立布魯塞爾，二十七國手牽手。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 3 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 3-2：三通一幣一免檢</h3>
+        <p class="story">想像你在歐盟境內旅行：人可以跨國工作、貨物免關稅自由流動、資金自由移動，錢包裡只有一種歐元，過邊境時靠申根協定免邊境檢查——像在一個超大國家裡移動。</p>
+        <p class="vs"><b>對照：</b>歐元是多數會員國的共同貨幣，但部分國家除外 ↔ 不要寫「全部會員國都用歐元」。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>人貨資金自由通，歐元在手、申根免檢。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 3 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 3-3：為什麼要整合？和平與競爭力</h3>
+        <p class="story">想像二戰後歐洲各國把武器放下、把市場打開：整合是為了促進和平、提升競爭力與影響力。歐盟是<strong>世界主要的區域經濟整合組織之一</strong>——但整合也有代價：會員國財政負擔、難民議題、疫情衝擊，都是它的挑戰。</p>
+        <p class="vs"><b>對照：</b>正確說法是「世界主要的區域經濟整合組織之一」↔ 陷阱說法是「世界最大」——看到「最大」先打問號。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>整合為和平、拚競爭；「之一」才對、「最大」是陷阱。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 3 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：歐盟的功能與挑戰（第 3 站）</caption>
+      <thead><tr><th>面向</th><th>內容</th><th>陷阱寫法（不要選）</th></tr></thead>
+      <tbody>
+        <tr><td>定位</td><td>世界主要的區域經濟整合組織之一</td><td>「世界最大」的區域經濟整合組織</td></tr>
+        <tr><td>流動</td><td>人員、貨物、資金自由流動；免關稅；可跨國工作</td><td>會員國之間仍設關稅壁壘</td></tr>
+        <tr><td>貨幣</td><td>共同貨幣歐元（多數會員國使用）</td><td>全部會員國都用歐元</td></tr>
+        <tr><td>邊境</td><td>申根協定免邊境檢查</td><td>英國仍在歐盟內（英國已於 2020 年脫歐）</td></tr>
+        <tr><td>挑戰</td><td>財政負擔、難民議題、疫情衝擊、英國脫歐</td><td>整合只有好處、沒有挑戰</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 280" role="img" aria-label="歐盟功能圖：自由流動、歐元、申根、免關稅">
+        <circle cx="480" cy="140" r="52" fill="#0d6e63"/>
+        <text x="480" y="135" text-anchor="middle" font-size="16" font-weight="900" fill="#ffffff">歐盟</text>
+        <text x="480" y="160" text-anchor="middle" font-size="12" fill="#ffffff">1993・27 國</text>
+        <rect x="60" y="30" width="230" height="70" rx="10" fill="#dcefe9"/><text x="175" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">人員自由流動</text><text x="175" y="84" text-anchor="middle" font-size="12" fill="#43564e">可跨國工作</text>
+        <rect x="60" y="180" width="230" height="70" rx="10" fill="#dcefe9"/><text x="175" y="210" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">貨物自由流動</text><text x="175" y="234" text-anchor="middle" font-size="12" fill="#43564e">會員國間免關稅</text>
+        <rect x="670" y="30" width="230" height="70" rx="10" fill="#f7ecd2"/><text x="785" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">共同貨幣：歐元</text><text x="785" y="84" text-anchor="middle" font-size="12" fill="#43564e">多數會員國使用</text>
+        <rect x="670" y="180" width="230" height="70" rx="10" fill="#f7ecd2"/><text x="785" y="210" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">申根協定</text><text x="785" y="234" text-anchor="middle" font-size="12" fill="#43564e">免邊境檢查</text>
+        <path d="M295 75 L 420 115" stroke="#43564e" stroke-width="3"/><path d="M295 210 L 420 165" stroke="#43564e" stroke-width="3"/>
+        <path d="M665 75 L 545 115" stroke="#43564e" stroke-width="3"/><path d="M665 210 L 545 165" stroke="#43564e" stroke-width="3"/>
+        <text x="480" y="272" text-anchor="middle" font-size="13" fill="#43564e">總部：比利時布魯塞爾｜目的：促進和平、提升競爭力與影響力｜資金同樣自由流動</text>
+      </svg>
+      <figcaption>圖 4：歐盟四大功能。答題時先想這張圖：人、貨、錢能自由走，再加歐元與申根。</figcaption>
+    </figure>
+  </article>
+
+  <!-- STATION 4 -->
+  <article class="station" id="st4">
+    <div class="st-head"><span class="st-no">本站是第 4 站</span><h3>L2-2／2-3 俄羅斯：最大的國家，最冷的考題</h3><span class="st-where">位置記憶：搭上橫貫西伯利亞的火車，由西向東一路看過去</span></div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>記憶點 4-1：面積最大，但多在北緯 50° 以北</h3>
+        <p class="story">想像世界地圖上最大的一塊拼圖就是俄羅斯，橫跨歐亞兩洲；但拼圖的大部分壓在北緯 50° 以北，寒帶與溫帶大陸性氣候當家，冬季漫長嚴寒，地上是針葉林與苔原。</p>
+        <p class="vs"><b>對照：</b>俄羅斯面積世界最大 ↔ 適合居住的範圍卻很有限；大不等於到處能住。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>面積第一橫歐亞，五十以北冷颼颼。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 4 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 4-2：地形五段由西向東，人卻擠在西邊</h3>
+        <p class="story">想像坐火車由西向東：先過東歐平原，翻過烏拉山，進入西伯利亞平原，再上中西伯利亞高原，最後是東西伯利亞山地。車窗外的人卻愈來愈少——人口與產業全集中在歐洲部分的莫斯科、聖彼得堡，西伯利亞地廣人稀，東西發展極不均衡。</p>
+        <p class="vs"><b>對照：</b>人口集中在歐洲部分（莫斯科、聖彼得堡）↔ 不是集中在西伯利亞；西伯利亞是地廣人稀。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>平原烏拉平原高原山地，五段向東；人住歐俄、西伯利亞空。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 4 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 4-3：靠油氣吃飯，港口一個不凍、一個在遠東</h3>
+        <p class="story">想像俄羅斯的經濟是一條大管線：石油、天然氣、木材等礦物原料沿管線輸出換外匯；工業區像車站一樣沿鐵路沿線分布，並以優惠政策吸引外資設廠。再想兩個港口：北邊的莫曼斯克在北極圈內卻是少數不凍港（北大西洋暖流幫它加熱），遠東的海參崴是太平洋邊的重要海港。</p>
+        <p class="vs"><b>對照：</b>莫曼斯克是北極圈少數不凍港（暖流影響）↔ 不是所有北極圈港口都不結冰；海參崴在遠東，不要和莫曼斯克混位置。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>油氣管線送出國，莫曼不凍、海參遠東。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 4 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：俄羅斯的東西兩半（涵蓋 2-2 與 2-3，第 4 站）</caption>
+      <thead><tr><th>面向</th><th>歐洲部分（西）</th><th>西伯利亞（東）</th></tr></thead>
+      <tbody>
+        <tr><td>地形起點</td><td>東歐平原、烏拉山以西</td><td>西伯利亞平原、中西伯利亞高原、東西伯利亞山地</td></tr>
+        <tr><td>人口與產業</td><td>集中：莫斯科、聖彼得堡為主要工業中心</td><td>地廣人稀，發展較落後</td></tr>
+        <tr><td>代表港口</td><td>莫曼斯克：北極圈少數不凍港（北大西洋暖流）</td><td>海參崴：遠東重要海港</td></tr>
+        <tr><td>經濟角色</td><td>工業與人口核心</td><td>礦物原料產地：石油、天然氣、木材，以管線輸出</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 280" role="img" aria-label="俄羅斯地形由西向東五段剖面圖">
+        <path d="M40 190 L 230 190 L 300 110 L 370 190 L 560 190 L 640 140 L 730 140 L 800 90 L 920 90" fill="none" stroke="#0d6e63" stroke-width="4"/>
+        <text x="130" y="220" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">東歐平原</text>
+        <text x="335" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">烏拉山</text>
+        <text x="465" y="220" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">西伯利亞平原</text>
+        <text x="685" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">中西伯利亞高原</text>
+        <text x="855" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">東西伯利亞山地</text>
+        <text x="130" y="160" text-anchor="middle" font-size="12.5" fill="#bc5227" font-weight="700">莫斯科・聖彼得堡（人多）</text>
+        <text x="700" y="185" text-anchor="middle" font-size="12.5" fill="#43564e">西伯利亞：地廣人稀</text>
+        <text x="480" y="262" text-anchor="middle" font-size="13" fill="#43564e">讀圖順序永遠由西向東：平原 → 烏拉山 → 平原 → 高原 → 山地；烏拉山是歐亞分界</text>
+      </svg>
+      <figcaption>圖 5：俄羅斯地形五段剖面。地圖判讀題最愛考順序，讀反就全錯。</figcaption>
+    </figure>
+    <div class="inquiry">
+      <p><strong>課末探究活動（補充，低頻）：歐洲有哪些國家致力於發展綠能？</strong></p>
+      <p>呼應 2-1／2-2 的能源議題，屬議題探究。會考極少直接命題，總複習時知道「歐洲推綠能與能源轉型」這一概念即可，不必背各國名單。</p>
+    </div>
+  </article>
+
+  <!-- STATION 5 -->
+  <article class="station" id="st5">
+    <div class="st-head"><span class="st-no">本站是第 5 站</span><h3>L3 北美洲：三縱列的骨架，移民寫的文化</h3><span class="st-where">位置記憶：飛機由西岸飛向東岸，窗外地形一格一格換</span></div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>記憶點 5-1：三縱列＋兩組「水之最」</h3>
+        <p class="story">想像北美洲是一張三欄表格：西欄是洛磯山脈等高山帶，中欄是大平原，東欄是古老低緩的阿帕拉契山脈。表格上方有一組冰河刻出的五大湖——世界最大淡水湖群，其中蘇必略湖是面積最大的淡水湖；中欄一條密西西比—密蘇里水系由北向南流，是北美最長的水系。</p>
+        <p class="vs"><b>對照：</b>五大湖是「湖群」最大 ↔ 蘇必略湖是「單一湖泊」面積最大；密西西比—密蘇里是「水系」最長，要連名帶姓一起寫。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>西高山、中平原、東高原；湖群五大、蘇必略單湖王。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 5 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 5-2：氣候看位置，農業看緯度</h3>
+        <p class="story">想像在美國地圖上貼標籤：主體是溫帶大陸性氣候；西部加州沿岸貼「地中海型」，南部貼「熱帶」，北部貼「寒帶」。農業帶跟著緯度排隊：中部玉米帶、北部春小麥、南部冬小麥（堪薩斯是冬小麥核心，積雪覆蓋下可越冬）、南部棉花帶、五大湖區乳酪帶、加州水果蔬菜。</p>
+        <p class="vs"><b>對照：</b>地中海型在西部加州沿岸 ↔ 絕對不是南部；北部春小麥 ↔ 南部冬小麥，南北不要寫反；美國東岸是副熱帶濕潤與溫帶大陸性，不是溫帶海洋性。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>加州地中海、南部熱帶、北部寒帶；春麥在北、冬麥在南，堪薩斯是冬麥心。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 5 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 5-3：移民造文化，新舊工業分東西</h3>
+        <p class="story">想像北美洲的人口是一班又一班靠岸的船：原住民印第安人與因紐特人本來就在，歐洲移民最早到，接著是非裔、拉丁裔、亞裔——文化多元的原因永遠是「移民」。語言以英語為主，加拿大魁北克另有法語區。再看產業：東北部是傳統工業區（底特律汽車），衰退原因是成本上升、競爭與產業轉型；西部加州矽谷是高科技產業群聚的地區；美、加、墨以 USMCA 整合市場，美國以名目 GDP 計是世界最大的經濟體。</p>
+        <p class="vs"><b>對照：</b>阿帕拉契產煤 ↔ 蘇必略湖區產鐵，兩種原料不要混；矽谷是地區／產業群聚 ↔ 不是一座城市；傳統工業衰退是成本與競爭 ↔ 不是「煤鐵用完了」。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>熔爐同化、沙拉碗共存；煤在阿帕、鐵在蘇必略。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 5 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：北美洲的自然環境（3-1，第 5 站）</caption>
+      <thead><tr><th>面向</th><th>內容</th><th>關鍵線索</th></tr></thead>
+      <tbody>
+        <tr><td>地形三縱列</td><td>西部高山帶（洛磯山脈、高原、火山地震帶）、中部大平原、東部高原山地（阿帕拉契山脈，古老低緩）</td><td>任何北美地圖題，先套這三欄</td></tr>
+        <tr><td>五大湖</td><td>冰河作用形成；世界最大淡水湖群；蘇必略湖是面積最大的淡水湖</td><td>「湖群最大」與「單一湖泊面積最大」不要混寫</td></tr>
+        <tr><td>河流</td><td>密西西比—密蘇里水系，流經大平原，航運與灌溉重要</td><td>北美最長的水系，要連名帶姓一起寫</td></tr>
+        <tr><td>氣候</td><td>以溫帶大陸性為主；東部為副熱帶濕潤與溫帶大陸性、西部加州沿岸為地中海型、南部為熱帶、北部為寒帶</td><td>美國東岸不是溫帶海洋性</td></tr>
+        <tr><td>中部平原</td><td>冬冷夏熱、溫差大</td><td>龍捲風多發</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：熔爐 vs 沙拉碗（3-2，第 5 站）</caption>
+      <thead><tr><th>文化模式</th><th>意涵</th><th>關鍵詞</th></tr></thead>
+      <tbody>
+        <tr><td>熔爐</td><td>各族群的文化熔合、同化成一種美國文化</td><td>同化</td></tr>
+        <tr><td>沙拉碗</td><td>各族群保持自身特色、並存共榮，像沙拉裡的食材各自分明</td><td>保持特色、共存</td></tr>
+        <tr><td>共同背景</td><td>文化多元的原因是移民：原住民（印第安人、因紐特人）加上歐、非、拉丁、亞裔移民潮</td><td>語言以英語為主，加拿大另有魁北克法語區；宗教以基督教為主</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：北美農業帶（3-3，第 5 站）</caption>
+      <thead><tr><th>農業帶</th><th>位置</th><th>記憶線索</th></tr></thead>
+      <tbody>
+        <tr><td>玉米帶</td><td>中部</td><td>大平原核心，商業性農業、機械化</td></tr>
+        <tr><td>小麥區（春小麥）</td><td>北部</td><td>冬季嚴寒，春天播種</td></tr>
+        <tr><td>小麥區（冬小麥）</td><td>南部，堪薩斯為核心</td><td>氣候較溫和，積雪覆蓋下可越冬</td></tr>
+        <tr><td>棉花帶</td><td>南部</td><td>氣候溫暖</td></tr>
+        <tr><td>乳酪帶</td><td>五大湖區</td><td>涼爽、近湖區</td></tr>
+        <tr><td>水果蔬菜</td><td>加州</td><td>地中海型氣候區</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：北美新舊工業（3-3，第 5 站）</caption>
+      <thead><tr><th>面向</th><th>東北部傳統工業區</th><th>西部高科技</th></tr></thead>
+      <tbody>
+        <tr><td>代表</td><td>底特律汽車工業</td><td>加州矽谷（地區／產業群聚）</td></tr>
+        <tr><td>原料條件</td><td>阿帕拉契煤、蘇必略湖區鐵、五大湖航運</td><td>人才與產業群聚，非靠礦產</td></tr>
+        <tr><td>現況</td><td>衰退：成本上升、競爭與產業轉型</td><td>資訊、航太等高科技領先</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 280" role="img" aria-label="北美洲地形三縱列剖面圖">
+        <rect x="40" y="70" width="270" height="130" rx="12" fill="#fbe9dd"/>
+        <text x="175" y="115" text-anchor="middle" font-size="15" font-weight="900" fill="#bc5227">西部高山帶</text>
+        <text x="175" y="142" text-anchor="middle" font-size="13" fill="#1c2b26">洛磯山脈、高原</text>
+        <text x="175" y="166" text-anchor="middle" font-size="13" fill="#1c2b26">火山、地震帶</text>
+        <rect x="345" y="70" width="270" height="130" rx="12" fill="#dcefe9"/>
+        <text x="480" y="115" text-anchor="middle" font-size="15" font-weight="900" fill="#0d6e63">中部大平原</text>
+        <text x="480" y="142" text-anchor="middle" font-size="13" fill="#1c2b26">冬冷夏熱、溫差大</text>
+        <text x="480" y="166" text-anchor="middle" font-size="13" fill="#1c2b26">龍捲風多發・農業帶</text>
+        <rect x="650" y="70" width="270" height="130" rx="12" fill="#e0ecf5"/>
+        <text x="785" y="115" text-anchor="middle" font-size="15" font-weight="900" fill="#2b5f8a">東部高原山地</text>
+        <text x="785" y="142" text-anchor="middle" font-size="13" fill="#1c2b26">阿帕拉契山脈</text>
+        <text x="785" y="166" text-anchor="middle" font-size="13" fill="#1c2b26">古老、低緩・產煤</text>
+        <text x="480" y="240" text-anchor="middle" font-size="13" fill="#43564e">五大湖在東北部（冰河作用形成）；密西西比—密蘇里水系貫穿中部大平原向南流</text>
+      </svg>
+      <figcaption>圖 6：北美地形三縱列。任何北美地圖題，先在腦中套這三欄再看選項。</figcaption>
+    </figure>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 300" role="img" aria-label="北美農業帶與氣候分布示意圖">
+        <rect x="60" y="35" width="400" height="230" rx="14" fill="#eef3ee" stroke="#cfdcd2"/>
+        <text x="260" y="65" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">北部：寒帶・春小麥</text>
+        <rect x="80" y="80" width="150" height="70" rx="8" fill="#dcefe9"/><text x="155" y="110" text-anchor="middle" font-size="13" font-weight="700" fill="#0d6e63">五大湖區</text><text x="155" y="132" text-anchor="middle" font-size="12" fill="#1c2b26">乳酪帶</text>
+        <rect x="245" y="80" width="195" height="70" rx="8" fill="#f7ecd2"/><text x="342" y="110" text-anchor="middle" font-size="13" font-weight="700" fill="#a97b12">中部：玉米帶</text><text x="342" y="132" text-anchor="middle" font-size="12" fill="#1c2b26">溫帶大陸性為主</text>
+        <rect x="80" y="165" width="150" height="80" rx="8" fill="#fbe9dd"/><text x="155" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#bc5227">加州沿岸</text><text x="155" y="220" text-anchor="middle" font-size="12" fill="#1c2b26">地中海型・水果蔬菜</text>
+        <rect x="245" y="165" width="195" height="80" rx="8" fill="#fbe9dd"/><text x="342" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#bc5227">南部：熱帶・冬小麥・棉花帶</text><text x="342" y="220" text-anchor="middle" font-size="12" fill="#1c2b26">堪薩斯是冬小麥核心</text>
+        <rect x="520" y="35" width="400" height="230" rx="14" fill="#ffffff" stroke="#cfdcd2"/>
+        <text x="720" y="70" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">三個必考陷阱</text>
+        <text x="545" y="112" font-size="13.5" fill="#1c2b26">1. 地中海型在西部加州沿岸，不在南部</text>
+        <text x="545" y="148" font-size="13.5" fill="#1c2b26">2. 美國東岸不是溫帶海洋性氣候</text>
+        <text x="545" y="184" font-size="13.5" fill="#1c2b26">3. 春小麥在北、冬小麥在南，不可寫反</text>
+        <text x="545" y="220" font-size="13.5" fill="#1c2b26">4. 中部大平原：冬冷夏熱、龍捲風多發</text>
+        <text x="480" y="288" text-anchor="middle" font-size="13" fill="#43564e">左圖由北向南讀：寒帶與春小麥 → 玉米帶 → 冬小麥與棉花帶；西岸另貼地中海型標籤</text>
+      </svg>
+      <figcaption>圖 7：北美農業帶與氣候標籤。緯度決定小麥冬春，位置決定氣候型。</figcaption>
+    </figure>
+  </article>
+
+  <!-- STATION 6 -->
+  <article class="station" id="st6">
+    <div class="st-head"><span class="st-no">本站是第 6 站</span><h3>L4 中南美洲：熱帶大地景，拉丁混血社會</h3><span class="st-where">位置記憶：沿安地斯山脊南下，左手是太平洋、右手是亞馬孫雨林</span></div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>記憶點 6-1：三大地景＋世界最乾的沙漠</h3>
+        <p class="story">想像南美洲是一幅三格漫畫：左格是南北縱貫的安地斯山——世界最長的山脈、年輕褶曲山，火山地震多，山上有人種梯田；中格是亞馬孫平原，鋪著世界最大的熱帶雨林（在南美洲巴西、秘魯一帶），亞馬孫河是流量最大的河流；右格與下格是巴西高原和潘帕斯草原。西岸還貼著一塊阿他加馬沙漠——世界最乾，成因是副熱帶高壓籠罩加上祕魯涼流影響。中美洲腰上有一條巴拿馬運河，連接太平洋與大西洋。</p>
+        <p class="vs"><b>對照：</b>亞馬孫河是「流量最大」↔ 不是「最長」；巴拿馬運河連太平洋與大西洋 ↔ 不是印度洋。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>安地斯最長山，亞馬孫流量王；阿他加馬乾到爆，高壓涼流聯手造。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 6 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 6-2：西班牙殖民、巴西例外，三大古文明各就各位</h3>
+        <p class="story">想像殖民地圖上兩種顏色：西班牙語區占了大部分，唯獨巴西是葡萄牙的顏色，所以巴西講葡萄牙語；全區宗教以天主教為主。原住民、歐洲白人、非洲黑人混血出麥士蒂索——它在許多國家占相當比例（尤以墨西哥、中美洲為多），但各國比例差異很大。古文明各有招牌：印加在安地斯山修梯田，馬雅在中美洲算曆法，阿茲特克在墨西哥。</p>
+        <p class="vs"><b>對照：</b>巴西講葡萄牙語 ↔ 其他中南美國家多講西班牙語；麥士蒂索是「許多國家占相當比例」↔ 不是「全區多數」。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>巴西葡語是例外；印加梯田、馬雅曆法、阿茲特克在墨西哥。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 6 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+      <div class="mcard">
+        <h3>記憶點 6-3：熱帶栽培＋礦產，雨林的代價</h3>
+        <p class="story">想像中南美洲的出口貨輪一艘艘出港：巴西咖啡（世界最大產國）、古巴蔗糖（以課本為準）、中美洲與厄瓜多的香蕉、阿根廷潘帕斯草原的牛肉與小麥；礦產有智利銅（世界最大產國）、委內瑞拉石油（探明蘊藏量世界第一，但產量低）、巴西鐵礦、秘魯銀礦。但單一作物出口受國際價格波動，雨林正被砍——毀林主因是開闢牧場養牛與種植大豆等農地，加上貧富差距大、人口集中於少數都市。</p>
+        <p class="vs"><b>對照：</b>委內瑞拉是「蘊藏量世界第一、產量低」↔ 不是最大產油國；毀林主因是牧場與大豆農地 ↔ 不是採礦；秘魯銀、巴西鐵不寫世界排名 ↔ 只有智利銅寫世界最大產國。</p>
+        <p class="kou"><span class="kou-label">口訣：</span>智利銅、委石油、巴西咖啡、阿根廷牛；毀林為牧場大豆，不是為採礦。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 6 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對照句</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：中南美洲的自然環境（4-1，第 6 站）</caption>
+      <thead><tr><th>地景／要素</th><th>位置</th><th>關鍵線索</th></tr></thead>
+      <tbody>
+        <tr><td>安地斯山脈</td><td>西部，南北縱貫</td><td>世界最長的山脈，年輕褶曲山，火山、地震多；高山上有梯田農業</td></tr>
+        <tr><td>亞馬孫平原</td><td>北部（南美洲巴西、秘魯一帶）</td><td>世界最大的熱帶雨林；亞馬孫河是流量最大的河流，生物多樣性高</td></tr>
+        <tr><td>巴西高原、潘帕斯草原</td><td>東部、南部</td><td>巴西高原礦產豐富；潘帕斯草原是溫帶草原、畜牧與小麥區</td></tr>
+        <tr><td>阿他加馬沙漠</td><td>秘魯、智利沿岸</td><td>世界最乾，成因是副熱帶高壓籠罩＋祕魯涼流（寒流）影響</td></tr>
+        <tr><td>巴拿馬運河</td><td>中美洲</td><td>連接太平洋與大西洋，縮短美洲東西岸航程，全球航運要道</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：三大古文明配對（4-2，第 6 站）</caption>
+      <thead><tr><th>古文明</th><th>分布</th><th>招牌</th></tr></thead>
+      <tbody>
+        <tr><td>馬雅</td><td>中美洲</td><td>曆法</td></tr>
+        <tr><td>阿茲特克</td><td>墨西哥</td><td>墨西哥的古文明，與馬雅分清楚</td></tr>
+        <tr><td>印加</td><td>安地斯山</td><td>梯田</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>本站對比表：中南美洲國家—產品配對（第 6 站）</caption>
+      <thead><tr><th>國家</th><th>代表產品</th><th>正確說法</th></tr></thead>
+      <tbody>
+        <tr><td>巴西</td><td>咖啡、鐵礦</td><td>咖啡是世界最大產國；鐵礦不寫世界排名</td></tr>
+        <tr><td>智利</td><td>銅</td><td>世界最大產國</td></tr>
+        <tr><td>委內瑞拉</td><td>石油</td><td>探明蘊藏量世界第一，但產量低</td></tr>
+        <tr><td>阿根廷</td><td>牛肉、小麥</td><td>潘帕斯草原畜牧與小麥，世界聞名</td></tr>
+        <tr><td>古巴</td><td>蔗糖</td><td>歷史課本例子，以課本為準</td></tr>
+        <tr><td>中美洲、厄瓜多</td><td>香蕉</td><td>香蕉也產於厄瓜多，不只中美洲</td></tr>
+        <tr><td>秘魯</td><td>銀礦</td><td>不寫世界排名</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 300" role="img" aria-label="南美洲三大地景示意圖">
+        <rect x="50" y="40" width="120" height="220" rx="12" fill="#fbe9dd"/>
+        <text x="110" y="130" text-anchor="middle" font-size="14" font-weight="900" fill="#bc5227">安地斯山</text>
+        <text x="110" y="155" text-anchor="middle" font-size="12" fill="#1c2b26">世界最長山脈</text>
+        <text x="110" y="177" text-anchor="middle" font-size="12" fill="#1c2b26">年輕褶曲山</text>
+        <text x="110" y="199" text-anchor="middle" font-size="12" fill="#1c2b26">火山・地震・梯田</text>
+        <rect x="190" y="40" width="330" height="130" rx="12" fill="#dcefe9"/>
+        <text x="355" y="85" text-anchor="middle" font-size="14" font-weight="900" fill="#0d6e63">亞馬孫平原（巴西、秘魯一帶）</text>
+        <text x="355" y="112" text-anchor="middle" font-size="12.5" fill="#1c2b26">世界最大熱帶雨林・生物多樣性高</text>
+        <text x="355" y="137" text-anchor="middle" font-size="12.5" fill="#1c2b26">亞馬孫河：流量最大的河流</text>
+        <rect x="190" y="185" width="330" height="75" rx="12" fill="#f7ecd2"/>
+        <text x="355" y="218" text-anchor="middle" font-size="14" font-weight="900" fill="#a97b12">阿他加馬沙漠（智利、秘魯沿岸）</text>
+        <text x="355" y="242" text-anchor="middle" font-size="12" fill="#1c2b26">世界最乾：副熱帶高壓＋祕魯涼流</text>
+        <rect x="540" y="40" width="180" height="130" rx="12" fill="#e0ecf5"/>
+        <text x="630" y="95" text-anchor="middle" font-size="14" font-weight="900" fill="#2b5f8a">巴西高原</text>
+        <text x="630" y="120" text-anchor="middle" font-size="12" fill="#1c2b26">熱帶莽原氣候</text>
+        <text x="630" y="142" text-anchor="middle" font-size="12" fill="#1c2b26">礦產豐富</text>
+        <rect x="540" y="185" width="180" height="75" rx="12" fill="#e0ecf5"/>
+        <text x="630" y="218" text-anchor="middle" font-size="14" font-weight="900" fill="#2b5f8a">潘帕斯草原</text>
+        <text x="630" y="242" text-anchor="middle" font-size="12" fill="#1c2b26">溫帶草原：牛肉、小麥</text>
+        <rect x="740" y="40" width="180" height="220" rx="12" fill="#ffffff" stroke="#cfdcd2"/>
+        <text x="830" y="75" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">氣候主體：熱帶</text>
+        <text x="830" y="110" text-anchor="middle" font-size="12.5" fill="#1c2b26">雨林（亞馬孫）</text>
+        <text x="830" y="140" text-anchor="middle" font-size="12.5" fill="#1c2b26">莽原（巴西高原）</text>
+        <text x="830" y="170" text-anchor="middle" font-size="12.5" fill="#1c2b26">沙漠（阿他加馬）</text>
+        <text x="830" y="200" text-anchor="middle" font-size="12.5" fill="#1c2b26">南部：溫帶氣候</text>
+        <text x="830" y="238" text-anchor="middle" font-size="12" fill="#43564e">巴拿馬運河在中美洲</text>
+        <text x="480" y="288" text-anchor="middle" font-size="13" fill="#43564e">讀圖順序：西岸山脈 → 中部平原與高原 → 南部草原；雨林位置寫「南美洲（巴西、秘魯一帶）」</text>
+      </svg>
+      <figcaption>圖 8：南美洲三大地景與氣候主體。地景題先定位安地斯山在西岸，其他地景依序向東、向南排。</figcaption>
+    </figure>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 260" role="img" aria-label="阿他加馬沙漠成因圖：副熱帶高壓與祕魯涼流">
+        <rect x="60" y="50" width="380" height="140" rx="12" fill="#e0ecf5"/>
+        <text x="250" y="90" text-anchor="middle" font-size="15" font-weight="900" fill="#2b5f8a">太平洋</text>
+        <text x="250" y="118" text-anchor="middle" font-size="13" fill="#1c2b26">祕魯涼流（寒流）沿岸北上</text>
+        <text x="250" y="144" text-anchor="middle" font-size="13" fill="#1c2b26">海水冷 → 空氣乾燥、不易降雨</text>
+        <path d="M445 120 L 545 120" stroke="#43564e" stroke-width="5" marker-end="url(#arr2)"/>
+        <defs><marker id="arr2" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#43564e"/></marker></defs>
+        <rect x="555" y="50" width="350" height="140" rx="12" fill="#f7ecd2"/>
+        <text x="730" y="90" text-anchor="middle" font-size="15" font-weight="900" fill="#a97b12">阿他加馬沙漠（世界最乾）</text>
+        <text x="730" y="118" text-anchor="middle" font-size="13" fill="#1c2b26">副熱帶高壓籠罩：下沉氣流、不降雨</text>
+        <text x="730" y="144" text-anchor="middle" font-size="13" fill="#1c2b26">兩因相加 → 空氣極度乾燥</text>
+        <text x="480" y="228" text-anchor="middle" font-size="13" fill="#43564e">成因永遠成對出現：副熱帶高壓 ＋ 祕魯涼流；只寫一個就不完整</text>
+      </svg>
+      <figcaption>圖 9：阿他加馬沙漠成因。與第 1 站的「西風＋暖流」一樣，都是成對的成因題。</figcaption>
+    </figure>
+    <div class="inquiry">
+      <p><strong>課末探究活動（補充，低頻）：開發亞馬孫雨林會引起哪些爭議？</strong></p>
+      <p>開發與保育的價值衝突議題。會考若出，多以素養題形式給圖表問開發的影響，不必背誦正反方名單，理解「經濟開發 vs 生態保育」的框架即可。但「雨林開發的原因與影響」本身是 4-3 重點，不可跳過；低頻的只是「爭議雙方名單」式細節。</p>
+    </div>
+  </article>
+</section>
+
+<section id="master-tables">
+  <div class="sec-head"><span class="kicker">考前總表 ・ MASTER TABLES</span><h2>全冊對照總表與易錯陷阱表：考前 5 分鐘看這一頁</h2></div>
+  <p>衝刺計畫與題型攻略裡提到的兩張表都在這裡：先用全冊對照總表把四課橫向對齊，再用易錯陷阱表逐條掃過最容易寫錯的說法。</p>
+  <div class="tblwrap">
+  <table class="cmp">
+    <caption>全冊對照總表</caption>
+    <thead><tr><th>主題</th><th>L1–L2 歐洲、俄羅斯</th><th>L3 北美洲</th><th>L4 中南美洲</th></tr></thead>
+    <tbody>
+      <tr><td>地形骨架</td><td>平原為主；斯堪地那維亞半島、阿爾卑斯山；俄羅斯由西向東五段地形</td><td>三縱列：西高山、中平原、東高原</td><td>安地斯山、亞馬孫平原、巴西高原、潘帕斯草原</td></tr>
+      <tr><td>代表河流／湖泊</td><td>萊茵河、多瑙河</td><td>密西西比—密蘇里水系（北美最長水系）、五大湖（世界最大淡水湖群）</td><td>亞馬孫河（流量最大）、拉普拉塔河</td></tr>
+      <tr><td>氣候主體</td><td>溫帶為主（海洋性、地中海型、大陸性、寒帶、高地）</td><td>溫帶大陸性為主；加州沿岸地中海型、南部熱帶、北部寒帶</td><td>熱帶為主（雨林、莽原、沙漠）；南部溫帶</td></tr>
+      <tr><td>文化</td><td>多國多語、基督教；歐洲高齡化、少子化</td><td>移民多元、英語為主、基督教；魁北克法語區</td><td>拉丁文化、西語為主（巴西葡語）、天主教、混血社會</td></tr>
+      <tr><td>農業</td><td>精緻農業：麥類、玉米、馬鈴薯；酪農、園藝；南歐地中海型農業</td><td>商業化、機械化：玉米帶、小麥區、棉花帶、乳酪帶</td><td>熱帶栽培業：咖啡、蔗糖、香蕉；潘帕斯牛肉、小麥</td></tr>
+      <tr><td>工業／礦產</td><td>西歐最發達；德國汽車、機械、化工、光學；俄羅斯石油、天然氣出口</td><td>東北傳統工業、矽谷高科技；德州石油、航太</td><td>智利銅、委內瑞拉石油、巴西鐵礦、秘魯銀礦</td></tr>
+      <tr><td>經濟地位</td><td>歐盟為世界主要的區域經濟整合組織之一；俄羅斯靠能源出口</td><td>世界最發達（美國以名目 GDP 計世界最大經濟體）</td><td>開發中國家為主，依賴初級產品出口</td></tr>
+      <tr><td>區域組織</td><td>歐盟 EU（1993 年，27 國）</td><td>USMCA（前身 NAFTA，美、加、墨）</td><td>待確認（課本未以區域組織為主線）</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="tblwrap">
+  <table class="cmp">
+    <caption>易錯陷阱表（30 條，看到題目先對一遍）</caption>
+    <thead><tr><th>#</th><th>陷阱</th><th>正確說法</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>歐盟是「世界最大」的區域經濟整合組織</td><td>歐盟是「世界主要的區域經濟整合組織之一」，不要寫「世界最大」</td></tr>
+      <tr><td>2</td><td>英國還在歐盟內</td><td>英國 2020 年脫歐，現有會員國 27 國；不是所有歐洲國家都在歐盟內</td></tr>
+      <tr><td>3</td><td>歐盟成員國都用歐元</td><td>多數用歐元，但部分國家除外；不要寫「全部」</td></tr>
+      <tr><td>4</td><td>美國東岸是溫帶海洋性氣候</td><td>美國東岸不是溫帶海洋性；東部是副熱帶濕潤與溫帶大陸性</td></tr>
+      <tr><td>5</td><td>北美洲南部是地中海型氣候</td><td>絕對不要寫「南部地中海型」；地中海型在西部加州沿岸，南部是熱帶</td></tr>
+      <tr><td>6</td><td>五大湖是「最大的淡水湖」</td><td>五大湖＝世界最大淡水湖群；單一湖泊面積最大的是蘇必略湖，兩者不要混寫</td></tr>
+      <tr><td>7</td><td>蘇必略湖只是「湖群之一」</td><td>蘇必略湖＝面積最大的淡水湖</td></tr>
+      <tr><td>8</td><td>只寫「密西西比河是北美最長的河」</td><td>正確寫法：「密西西比—密蘇里水系是北美最長的水系」</td></tr>
+      <tr><td>9</td><td>矽谷是一座城市</td><td>矽谷是地區／產業群聚（舊金山灣區一帶），題目要問「哪一個地區」</td></tr>
+      <tr><td>10</td><td>小麥南北寫反</td><td>北部春小麥、南部冬小麥；堪薩斯為冬小麥核心</td></tr>
+      <tr><td>11</td><td>美國是「世界最大的經濟體」不加條件</td><td>要寫「以名目 GDP 計世界最大的經濟體」</td></tr>
+      <tr><td>12</td><td>東北部傳統工業衰退是「煤鐵用完了」</td><td>絕對不要這樣寫；原因是成本上升、競爭與產業轉型</td></tr>
+      <tr><td>13</td><td>阿帕拉契煤和蘇必略湖鐵混在一起</td><td>阿帕拉契產煤、蘇必略湖區產鐵，兩者要區分開</td></tr>
+      <tr><td>14</td><td>亞馬孫河是「最長」的河流</td><td>亞馬孫河是「流量最大的河流」，不要寫「最長」</td></tr>
+      <tr><td>15</td><td>亞馬遜雨林寫到北美洲或非洲</td><td>亞馬遜雨林位置寫「南美洲（巴西、秘魯一帶）」</td></tr>
+      <tr><td>16</td><td>麥士蒂索占「全區多數」</td><td>絕對不要寫成全區多數；正確：「在許多國家占相當比例（尤以墨西哥、中美洲為多），但各國比例差異很大」</td></tr>
+      <tr><td>17</td><td>巴西講西班牙語</td><td>巴西由葡萄牙殖民，講葡萄牙語；其他中南美國家多講西班牙語</td></tr>
+      <tr><td>18</td><td>印加、馬雅、阿茲特克張冠李戴</td><td>印加＝梯田、馬雅＝曆法、阿茲特克＝墨西哥</td></tr>
+      <tr><td>19</td><td>委內瑞拉是最大產油國</td><td>委內瑞拉石油探明蘊藏量世界第一但產量低；絕對不要寫最大產油國</td></tr>
+      <tr><td>20</td><td>秘魯銀、巴西鐵寫世界排名</td><td>秘魯銀、巴西鐵不寫世界排名（只有智利銅寫世界最大產國）</td></tr>
+      <tr><td>21</td><td>毀林主因選項放採礦</td><td>毀林主因是「開闢牧場養牛與種植大豆等農地」；主因選項裡不要放採礦</td></tr>
+      <tr><td>22</td><td>古巴蔗糖、香蕉產地寫死</td><td>古巴蔗糖是歷史課本例子，標「以課本為準」；香蕉也產於厄瓜多，不只中美洲</td></tr>
+      <tr><td>23</td><td>俄羅斯人口集中在西伯利亞</td><td>俄羅斯人口集中在歐洲部分（莫斯科、聖彼得堡），西伯利亞地廣人稀</td></tr>
+      <tr><td>24</td><td>北極圈港口都結冰</td><td>莫曼斯克是北極圈少數不凍港，受北大西洋暖流影響</td></tr>
+      <tr><td>25</td><td>歐洲人口快速成長</td><td>歐洲是少子化、高齡化、平均壽命長，不是人口快速成長</td></tr>
+      <tr><td>26</td><td>托爾德西里亞斯條約當課內主線背</td><td>該條約標「補充（課外）」，是巴西歸葡萄牙的歷史背景，不必背細節</td></tr>
+      <tr><td>27</td><td>巴西地圖上亞馬孫一帶已無森林</td><td>巴西那一角仍是綠的（雨林覆蓋），不要誤判為已開發</td></tr>
+      <tr><td>28</td><td>阿他加馬沙漠只寫「緯度高所以乾」</td><td>成因是副熱帶高壓＋祕魯涼流（寒流）影響，空氣乾燥</td></tr>
+      <tr><td>29</td><td>巴拿馬運河連接太平洋與印度洋</td><td>巴拿馬運河連接太平洋與大西洋</td></tr>
+      <tr><td>30</td><td>加拿大法語區在安大略省</td><td>加拿大法語區在魁北克省</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="flips">
+  <div class="sec-head"><span class="kicker">主動回憶 ・ FLASHCARDS</span><h2>翻牌卡 20 張：每課 5 張，先想再翻</h2></div>
+  <p>用法：看正面先在心裡說出答案，再點卡片翻面對照。說不出的那幾張，就是下一輪的優先複習對象。</p>
+  <div class="flipgrid" id="flipgrid"></div>
+</section>
+
+<section id="quiz">
+  <div class="sec-head"><span class="kicker">檢測 ・ QUIZ</span><h2>測驗 40 題：每課 10 題</h2></div>
+  <p>題目取自全冊題庫（408 題），題幹、選項、答案、詳解、知識點與題型標籤皆與題庫一致。逐題作答、立即看詳解；最後會列出錯題的知識點，回六站組塊補強。</p>
+  <div class="quizbox">
+    <div class="progress"><div class="bar" id="qbar"></div></div>
+    <p class="small" id="qcount">第 1 / 40 題</p>
+    <div id="qarea"></div>
+    <div class="feedback" id="qfb"></div>
+    <div class="btn-row">
+      <button class="btn" id="qnext" type="button" style="display:none">下一題</button>
+      <button class="btn btn-sub" id="qrestart" type="button">重新開始</button>
+    </div>
+    <div id="qresult"></div>
+  </div>
+</section>
+
+<section id="coding">
+  <div class="sec-head"><span class="kicker">編碼活動 ・ ENCODING</span><h2>編碼活動 6 個：任選 3 個做完</h2></div>
+  <p>被動重讀效果最差；把知識「做」出來才記得牢。以下 6 個活動任選 3 個，合計時間標在每個活動上，完成後在自問任務裡勾核（心裡勾即可）。</p>
+  <div class="actgrid">
+    <div class="act"><h3>活動 1：默畫六站路徑圖</h3><p>合上頁面，憑記憶畫出六站路徑與每站一句因果，再打開第 1 站對照補漏。畫不出的站就是沒編碼成功的站。</p><p class="time">時間：15 分鐘</p></div>
+    <div class="act"><h3>活動 2：自編一條口訣</h3><p>挑最容易混的一組配對（例如小麥冬春、煤鐵產地），自己編一句有押韻或畫面的口訣，寫在課本空白處。自己編的比背現成的記得久。</p><p class="time">時間：10 分鐘</p></div>
+    <div class="act"><h3>活動 3：對比表遮蓋自問</h3><p>遮住任一張對比表的右欄，只看左欄說出內容；說錯的格子圈起來，隔天再測一次。</p><p class="time">時間：12 分鐘</p></div>
+    <div class="act"><h3>活動 4：故事接龍口述</h3><p>用每站的故事圖像，從第 1 站一路口述到第 6 站，中間卡住就回該站重看圖像再接下去，直到能一口氣講完。</p><p class="time">時間：15 分鐘</p></div>
+    <div class="act"><h3>活動 5：陷阱改錯練習</h3><p>把紅線句故意改錯一句（例如把「之一」改成「最大」），再自己抓出錯在哪、正確寫法是什麼。能出題改錯，就不會被題目騙。</p><p class="time">時間：10 分鐘</p></div>
+    <div class="act"><h3>活動 6：地圖指認快問快答</h3><p>對著圖 3、圖 5、圖 6、圖 8，隨手指一個區塊，3 秒內說出它的氣候或產業招牌；慢的區塊標記起來重練。</p><p class="time">時間：12 分鐘</p></div>
+  </div>
+  <p class="small">任選 3 個的最短組合：活動 2（10 分）＋活動 5（10 分）＋活動 3（12 分）＝32 分鐘；最完整組合：活動 1（15 分）＋活動 4（15 分）＋活動 6（12 分）＝42 分鐘。</p>
+
+  <h3 style="margin-top:26px">為什麼追問鏈 3 條：把「背起來」變「想得通」</h3>
+  <div class="why">
+    <p><strong>追問鏈 1：西歐為什麼冬天不冷？</strong></p>
+    <p class="step">為什麼西歐冬季不冷？<span class="arrow"> → </span>因為有暖溼空氣吹進陸地。</p>
+    <p class="step">為什麼有暖溼空氣？<span class="arrow"> → </span>因為盛行西風把大西洋的空氣往東送。</p>
+    <p class="step">為什麼大西洋的空氣暖？<span class="arrow"> → </span>因為北大西洋暖流流經沿岸、加熱空氣。</p>
+    <p class="step">所以愈往東為什麼溫差愈大？<span class="arrow"> → </span>離海洋愈遠，暖流與西風的調節愈弱，大陸性愈強。</p>
+  </div>
+  <div class="why">
+    <p><strong>追問鏈 2：俄羅斯人為什麼擠在西邊？</strong></p>
+    <p class="step">為什麼人口集中在歐洲部分？<span class="arrow"> → </span>因為國土多在北緯 50° 以北，愈往東愈嚴寒。</p>
+    <p class="step">為什麼嚴寒不利居住與產業？<span class="arrow"> → </span>冬季漫長，農業與交通受限，開發成本高。</p>
+    <p class="step">那東邊的價值是什麼？<span class="arrow"> → </span>礦物原料：石油、天然氣、木材，以管線輸出，工業區沿鐵路分布去運它們。</p>
+  </div>
+  <div class="why">
+    <p><strong>追問鏈 3：巴西為什麼講葡萄牙語？</strong></p>
+    <p class="step">中南美洲主要講什麼語？<span class="arrow"> → </span>西班牙語，因為西班牙殖民了大部分地區。</p>
+    <p class="step">巴西為什麼是例外？<span class="arrow"> → </span>因為巴西由葡萄牙殖民。</p>
+    <p class="step">同樣的「例外題」在北美洲是哪一個？<span class="arrow"> → </span>加拿大魁北克的法語區——語言例外題永遠考殖民歷史。</p>
+  </div>
+
+  <h3 style="margin-top:26px">自問任務：做完一輪，逐項自問</h3>
+  <ul class="checks">
+    <li>我能不看頁面，依序說出六站站名與每站一句因果嗎？</li>
+    <li>我能說出歐洲氣候五型的分布，並解釋西歐溫暖溼潤的成因嗎？</li>
+    <li>我能寫出歐盟三個數字（1993、布魯塞爾、27 國）與四大功能嗎？</li>
+    <li>我能由西向東背出俄羅斯地形五段，並說出人口集中在哪裡嗎？</li>
+    <li>我能分清五大湖與蘇必略湖、阿帕拉契煤與蘇必略湖鐵嗎？</li>
+    <li>我能說出小麥冬春分區、矽谷是什麼、USMCA 哪三國嗎？</li>
+    <li>我能正確說出麥士蒂索的分布說法與委內瑞拉石油的地位嗎？</li>
+    <li>我能說出阿他加馬沙漠的兩個成因與毀林的主因嗎？</li>
+  </ul>
+  <div class="redline">
+    <p><strong>紅線自查（看到這些寫法先警覺）：</strong>「南部是地中海型」錯——地中海型在西部加州沿岸；「歐盟是世界最大」錯——是「世界主要的區域經濟整合組織之一」；「亞馬孫河最長」錯——是流量最大；「委內瑞拉是最大產油國」錯——探明蘊藏量世界第一但產量低；「工業衰退因為煤鐵用完了」錯——是成本上升、競爭與產業轉型；「麥士蒂索占全區多數」錯——是許多國家占相當比例、各國差異很大。</p>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="sec-head"><span class="kicker">衝刺計畫 ・ PLAN</span><h2>會考衝刺計畫：五階段，必做與選做分開</h2></div>
+  <p>會考在 2027 年 5 月 15 日。第五冊在三模（約 2 月中旬）才完整納入範圍，寒假是第五冊總複習的關鍵期。以下計畫以「輪」為單位排進各階段，每個階段標明必做與選做的分鐘數。</p>
+
+  <div class="phase">
+    <h3>階段一：基礎重建（考前 16–12 週，寒假） <span class="ph-total">必做 130 分鐘＋選做 37 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做</h4><ul>
+        <li>六站因果鏈精讀＋默畫路徑 <span class="min">60 分鐘</span></li>
+        <li>翻牌卡 20 張做兩輪 <span class="min">40 分鐘</span></li>
+        <li>9 張 SVG 圖逐張口述重點 <span class="min">30 分鐘</span></li>
+      </ul><p>必做小計：60＋40＋30＝<strong>130 分鐘</strong></p></div>
+      <div class="col"><h4>選做</h4><ul>
+        <li>編碼活動任選 3 個（活動 1＋2＋3）<span class="min">37 分鐘</span></li>
+      </ul><p>選做小計：15＋10＋12＝<strong>37 分鐘</strong></p></div>
+    </div>
+  </div>
+
+  <div class="phase">
+    <h3>階段二：分課刷題（考前 11–8 週） <span class="ph-total">必做 130 分鐘＋選做 25 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做</h4><ul>
+        <li>本頁測驗 L1、L2 共 20 題＋看詳解 <span class="min">50 分鐘</span></li>
+        <li>本頁測驗 L3、L4 共 20 題＋看詳解 <span class="min">50 分鐘</span></li>
+        <li>錯題回組塊重讀並重做 <span class="min">30 分鐘</span></li>
+      </ul><p>必做小計：50＋50＋30＝<strong>130 分鐘</strong></p></div>
+      <div class="col"><h4>選做</h4><ul>
+        <li>為什麼追問鏈 3 條口述練習 <span class="min">25 分鐘</span></li>
+      </ul><p>選做小計：<strong>25 分鐘</strong></p></div>
+    </div>
+  </div>
+
+  <div class="phase">
+    <h3>階段三：跨冊綜合（考前 7–4 週） <span class="ph-total">必做 150 分鐘＋選做 30 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做</h4><ul>
+        <li>全冊對照總表＋跨章連結自問（歐盟 vs USMCA、地中海型在歐洲與加州）<span class="min">40 分鐘</span></li>
+        <li>題型攻略五節逐節演練 <span class="min">50 分鐘</span></li>
+        <li>歷屆圖表判讀題練習（113–115 年角度）<span class="min">60 分鐘</span></li>
+      </ul><p>必做小計：40＋50＋60＝<strong>150 分鐘</strong></p></div>
+      <div class="col"><h4>選做</h4><ul>
+        <li>自問任務 8 項全套檢核 <span class="min">30 分鐘</span></li>
+      </ul><p>選做小計：<strong>30 分鐘</strong></p></div>
+    </div>
+  </div>
+
+  <div class="phase">
+    <h3>階段四：考前衝刺（考前 2 週） <span class="ph-total">必做 110 分鐘＋選做 15 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做</h4><ul>
+        <li>易錯陷阱 30 條＋紅線自查快速掃描 <span class="min">45 分鐘</span></li>
+        <li>本頁測驗 40 題限時重測 <span class="min">40 分鐘</span></li>
+        <li>錯題最後掃描，只看詳解與知識點 <span class="min">25 分鐘</span></li>
+      </ul><p>必做小計：45＋40＋25＝<strong>110 分鐘</strong></p></div>
+      <div class="col"><h4>選做</h4><ul>
+        <li>六站口訣總複誦 <span class="min">15 分鐘</span></li>
+      </ul><p>選做小計：<strong>15 分鐘</strong></p></div>
+    </div>
+  </div>
+
+  <div class="phase">
+    <h3>階段五：考前三天 <span class="ph-total">必做 50 分鐘＋選做 10 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做</h4><ul>
+        <li>只看因果鏈路徑圖＋陷阱表，不學新東西 <span class="min">30 分鐘</span></li>
+        <li>翻牌卡 20 張快速輪 <span class="min">20 分鐘</span></li>
+      </ul><p>必做小計：30＋20＝<strong>50 分鐘</strong></p></div>
+      <div class="col"><h4>選做</h4><ul>
+        <li>故事版口述全冊主線一遍 <span class="min">10 分鐘</span></li>
+      </ul><p>選做小計：<strong>10 分鐘</strong></p></div>
+    </div>
+  </div>
+
+  <div class="totalbar">
+    <p class="grand">總時數驗算：必做 570 分鐘＋選做 117 分鐘＝687 分鐘</p>
+    <p>必做：130＋130＋150＋110＋50＝570 分鐘。選做：37＋25＋30＋15＋10＝117 分鐘。時間不夠時只做必做，選做永遠可以放掉。</p>
+  </div>
+</section>
+
+<section id="strategy">
+  <div class="sec-head"><span class="kicker">題型攻略 ・ STRATEGY</span><h2>題型攻略 5 節：先辨識題型，再啟動步驟</h2></div>
+  <p>113–115 年會考社會科每年 54 題，地理約 15–20 題，約六成附地圖、統計圖表或衛星影像；第五冊 L1–L4 所在區塊每年約 3–4 題，多為中高鑑別度的圖表素養題。五種題型各有固定拆法：</p>
+
+  <div class="strat">
+    <h3>一、計算題</h3>
+    <p><span class="lbl">辨識特徵：</span>題目給數字、比例或經緯度差，要求換算或比較大小（本冊較少，多為比例、時差概念的判斷）。</p>
+    <p><span class="lbl">解題步驟：</span>1. 圈出題目給的數字與單位；2. 寫出關係式再代入；3. 先估算數量級，排除離譜選項；4. 回代檢查單位。</p>
+    <p><span class="lbl">檢查清單：</span></p>
+    <ul class="checks"><li>數字與單位圈起來了</li><li>關係式寫對了</li><li>數量級合理</li><li>單位一致</li></ul>
+    <p><span class="lbl">常見錯誤：</span>把「蘊藏量第一」當成「產量第一」（委內瑞拉石油）；把「湖群最大」當成「單一湖最大」；把緯度差直接當溫度差。</p>
+  </div>
+
+  <div class="strat">
+    <h3>二、圖表判讀題</h3>
+    <p><span class="lbl">辨識特徵：</span>題目附地圖、氣候圖、統計圖或表格，問成因、分布或影響；113–115 年地理題約六成附圖。</p>
+    <p><span class="lbl">解題步驟：</span>1. 先看圖名、圖例、座標與單位；2. 找出圖中最高／最低、集中／分散的規律；3. 用課本成因解釋規律；4. 對照選項，圖上沒有的不要腦補。</p>
+    <p><span class="lbl">檢查清單：</span></p>
+    <ul class="checks"><li>圖名圖例看過了</li><li>規律用一句話說得出來</li><li>成因能對上課本</li><li>選項有圖上依據</li></ul>
+    <p><span class="lbl">常見錯誤：</span>只背結論不看圖；把圖例看反；用常識代替圖上資訊；把相關當成因果。</p>
+  </div>
+
+  <div class="strat">
+    <h3>三、觀念陷阱題</h3>
+    <p><span class="lbl">辨識特徵：</span>題幹看似正確，選項藏一個詞的差別（最大／之一、全部／多數、南部／西部、煤鐵用完等）。</p>
+    <p><span class="lbl">解題步驟：</span>1. 圈出選項的限定詞（全部、都、只、最、第一）；2. 逐字對照易錯陷阱表；3. 先找最可疑的絕對化表述；4. 用反例驗證。</p>
+    <p><span class="lbl">檢查清單：</span></p>
+    <ul class="checks"><li>限定詞圈起來了</li><li>對過陷阱表</li><li>絕對化表述有反例嗎</li><li>正確表述的條件完整嗎</li></ul>
+    <p><span class="lbl">常見錯誤：</span>看到熟悉詞就選；忽略「之一」「以名目 GDP 計」等條件；把錯誤選項的說法當成正確來背。</p>
+  </div>
+
+  <div class="strat">
+    <h3>四、跨章綜合題</h3>
+    <p><span class="lbl">辨識特徵：</span>題目同時用到兩課以上概念作比較（歐盟 vs USMCA、地中海型在歐洲與加州、語言例外等）。</p>
+    <p><span class="lbl">解題步驟：</span>1. 拆題：題目涉及哪兩課？2. 各寫一句課本事實；3. 比較相同點與不同點；4. 選「兩邊都對」的選項，單邊對的先排除。</p>
+    <p><span class="lbl">檢查清單：</span></p>
+    <ul class="checks"><li>涉及的課都列出來了</li><li>每課一句事實寫對了</li><li>相同／不同分清楚了</li><li>選項兩邊都檢查過</li></ul>
+    <p><span class="lbl">常見錯誤：</span>只記一課就作答；把兩課的代表混淆（巴西葡語 vs 魁北克法語）；用一課的結論套另一課。</p>
+  </div>
+
+  <div class="strat">
+    <h3>五、地圖判讀題</h3>
+    <p><span class="lbl">辨識特徵：</span>題目給簡圖、剖面圖或位置描述，問方位、順序或位置重要性（114 年第 40 題加里寧格勒飛地題即此類，通過率僅 46%）。</p>
+    <p><span class="lbl">解題步驟：</span>1. 先定方位（上北下南、左西右東）；2. 按順序讀（由西向東、由北向南）；3. 標出關鍵點（海峽、運河、飛地、港口）；4. 位置決定功能，再選答案。</p>
+    <p><span class="lbl">檢查清單：</span></p>
+    <ul class="checks"><li>方位定好了</li><li>順序讀對了</li><li>關鍵點標出來了</li><li>位置與功能連起來了</li></ul>
+    <p><span class="lbl">常見錯誤：</span>方位顛倒；順序讀反（俄羅斯五段地形、北美三縱列）；把飛地當成本土；把海峽、運河位置記錯。</p>
+  </div>
+</section>
+
+<footer>
+  <p>範圍：康軒地理第五冊 L1–L4（L5 大洋洲、L6 兩極地區不在本頁）。內容依據全冊複習事實來源整理，測驗題取自全冊題庫 408 題；正式內容以課本與南科老師發的範圍為準。</p>
+  <p>116 年國中教育會考：2027 年 5 月 15 日（六）～16 日（日），社會科在 5 月 15 日。</p>
+</footer>
+
+</div>
+<script>
+var FLIPS = [
+ {lesson:"L1 歐洲（一）", q:"挪威峽灣是怎麼形成的？在哪個半島？", a:"冰河侵蝕形成的冰蝕地形，位於斯堪地那維亞半島。火山、風積、沖積都不是它的成因。"},
+ {lesson:"L1 歐洲（一）", q:"西歐溫暖溼潤、冬季不冷的成因是什麼？", a:"盛行西風＋北大西洋暖流。愈往東大陸性愈強、溫差愈大。"},
+ {lesson:"L1 歐洲（一）", q:"南歐地中海型農業有什麼特色？", a:"蔬果產區，夏季乾燥，仰賴灌溉。都市周邊則是酪農與園藝農業。"},
+ {lesson:"L1 歐洲（一）", q:"歐洲少子化、高齡化造成缺工，怎麼補？", a:"引進東歐勞動力。歐洲平均壽命長，人口集中於溫帶平原。"},
+ {lesson:"L1 歐洲（一）", q:"希臘在歐洲文化上有什麼地位？", a:"希臘位於巴爾幹半島，是歐洲文明搖籃、奧運發源地。西班牙、葡萄牙則扼直布羅陀海峽。"},
+ {lesson:"L2 歐洲（二）與俄羅斯", q:"歐盟三個必背數字：成立年、總部、會員國數？", a:"1993 年正式成立；總部在比利時布魯塞爾；現有 27 個會員國。"},
+ {lesson:"L2 歐洲（二）與俄羅斯", q:"申根協定讓會員國之間少了什麼程序？", a:"免邊境檢查。加上人員、貨物、資金自由流動與共同貨幣歐元。"},
+ {lesson:"L2 歐洲（二）與俄羅斯", q:"莫曼斯克為什麼是不凍港？", a:"它在北極圈內，卻受北大西洋暖流影響，是少數不凍港。"},
+ {lesson:"L2 歐洲（二）與俄羅斯", q:"俄羅斯地形由西向東五段是？", a:"東歐平原—烏拉山—西伯利亞平原—中西伯利亞高原—東西伯利亞山地。"},
+ {lesson:"L2 歐洲（二）與俄羅斯", q:"英國在哪一年脫歐？歐盟現在幾國？", a:"英國 2020 年脫歐；歐盟現有 27 個會員國。東歐國家較晚加入。"},
+ {lesson:"L3 北美洲", q:"五大湖與蘇必略湖的「最大」差在哪？", a:"五大湖是世界最大淡水湖群；蘇必略湖是面積最大的淡水湖（單一湖泊）。"},
+ {lesson:"L3 北美洲", q:"北美最長的水系要怎麼寫才正確？", a:"密西西比—密蘇里水系是北美最長的水系——要連名帶姓寫出「水系」。"},
+ {lesson:"L3 北美洲", q:"地中海型氣候在北美洲的哪裡？", a:"西部加州沿岸。南部是熱帶、北部是寒帶，美國東岸不是溫帶海洋性。"},
+ {lesson:"L3 北美洲", q:"小麥的冬春分區怎麼分？", a:"北部春小麥、南部冬小麥；堪薩斯是冬小麥核心，積雪覆蓋下可越冬。"},
+ {lesson:"L3 北美洲", q:"矽谷是什麼？題目該怎麼問？", a:"矽谷是地區／產業群聚（舊金山灣區一帶），不是一座城市；題目要問「哪一個地區」。"},
+ {lesson:"L4 中南美洲", q:"亞馬孫河是哪一種「最大」？", a:"流量最大的河流——不是最長。雨林位置寫「南美洲（巴西、秘魯一帶）」。"},
+ {lesson:"L4 中南美洲", q:"阿他加馬沙漠世界最乾的成因是？", a:"副熱帶高壓籠罩＋祕魯涼流（寒流）影響，空氣乾燥。兩個成因要一起寫。"},
+ {lesson:"L4 中南美洲", q:"巴西講什麼語言？為什麼？", a:"葡萄牙語，因為巴西由葡萄牙殖民；其他中南美國家多由西班牙殖民、講西班牙語。"},
+ {lesson:"L4 中南美洲", q:"麥士蒂索的分布要怎麼寫才不踩陷阱？", a:"在許多國家占相當比例（尤以墨西哥、中美洲為多），但各國比例差異很大——絕對不要寫成全區多數。"},
+ {lesson:"L4 中南美洲", q:"委內瑞拉石油的正確地位是？", a:"探明蘊藏量世界第一，但產量低——不是最大產油國。"}
+];
+var flipgrid = document.getElementById('flipgrid');
+FLIPS.forEach(function(f){
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'flip'; b.setAttribute('aria-label','翻牌卡：' + f.q);
+  b.innerHTML = '<span class="flip-inner"><span class="face front"><span class="lesson"></span><span class="q"></span><span class="hint">點一下翻面看答案</span></span><span class="face back"><span class="lesson"></span><span class="a"></span><span class="hint">再點一下翻回正面</span></span></span>';
+  b.querySelectorAll('.lesson').forEach(function(el){ el.textContent = f.lesson; });
+  b.querySelector('.q').textContent = f.q;
+  b.querySelector('.a').textContent = f.a;
+  b.addEventListener('click', function(){ b.classList.toggle('flip-on'); });
+  flipgrid.appendChild(b);
+});
+
+var QUIZ = [{"q": 1, "lesson": "L1", "stem": "下列關於「歐洲的位置」的敘述，何者正確？", "A": "歐洲位於歐亞大陸西北部，約北緯35°至70°，本初經線通過歐洲", "B": "歐洲位於歐亞大陸東南部，約北緯10°至35°", "C": "歐洲位於非洲大陸北部，赤道通過歐洲", "D": "歐洲位於北美洲東部，約南緯35°至70°", "ans": "A", "expl": "歐洲在歐亞大陸西北部，緯度約北緯35–70°，本初經線通過；其餘選項的方位、緯度或經線都與課本不符。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "歐洲的位置", "type": "觀念陷阱"}, {"q": 4, "lesson": "L1", "stem": "下列關於「歐洲的海陸位置」的敘述，何者正確？", "A": "歐洲四面都是陸地，完全不靠海，海岸線平直", "B": "歐洲只有南面靠海，其餘三面都是高山阻隔", "C": "歐洲是內陸大陸，海運對貿易沒有幫助", "D": "歐洲三面環海，地形破碎、半島與島嶼多，海岸線曲折，利於航運貿易", "ans": "D", "expl": "三面環海、地形破碎、海岸線曲折是歐洲發展航運貿易的有利條件；其餘選項與事實相反。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "歐洲的海陸位置", "type": "觀念陷阱"}, {"q": 10, "lesson": "L1", "stem": "下列關於「挪威峽灣」的敘述，何者正確？", "A": "挪威峽灣是河流沖積形成的三角洲", "B": "挪威峽灣是冰河侵蝕形成的冰蝕地形，位於斯堪地那維亞半島", "C": "挪威峽灣是火山噴發形成的火山口湖", "D": "挪威峽灣是風力堆積形成的沙丘地形", "ans": "B", "expl": "峽灣是冰蝕地形，見於挪威所在的斯堪地那維亞半島；火山、風積、沖積都不是其成因。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "挪威峽灣", "type": "觀念陷阱"}, {"q": 16, "lesson": "L1", "stem": "下列關於「西歐的氣候」的敘述，何者正確？", "A": "西歐以熱帶雨林氣候為主，終年高溫多雨", "B": "西歐以寒帶氣候為主，終年嚴寒", "C": "西歐以熱帶沙漠氣候為主，終年乾旱", "D": "西歐以溫帶海洋性氣候為主，終年溫和多雨", "ans": "D", "expl": "西歐受盛行西風與北大西洋暖流影響，屬溫帶海洋性氣候；熱帶、寒帶、沙漠皆非西歐主體氣候。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "西歐的氣候", "type": "觀念陷阱"}, {"q": 19, "lesson": "L1", "stem": "下列關於「南歐的氣候」的敘述，何者正確？", "A": "南歐以寒帶氣候為主，冬季漫長嚴寒", "B": "南歐以溫帶大陸性氣候為主，溫差極大", "C": "南歐以地中海型氣候為主，夏季乾熱、冬季溫和多雨", "D": "南歐以溫帶海洋性氣候為主，終年溫和多雨", "ans": "C", "expl": "地中海型氣候分布於南歐，夏乾冬雨；其餘氣候型態屬於歐洲其他地區。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "南歐的氣候", "type": "觀念陷阱"}, {"q": 31, "lesson": "L1", "stem": "下列關於「西歐溫暖溼潤的成因」的敘述，何者正確？", "A": "西歐溫暖溼潤是因為高山阻擋冷空氣，熱空氣無法散去", "B": "西歐溫暖溼潤是因為沙漠帶來暖空氣", "C": "西歐溫暖溼潤是因為盛行西風帶來海洋水氣，加上北大西洋暖流增溫增溼", "D": "西歐溫暖溼潤是因為位於赤道附近，終年受太陽直射", "ans": "C", "expl": "盛行西風＋北大西洋暖流是課本指出的關鍵成因；赤道、高山、沙漠都不是原因。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "西歐溫暖溼潤的成因", "type": "觀念陷阱"}, {"q": 42, "lesson": "L1", "stem": "【地圖判讀】小華看到課本一張與「歐洲的人口趨勢」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "歐洲死亡率很高，人口正在急速減少", "B": "歐洲出生率下降、死亡率低、平均壽命長，呈現少子化與高齡化", "C": "歐洲出生率很高，人口快速成長，平均壽命很短", "D": "歐洲人口以青少年為主，完全沒有高齡化問題", "ans": "B", "expl": "歐洲的特徵是少子化、高齡化、平均壽命長；人口快速成長、死亡率很高等說法與課本相反。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "歐洲的人口趨勢", "type": "地圖判讀"}, {"q": 54, "lesson": "L1", "stem": "【地圖判讀】小華看到課本一張與「歐洲的精緻農業」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "歐洲農業完全不使用機械，產量很低", "B": "歐洲農業精緻化，主要作物有麥類、玉米、馬鈴薯", "C": "歐洲農業以粗放的游牧為主，不種植任何作物", "D": "歐洲農業只種水稻，不種麥類、玉米、馬鈴薯", "ans": "B", "expl": "精緻農業的代表作物是麥類、玉米、馬鈴薯；游牧、只種水稻、不用機械皆非課本所述。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "歐洲的精緻農業", "type": "地圖判讀"}, {"q": 59, "lesson": "L1", "stem": "下列關於「南歐的地中海型農業」的敘述，何者錯誤？", "A": "南歐地中海型農業以小麥為主，完全不需要灌溉", "B": "南歐地中海型農業以蔬果為主，是蔬果產區，仰賴灌溉", "C": "南歐夏季乾熱、冬季溫和多雨", "D": "南歐的葡萄、橄欖是重要經濟作物", "ans": "A", "expl": "南歐夏季乾熱，蔬果生產仰賴灌溉；夏季乾熱、冬季溫和多雨，葡萄、橄欖是重要作物。正確選項即題幹所問的錯誤陳述（以小麥為主、完全不需要灌溉是錯的）；其餘三個選項皆為課本事實。", "kp": "南歐的地中海型農業", "type": "觀念陷阱"}, {"q": 72, "lesson": "L1", "stem": "【地圖判讀】小華看到課本一張與「德國的工業」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "德國以漁業與林業為主要產業，沒有製造業", "B": "德國以熱帶栽培業為主，出口咖啡與蔗糖", "C": "德國以畜牧業為主，工業並不發達", "D": "德國以汽車、機械、化工、光學工業聞名", "ans": "D", "expl": "德國汽車、機械、化工、光學是課本指出的西歐工業代表；其餘選項張冠李戴。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "德國的工業", "type": "地圖判讀"}, {"q": 103, "lesson": "L2", "stem": "下列關於「歐盟的成立時間」的敘述，何者正確？", "A": "歐盟於1993年正式成立", "B": "歐盟於1945年正式成立", "C": "歐盟於2000年正式成立", "D": "歐盟於1980年正式成立", "ans": "A", "expl": "課本：歐盟1993年正式成立；1945、1980、2000皆非成立年份。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "歐盟的成立時間", "type": "觀念陷阱"}, {"q": 106, "lesson": "L2", "stem": "下列關於「歐盟的總部」的敘述，何者正確？", "A": "歐盟總部設在法國巴黎", "B": "歐盟總部設在德國柏林", "C": "歐盟總部設在英國倫敦", "D": "歐盟總部設在比利時布魯塞爾", "ans": "D", "expl": "歐盟總部在比利時布魯塞爾；巴黎、柏林、倫敦皆非總部所在地。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "歐盟的總部", "type": "觀念陷阱"}, {"q": 109, "lesson": "L2", "stem": "下列關於「歐盟的會員國數目」的敘述，何者正確？", "A": "歐盟現有50個會員國", "B": "歐盟現有6個會員國", "C": "歐盟現有27個會員國", "D": "歐盟現有15個會員國", "ans": "C", "expl": "英國2020年脫歐後，歐盟現有27個會員國；其餘數字皆非現況。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "歐盟的會員國數目", "type": "觀念陷阱"}, {"q": 112, "lesson": "L2", "stem": "下列關於「歐盟成立的目的」的敘述，何者正確？", "A": "歐盟成立的目的是讓各國各自封閉發展", "B": "歐盟成立的目的是促進和平、提升競爭力與影響力", "C": "歐盟成立的目的是發動戰爭、擴張領土", "D": "歐盟成立的目的是限制會員國之間的貿易", "ans": "B", "expl": "促進和平、提升競爭力與影響力是歐盟成立的目的；戰爭、限貿、封閉皆相反。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "歐盟成立的目的", "type": "觀念陷阱"}, {"q": 118, "lesson": "L2", "stem": "下列關於「歐元」的敘述，何者正確？", "A": "歐盟所有會員國都使用歐元，沒有任何例外", "B": "歐盟沒有共同貨幣，各國都使用美元", "C": "歐元是英國專用的貨幣，與歐盟無關", "D": "歐盟多數會員國使用共同貨幣歐元", "ans": "D", "expl": "歐盟有共同貨幣歐元，但並非全部會員國都使用，寫「全部」是陷阱；美元、英國專用皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "歐元", "type": "觀念陷阱"}, {"q": 121, "lesson": "L2", "stem": "下列關於「申根協定」的敘述，何者正確？", "A": "申根協定禁止會員國國民跨國旅行", "B": "申根協定是關於農業補貼的協定，與邊境無關", "C": "申根協定讓會員國之間免邊境檢查，方便人員往來", "D": "申根協定讓會員國之間的邊境檢查變得更嚴格", "ans": "C", "expl": "申根＝免邊境檢查；更嚴格、禁止旅行、農業補貼皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "申根協定", "type": "觀念陷阱"}, {"q": 137, "lesson": "L2", "stem": "下列關於「英國脫歐」的敘述，何者錯誤？", "A": "英國至今仍是歐盟會員國", "B": "英國於2020年脫離歐盟", "C": "英國於 1973 年加入歐洲共同體", "D": "英國是第一個脫離歐盟的國家", "ans": "A", "expl": "英國 1973 年加入歐洲共同體，2020 年正式脫歐，是第一個脫離歐盟的國家。正確選項即題幹所問的錯誤陳述（英國至今仍是歐盟會員國是錯的）；其餘三個選項皆為課本事實。", "kp": "英國脫歐", "type": "觀念陷阱"}, {"q": 165, "lesson": "L2", "stem": "【圖表判讀】小華看到課本一張與「俄羅斯的地形由西向東」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "俄羅斯地形由西向東全是平原，沒有山地與高原", "B": "俄羅斯地形由西向東依序是阿爾卑斯山—萊茵河—多瑙河", "C": "俄羅斯地形由西向東依序是東歐平原—烏拉山—西伯利亞平原—中西伯利亞高原—東西伯利亞山地", "D": "俄羅斯地形由西向東依序是東西伯利亞山地—中西伯利亞高原—西伯利亞平原—烏拉山—東歐平原", "ans": "C", "expl": "由西向東五段順序是課本重點，順序不可顛倒；全是平原、阿爾卑斯山皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "俄羅斯的地形由西向東", "type": "圖表判讀"}, {"q": 171, "lesson": "L2", "stem": "【圖表判讀】小華看到課本一張與「俄羅斯的人口分布」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "俄羅斯人口集中在歐洲部分的莫斯科、聖彼得堡，西伯利亞地廣人稀", "B": "俄羅斯人口集中在西伯利亞，歐洲部分地廣人稀", "C": "俄羅斯人口平均分布在全國各地，沒有集中趨勢", "D": "俄羅斯人口集中在北極圈內的苔原地區", "ans": "A", "expl": "人口集中在歐俄的莫斯科、聖彼得堡，西伯利亞地廣人稀；集中西伯利亞、平均分布、集中苔原皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "俄羅斯的人口分布", "type": "圖表判讀"}, {"q": 192, "lesson": "L2", "stem": "【地圖判讀】小華看到課本一張與「莫曼斯克不凍港」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "莫曼斯克是內陸城市，完全不靠海", "B": "莫曼斯克是北極圈內少數的不凍港，受北大西洋暖流影響", "C": "莫曼斯克是北極圈內終年結冰、無法使用的港口", "D": "莫曼斯克位於赤道附近，終年高溫", "ans": "B", "expl": "北大西洋暖流使莫曼斯克成為北極圈少數不凍港；終年結冰、赤道、內陸皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "莫曼斯克不凍港", "type": "地圖判讀"}, {"q": 205, "lesson": "L3", "stem": "下列關於「北美洲地形三縱列」的敘述，何者正確？", "A": "北美洲地形呈三縱列：西部高山帶、中部大平原、東部高原山地", "B": "北美洲地形呈三橫列：北部高山、中部平原、南部高原", "C": "北美洲全境都是平原，沒有任何山地", "D": "北美洲地形以沙漠為主，沒有平原與山地", "ans": "A", "expl": "三縱列是北美洲地形的骨架；三橫列、全平原、沙漠為主皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "北美洲地形三縱列", "type": "觀念陷阱"}, {"q": 220, "lesson": "L3", "stem": "下列關於「五大湖的地位」的敘述，何者正確？", "A": "五大湖是世界最大的鹹水湖群", "B": "五大湖是世界最小的淡水湖群", "C": "五大湖是世界最大的沙漠湖群", "D": "五大湖是世界最大的淡水湖群", "ans": "D", "expl": "五大湖＝世界最大淡水湖群；鹹水、最小、沙漠皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "五大湖的地位", "type": "觀念陷阱"}, {"q": 223, "lesson": "L3", "stem": "下列關於「蘇必略湖」的敘述，何者正確？", "A": "蘇必略湖是鹹水湖，不是淡水湖", "B": "蘇必略湖只是五大湖中普通的一個小湖，沒有特別之處", "C": "蘇必略湖是面積最大的淡水湖", "D": "蘇必略湖是面積最小的淡水湖", "ans": "C", "expl": "蘇必略湖＝面積最大的淡水湖；最小、鹹水、普通小湖皆錯，不要與「湖群」混淆。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "蘇必略湖", "type": "觀念陷阱"}, {"q": 229, "lesson": "L3", "stem": "下列關於「密西西比—密蘇里水系」的敘述，何者正確？", "A": "密西西比—密蘇里水系是北美最長的水系，流經大平原", "B": "密西西比河單獨一條河就是北美最長的水系，不需加上密蘇里河", "C": "密西西比—密蘇里水系是世界最長的水系", "D": "密西西比—密蘇里水系位於南美洲，注入大西洋", "ans": "A", "expl": "正確寫法是「密西西比—密蘇里水系是北美最長的水系」；單指密西西比河、世界最長、南美洲皆不精確或錯誤。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "密西西比—密蘇里水系", "type": "觀念陷阱"}, {"q": 238, "lesson": "L3", "stem": "下列關於「加州沿岸的氣候」的敘述，何者正確？", "A": "美國西部加州沿岸屬溫帶大陸性氣候", "B": "美國西部加州沿岸屬地中海型氣候", "C": "美國西部加州沿岸屬寒帶氣候", "D": "美國西部加州沿岸屬熱帶雨林氣候", "ans": "B", "expl": "地中海型在西部加州沿岸；寒帶在北部，熱帶在南部，溫帶大陸性在中東部。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "加州沿岸的氣候", "type": "觀念陷阱"}, {"q": 242, "lesson": "L3", "stem": "下列關於「北美洲南部的氣候」的敘述，何者錯誤？", "A": "北美洲南部屬熱帶氣候", "B": "北美洲北部屬寒帶氣候", "C": "北美洲東部屬副熱帶濕潤與溫帶大陸性氣候", "D": "北美洲南部屬地中海型氣候", "ans": "D", "expl": "北美洲南部屬熱帶氣候，北部屬寒帶，東部屬副熱帶濕潤與溫帶大陸性氣候；地中海型只在西部加州沿岸。正確選項即題幹所問的錯誤陳述（南部屬地中海型是錯的）；其餘三個選項皆為課本事實。", "kp": "北美洲南部的氣候", "type": "觀念陷阱"}, {"q": 247, "lesson": "L3", "stem": "下列關於「美國東岸的氣候」的敘述，何者正確？", "A": "美國東岸屬地中海型氣候，夏季乾熱", "B": "美國東岸屬寒帶氣候，終年嚴寒", "C": "美國東岸不是溫帶海洋性氣候，東部以副熱帶濕潤與溫帶大陸性氣候為主", "D": "美國東岸是典型的溫帶海洋性氣候，終年溫和多雨", "ans": "C", "expl": "美國東岸不是溫帶海洋性，這是課本明確提醒的陷阱；東部是副熱帶濕潤與溫帶大陸性。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "美國東岸的氣候", "type": "觀念陷阱"}, {"q": 273, "lesson": "L3", "stem": "【圖表判讀】小華看到課本一張與「加拿大的法語區」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "加拿大另有法語區，位於魁北克", "B": "加拿大法語區位於安大略省", "C": "加拿大法語區位於溫哥華所在的卑詩省", "D": "加拿大沒有法語區，全國都只講英語", "ans": "A", "expl": "魁北克是加拿大法語區；安大略、卑詩、無法語區皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "加拿大的法語區", "type": "圖表判讀"}, {"q": 291, "lesson": "L3", "stem": "【圖表判讀】小華看到課本一張與「小麥區南北分區」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "北美洲小麥區南北都是春小麥，沒有冬小麥", "B": "北美洲小麥區南北都是冬小麥，沒有春小麥", "C": "北美洲小麥區是北部春小麥、南部冬小麥", "D": "北美洲小麥區是北部冬小麥、南部春小麥", "ans": "C", "expl": "北部春小麥、南部冬小麥，順序不可寫反；全是春小麥或全是冬小麥皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "小麥區南北分區", "type": "圖表判讀"}, {"q": 294, "lesson": "L3", "stem": "【地圖判讀】小華看到課本一張與「堪薩斯與冬小麥」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "堪薩斯是乳酪帶的核心產區", "B": "堪薩斯是冬小麥的核心產區", "C": "堪薩斯是春小麥的核心產區", "D": "堪薩斯是棉花帶的核心產區", "ans": "B", "expl": "堪薩斯為冬小麥核心；春小麥在北部，棉花帶在南部，乳酪帶在五大湖區。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "堪薩斯與冬小麥", "type": "地圖判讀"}, {"q": 310, "lesson": "L4", "stem": "下列關於「安地斯山脈的地位」的敘述，何者正確？", "A": "安地斯山脈是世界最短的山脈", "B": "安地斯山脈是世界最高的山脈（指平均海拔世界第一）", "C": "安地斯山脈只是南美洲的一座小丘陵", "D": "安地斯山脈是世界最長的山脈", "ans": "D", "expl": "安地斯山＝世界最長的山脈；最短、最高、丘陵皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "安地斯山脈的地位", "type": "觀念陷阱"}, {"q": 319, "lesson": "L4", "stem": "下列關於「亞馬孫平原的位置」的敘述，何者正確？", "A": "亞馬孫平原位於南美洲北部（巴西、秘魯一帶）", "B": "亞馬孫平原位於北美洲南部（墨西哥一帶）", "C": "亞馬孫平原位於非洲中部（剛果一帶）", "D": "亞馬孫平原位於亞洲東南部", "ans": "A", "expl": "亞馬孫雨林位置寫「南美洲（巴西、秘魯一帶）」；北美、非洲、亞洲皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "亞馬孫平原的位置", "type": "觀念陷阱"}, {"q": 325, "lesson": "L4", "stem": "下列關於「亞馬孫河的地位」的敘述，何者正確？", "A": "亞馬孫河是世界最小的河流", "B": "亞馬孫河是鹹水河，注入大西洋時還是鹹水", "C": "亞馬孫河是流量最大的河流", "D": "亞馬孫河是長度最長的河流", "ans": "C", "expl": "亞馬孫河是「流量最大的河流」，不要寫「最長」；最小、鹹水皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "亞馬孫河的地位", "type": "觀念陷阱"}, {"q": 350, "lesson": "L4", "stem": "下列關於「阿他加馬沙漠的成因」的敘述，何者錯誤？", "A": "阿他加馬沙漠位於南美洲西岸、安地斯山以西", "B": "阿他加馬沙漠的成因只是緯度高所以乾燥", "C": "阿他加馬沙漠的成因是副熱帶高壓籠罩加上祕魯涼流（寒流）影響，空氣乾燥", "D": "阿他加馬沙漠是世界上最乾燥的地區之一", "ans": "B", "expl": "阿他加馬沙漠位於南美洲西岸、安地斯山以西，是世界上最乾燥的地區之一，成因是副熱帶高壓籠罩加上祕魯涼流影響，空氣乾燥。正確選項即題幹所問的錯誤陳述（只是緯度高所以乾燥是錯的）；其餘三個選項皆為課本事實。", "kp": "阿他加馬沙漠的成因", "type": "觀念陷阱"}, {"q": 355, "lesson": "L4", "stem": "下列關於「巴拿馬運河」的敘述，何者正確？", "A": "巴拿馬運河連接太平洋與大西洋，縮短美洲東西岸航程", "B": "巴拿馬運河連接太平洋與印度洋", "C": "巴拿馬運河連接大西洋與北冰洋", "D": "巴拿馬運河位於南美洲南部，連接兩條河流", "ans": "A", "expl": "巴拿馬運河連接太平洋與大西洋；印度洋、北冰洋、南部內河皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "巴拿馬運河", "type": "觀念陷阱"}, {"q": 364, "lesson": "L4", "stem": "下列關於「巴西的語言陷阱」的敘述，何者正確？", "A": "巴西沒有官方語言，各地語言都不同", "B": "巴西講葡萄牙語，不是西班牙語", "C": "巴西講西班牙語，不是葡萄牙語", "D": "巴西講英語，不是葡萄牙語", "ans": "B", "expl": "巴西講葡萄牙語是必考陷阱；講西語、英語、無官方語言皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "巴西的語言陷阱", "type": "觀念陷阱"}, {"q": 378, "lesson": "L4", "stem": "【地圖判讀】小華看到課本一張與「麥士蒂索的分布」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "麥士蒂索只分布在歐洲，與中南美洲無關", "B": "麥士蒂索是北美洲因紐特人的另一種稱呼", "C": "麥士蒂索在中南美洲各國的比例完全相同，沒有差異", "D": "麥士蒂索在許多國家占相當比例（尤以墨西哥、中美洲為多），但各國比例差異很大", "ans": "D", "expl": "正確表述是「在許多國家占相當比例（尤以墨西哥、中美洲為多），但各國比例差異很大」，不要寫成全區多數；歐洲、因紐特、比例相同皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "麥士蒂索的分布", "type": "地圖判讀"}, {"q": 381, "lesson": "L4", "stem": "【圖表判讀】小華看到課本一張與「馬雅文明」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "馬雅文明位於墨西哥，以阿茲特克帝國聞名", "B": "馬雅文明位於歐洲，以奧運聞名", "C": "馬雅文明位於中美洲，以曆法聞名", "D": "馬雅文明位於安地斯山，以梯田聞名", "ans": "C", "expl": "馬雅＝中美洲、曆法；梯田是印加，墨西哥是阿茲特克，奧運是希臘。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "馬雅文明", "type": "圖表判讀"}, {"q": 386, "lesson": "L4", "stem": "下列關於「印加文明」的敘述，何者錯誤？", "A": "印加文明分布於南美洲西部", "B": "印加文明位於中美洲，以曆法聞名", "C": "印加文明位於安地斯山，以梯田聞名", "D": "印加人修築了完善的道路系統", "ans": "B", "expl": "印加文明分布於南美洲西部、安地斯山地區，以梯田聞名，並修築完善的道路系統。正確選項即題幹所問的錯誤陳述（位於中美洲、以曆法聞名是錯的；曆法是馬雅，墨西哥是阿茲特克）；其餘三個選項皆為課本事實。", "kp": "印加文明", "type": "觀念陷阱"}, {"q": 393, "lesson": "L4", "stem": "【圖表判讀】小華看到課本一張與「巴西咖啡」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "巴西不產咖啡，咖啡產自歐洲", "B": "巴西咖啡是世界最大的蔗糖產國", "C": "巴西咖啡是世界最大的咖啡產國", "D": "巴西咖啡產量很少，在世界排名很後面", "ans": "C", "expl": "巴西咖啡＝世界最大產國；產量少、不產、蔗糖皆錯。 正確選項即課本事實；其餘三個選項分別混淆了其他地區、其他氣候／產業／文明，或把順序、條件寫反，作答時先排除與題幹地區、條件不符的選項。", "kp": "巴西咖啡", "type": "圖表判讀"}];
+var qi = 0, score = 0, answered = false, wrong = [];
+var qarea = document.getElementById('qarea'), qfb = document.getElementById('qfb'),
+    qnext = document.getElementById('qnext'), qcount = document.getElementById('qcount'),
+    qbar = document.getElementById('qbar'), qresult = document.getElementById('qresult');
+var LESSON_NAME = {L1:'L1 歐洲（一）', L2:'L2 歐洲（二）與俄羅斯', L3:'L3 北美洲', L4:'L4 中南美洲'};
+function renderQ(){
+  answered = false;
+  var q = QUIZ[qi];
+  qcount.textContent = '第 ' + (qi+1) + ' / ' + QUIZ.length + ' 題（題庫 Q' + q.q + '）';
+  qbar.style.width = (qi / QUIZ.length * 100) + '%';
+  qfb.className = 'feedback'; qfb.innerHTML = '';
+  qnext.style.display = 'none'; qresult.innerHTML = '';
+  var html = '<div class="qmeta"><span class="pill pill-lesson">' + LESSON_NAME[q.lesson] + '</span><span class="pill">題型：' + q.type + '</span><span class="pill">知識點：' + q.kp + '</span></div>';
+  html += '<p class="stem"></p><div class="opts">';
+  ['A','B','C','D'].forEach(function(L){
+    html += '<button type="button" class="opt" data-l="' + L + '"><span class="letter">' + L + '</span><span class="otext"></span></button>';
+  });
+  html += '</div>';
+  qarea.innerHTML = html;
+  qarea.querySelector('.stem').textContent = q.stem;
+  qarea.querySelectorAll('.opt').forEach(function(btn){
+    btn.querySelector('.otext').textContent = q[btn.getAttribute('data-l')];
+    btn.addEventListener('click', function(){ pick(btn, q); });
+  });
+}
+function pick(btn, q){
+  if (answered) return;
+  answered = true;
+  var chosen = btn.getAttribute('data-l');
+  var right = chosen === q.ans;
+  qarea.querySelectorAll('.opt').forEach(function(b){
+    b.disabled = true;
+    if (b.getAttribute('data-l') === q.ans) b.classList.add('opt-right');
+  });
+  if (right) { score++; } else { btn.classList.add('opt-wrong'); wrong.push(q); }
+  qfb.className = 'feedback fb-show ' + (right ? 'fb-ok' : 'fb-no');
+  qfb.innerHTML = '<p class="verdict">' + (right ? '答對了！' : '答錯了，正確答案是 ' + q.ans) + '</p><p></p><p class="small"></p>';
+  qfb.querySelectorAll('p')[1].textContent = '詳解：' + q.expl;
+  qfb.querySelectorAll('p')[2].textContent = '知識點：' + q.kp + '｜題型：' + q.type + '｜題庫編號 Q' + q.q;
+  qbar.style.width = ((qi+1) / QUIZ.length * 100) + '%';
+  qnext.textContent = (qi === QUIZ.length - 1) ? '看成績' : '下一題';
+  qnext.style.display = 'inline-flex';
+}
+qnext.addEventListener('click', function(){
+  if (qi < QUIZ.length - 1) { qi++; renderQ(); }
+  else {
+    qarea.innerHTML = ''; qfb.className = 'feedback'; qnext.style.display = 'none';
+    qcount.textContent = '測驗完成';
+    var html = '<p class="score-big">' + score + ' / ' + QUIZ.length + ' 分</p>';
+    if (wrong.length === 0) { html += '<p>全對！把這股手感帶進考場：先走一遍六站路徑，再逐題圈限定詞。</p>'; }
+    else {
+      html += '<p>錯題知識點（回對應站重讀故事與對比表）：</p><ul>';
+      wrong.forEach(function(q){ html += '<li>Q' + q.q + '（' + LESSON_NAME[q.lesson] + '）' + q.kp + '——正確答案 ' + q.ans + '</li>'; });
+      html += '</ul>';
+    }
+    qresult.innerHTML = html;
+  }
+});
+document.getElementById('qrestart').addEventListener('click', function(){
+  qi = 0; score = 0; wrong = []; renderQ();
+});
+renderQ();
+</script>
+</body>
+</html>
