@@ -1,0 +1,1302 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>九年級地理第三冊高效記憶版</title>
+    <style>
+:root{
+  --bg:#f4f6f3; --panel:#ffffff; --panel2:#eef3ee; --ink:#1c2b26; --ink2:#43564e;
+  --line:#cfdcd2; --teal:#0d6e63; --teal-soft:#dcefe9; --rust:#bc5227; --rust-soft:#fbe9dd;
+  --gold:#a97b12; --gold-soft:#f7ecd2; --blue:#2b5f8a; --blue-soft:#e0ecf5;
+  --good:#177245; --good-soft:#e2f3e8; --bad:#b3352b; --bad-soft:#fbe7e4;
+  --shadow:0 2px 10px rgba(20,50,40,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#101613; --panel:#182019; --panel2:#1e2a20; --ink:#e8efe9; --ink2:#b3c4b6;
+    --line:#33473a; --teal:#4cc2b0; --teal-soft:#173b34; --rust:#eda06f; --rust-soft:#40281a;
+    --gold:#e3bc55; --gold-soft:#3d3417; --blue:#84b6dd; --blue-soft:#1d3247;
+    --good:#6fd598; --good-soft:#173527; --bad:#f0937f; --bad-soft:#402019;
+    --shadow:0 2px 10px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.75;font-size:16px}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px 64px}
+h1,h2,h3{font-family:"Noto Serif TC","Noto Sans TC",serif;line-height:1.35}
+h1{font-size:clamp(1.7rem,5.5vw,2.6rem);margin:.2em 0 .3em;font-weight:900}
+h2{font-size:clamp(1.35rem,4vw,1.8rem);margin:0 0 .4em}
+h3{font-size:1.12rem;margin:0 0 .35em}
+p{margin:.4em 0}
+.small{font-size:.88rem;color:var(--ink2)}
+.hero{padding:28px 0 8px}
+.hero .scope{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--rust);border-radius:10px;padding:14px 18px;box-shadow:var(--shadow)}
+.hero .scope strong{color:var(--rust)}
+.lede{font-size:1.06rem;color:var(--ink2);max-width:46em}
+.master{background:var(--teal);color:#fff;border-radius:12px;padding:16px 20px;margin:18px 0 6px}
+.master .big{font-size:1.15rem;font-weight:900}
+.master p{color:#eafaf5}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+nav.toc a{display:inline-flex;align-items:center;min-height:2.25rem;padding:4px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}
+nav.toc a:hover{border-color:var(--teal);color:var(--teal)}
+section{margin-top:44px}
+.sec-head{border-bottom:3px solid var(--teal);padding-bottom:6px;margin-bottom:14px}
+.sec-head .kicker{color:var(--teal);font-weight:900;font-size:.85rem;letter-spacing:.12em}
+figure.diagram{margin:14px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--shadow)}
+figure.diagram svg{width:100%;height:auto;display:block}
+figure.diagram figcaption{font-size:.88rem;color:var(--ink2);margin-top:8px}
+.station{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:22px 0;box-shadow:var(--shadow)}
+.station .st-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;border-bottom:2px dashed var(--line);padding-bottom:10px;margin-bottom:12px}
+.station .st-no{background:var(--rust);color:#fff;font-weight:900;border-radius:8px;padding:2px 12px;font-size:.95rem}
+.station .st-where{color:var(--ink2);font-size:.9rem;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:12px 0}
+.mcard{background:var(--panel2);border-radius:10px;padding:14px 16px;border-top:5px solid var(--teal)}
+.mcard h3{color:var(--teal)}
+.mcard .story{font-size:.96rem}
+.mcard .vs{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:.92rem;margin:8px 0}
+.mcard .vs b{color:var(--rust)}
+.mcard .kou{background:var(--gold-soft);border-radius:8px;padding:8px 12px;font-weight:700;font-size:.95rem}
+.mcard .kou .kou-label{color:var(--gold);font-weight:900}
+.mcard .note{font-size:.88rem;color:var(--ink2)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags .tag{font-size:.78rem;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--teal-soft);color:var(--teal)}
+table.cmp{width:100%;border-collapse:collapse;margin:12px 0;font-size:.94rem;background:var(--panel)}
+table.cmp caption{text-align:left;font-weight:900;padding:6px 2px;color:var(--teal)}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.cmp thead th{background:var(--teal-soft);color:var(--ink)}
+.tblwrap{overflow-x:auto}
+.chain-note{background:var(--blue-soft);border-radius:10px;padding:12px 16px;font-size:.95rem}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.flip{display:block;perspective:900px;background:none;border:none;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+.flip .flip-inner{display:block;position:relative;width:100%;min-height:235px;transform-style:preserve-3d;transition:transform .55s}
+.flip .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);box-shadow:var(--shadow);overflow:auto}
+.flip .front{background:var(--panel)}
+.flip .back{background:var(--teal-soft);transform:rotateY(180deg)}
+.flip .lesson{align-self:flex-start;font-size:.75rem;font-weight:900;border-radius:999px;padding:1px 10px;background:var(--rust-soft);color:var(--rust)}
+.flip .q{font-weight:700;font-size:1rem}
+.flip .a{font-size:.95rem}
+.flip .hint{margin-top:auto;font-size:.78rem;color:var(--ink2)}
+.flip-on .flip-inner{transform:rotateY(180deg)}
+@media (prefers-color-scheme: dark){ figure.diagram{background:#edf1ea} figure.diagram figcaption{color:#43564e} }
+@media (prefers-reduced-motion: reduce){ .flip .flip-inner{transition:none} html{scroll-behavior:auto} }
+.quizbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.quizbox .qmeta{display:flex;flex-wrap:wrap;gap:8px;font-size:.82rem;font-weight:700}
+.quizbox .qmeta .pill{border-radius:999px;padding:2px 12px;background:var(--blue-soft);color:var(--blue)}
+.quizbox .qmeta .pill-lesson{background:var(--rust-soft);color:var(--rust)}
+.quizbox .stem{font-size:1.08rem;font-weight:700;margin:12px 0}
+.opts{display:grid;gap:10px}
+.opts .opt{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--panel2);border:2px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit;cursor:pointer;color:var(--ink);width:100%}
+.opts .opt .letter{font-weight:900;color:var(--teal);flex:none}
+.opts .opt:hover{border-color:var(--teal)}
+.opts .opt-right{border-color:var(--good);background:var(--good-soft)}
+.opts .opt-wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opts .opt:disabled{cursor:default;opacity:.92}
+.feedback{border-radius:10px;padding:12px 16px;margin-top:14px;font-size:.95rem;display:none}
+.fb-show{display:block}
+.fb-ok{background:var(--good-soft)}
+.fb-no{background:var(--bad-soft)}
+.feedback .verdict{font-weight:900}
+.progress{height:10px;background:var(--panel2);border-radius:99px;overflow:hidden;margin:10px 0}
+.progress .bar{height:100%;background:var(--teal);width:0%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--teal);color:#fff;border:none;border-radius:10px;padding:10px 22px;font:inherit;font-weight:900;cursor:pointer;min-height:2.75rem}
+.btn-sub{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.score-big{font-size:2rem;font-weight:900;color:var(--teal)}
+.actgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.act{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:var(--shadow)}
+.act .time{font-weight:900;color:var(--rust)}
+.why{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:10px;padding:14px 18px;margin:12px 0}
+.why .step{margin:6px 0}
+.why .arrow{color:var(--gold);font-weight:900}
+ul.checks{list-style:none;padding:0;margin:10px 0}
+ul.checks li{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}
+ul.checks li::before{content:"□ ";font-weight:900;color:var(--teal)}
+.phase{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
+.phase h3 .ph-total{color:var(--rust)}
+.phase .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.phase .col{background:var(--panel2);border-radius:10px;padding:12px 16px}
+.phase .col h4{margin:0 0 6px;font-size:1rem}
+.phase ul{margin:6px 0;padding-left:1.2em}
+.phase .min{font-weight:700;color:var(--teal)}
+.totalbar{background:var(--rust);color:#fff;border-radius:12px;padding:16px 20px;font-weight:700}
+.totalbar .grand{font-size:1.25rem;font-weight:900}
+.strat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
+.strat h3{color:var(--teal)}
+.strat .lbl{font-weight:900;color:var(--rust)}
+.strat .chk{display:inline-flex;align-items:center;gap:.35em;cursor:pointer;min-height:2rem}
+.strat .chk input{width:1.15rem;height:1.15rem;margin:0;flex:none;accent-color:var(--teal);cursor:pointer}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:14px;color:var(--ink2);font-size:.88rem}
+.redline{background:var(--bad-soft);border-radius:10px;padding:12px 16px;font-size:.94rem}
+.angle{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.angle h3{color:var(--teal)}
+    </style>
+  </head>
+  <body>
+  <div class="wrap">
+<header class="hero">
+  <h1>九年級地理第三冊高效記憶版</h1>
+  <p class="lede">康軒地理第三冊 L1–L6 全冊總複習（八年級上學期，中國＋東北亞）：把六課、14 小節重組成一趟「下階梯、跨海」的旅程——從青藏高原頂端出發，順著三級階梯一步一步走下東部沿海，每下一階，氣候變濕潤、人變多、工廠變多；走到出海口，貨輪把「中國製造」運向全世界；最後搭船跨海，同一陣季風把故事帶到日本與朝鮮半島。回想時在腦中重走這條路，六站依序浮現。</p>
+  <div class="scope">
+    <p><strong>考試：</strong>116 年國中教育會考，2027 年 5 月 15 日（六）～16 日（日），<strong>社會科在 5 月 15 日第一天</strong>。</p>
+    <p><strong>範圍聲明：</strong>南科國中未公布範圍表，本文件範圍依康軒課本目錄推斷，以任課教師公告為準。</p>
+    <p><strong>段考切分（參考他校 115 學年度進度，僅供參考）：</strong>第一次段考約第 1–2 課；第二次段考約第 3–4 課；第三次段考約第 5–6 課。南科國中實際切分以教師公告為準。</p>
+    <p><strong>版本註記：</strong>本文件以 115 版（114 年修訂，教研書字第 1141400951 號）為準。南科國中九年級學生在 114 學年度八上時使用的是否即此修訂版，待查證——建議以學生手邊課本實體目錄最終確認；若為 113 版舊編排，L1 為「中國的自然環境與傳統維生方式」（1-1 自然環境／1-2 傳統維生方式）、L3 只有 2 小節（工業條件／經濟核心），須按版本差異對照調整，本頁小節標題一律用 115 版。</p>
+    <p><strong>提醒：</strong>正式內容以課本與南科老師發的範圍為準；若老師的範圍與本頁有出入，以老師的為準。</p>
+  </div>
+  <div class="master">
+    <p class="big">全冊一句話主線</p>
+    <p>地形決定氣候與人口分布，人口與政策決定產業位置，產業升級把中國推向世界，同一陣季風再把故事帶到東北亞。</p>
+  </div>
+  <nav class="toc">
+    <a href="#chain">因果鏈・六站路徑</a>
+    <a href="#stations">六站組塊</a>
+    <a href="#master-tables">陷阱・跨章連結</a>
+    <a href="#flips">翻牌卡 30 張</a>
+    <a href="#quiz">測驗 60 題</a>
+    <a href="#coding">編碼活動</a>
+    <a href="#plan">會考衝刺計畫</a>
+    <a href="#strategy">題型攻略</a>
+  </nav>
+  <h3 style="margin-top:20px">本次不考（排除清單，總複習時另排進度）</h3>
+  <div class="tblwrap">
+  <table class="cmp">
+    <thead><tr><th>排除內容</th><th>歸屬</th><th>備註</th></tr></thead>
+    <tbody>
+      <tr><td>東南亞、南亞、西亞與北非、漠南非洲（自然環境、伊斯蘭文化、動盪與展望）</td><td>第四冊第 1–6 課</td><td>八下；最容易誤植進第三冊的一冊</td></tr>
+      <tr><td>歐洲（一）（二）與俄羅斯、北美洲、中南美洲、大洋洲（三大島群、紐西蘭、澳洲）、兩極地區與全球氣候變遷</td><td>第五冊第 1–6 課</td><td>九上</td></tr>
+      <tr><td>臺灣地理（位置、地形、氣候、水文、人口、產業、區域發展）</td><td>第一、二冊</td><td>七年級</td></tr>
+      <tr><td>臺灣地名文化、農業與食品安全等總複習專題</td><td>第六冊</td><td>九下</td></tr>
+      <tr><td>舊版（99 課綱）課次：如第三冊 L5 大洋洲、L6 環境問題等舊編排</td><td>舊版課綱</td><td>大洋洲在舊版屬第三冊，現行版屬第五冊，不可沿用舊記憶</td></tr>
+      <tr><td>他版（翰林、南一）特有編排：如南一版的單元制、大洋洲與兩極單元</td><td>他版</td><td>不可混入康軒版範圍</td></tr>
+      <tr><td>113 舊版小節切分：L1「中國的自然環境與傳統維生方式」（1-1 自然環境／1-2 傳統維生方式）、L3 僅 2 小節</td><td>113 版</td><td>本文件以 115 版為準，舊版切分僅作對照，不作複習範圍</td></tr>
+    </tbody>
+  </table>
+  </div>
+</header>
+
+<section id="chain">
+  <div class="sec-head"><span class="kicker">位置記憶法 ・ LOCI</span><h2>全冊因果鏈：六站位置記憶路徑</h2></div>
+  <p>把整冊想成一趟由西向東「下階梯、再跨海」的旅程：站在青藏高原頂端，順著三級階梯走下東部沿海，再搭船跨海到日本與朝鮮半島。每到一站，站裡的知識就掛在那個地點上——回想時只需要在腦中重走這條路，六站依序浮現，站內的組塊、故事與對比表會跟著被提取出來。站與站之間是真的因果，不是課次羅列：地形決定氣候與人口，人口與政策決定產業，產業升級把中國推向世界，同一陣季風再把故事帶到東北亞；最後日本工廠外移，又回頭餵大了中國的世界工廠，鏈條閉合。</p>
+  <figure class="diagram">
+    <svg viewBox="0 0 960 320" role="img" aria-label="六站路徑圖：由青藏高原頂端順三級階梯下到東部沿海，再跨海到日本與朝鮮半島">
+      <path d="M70 60 L300 60 L300 120 L540 120 L540 180 L760 180" fill="none" stroke="#0d6e63" stroke-width="5"/>
+      <path d="M760 180 C 830 170, 850 130, 900 105" fill="none" stroke="#2b5f8a" stroke-width="4" stroke-dasharray="9 7"/>
+      <polygon points="900,105 872,102 884,124" fill="#2b5f8a"/>
+      <text x="70" y="38" font-size="13" font-weight="700" fill="#43564e">青藏高原（起點）</text>
+      <text x="640" y="225" text-anchor="middle" font-size="13" fill="#43564e">東部沿海</text>
+      <text x="795" y="80" font-size="13" fill="#43564e">日本／朝鮮半島</text>
+      <circle cx="120" cy="60" r="25" fill="#bc5227"/><text x="120" y="67" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">1</text>
+      <circle cx="360" cy="120" r="25" fill="#bc5227"/><text x="360" y="127" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">2</text>
+      <circle cx="480" cy="120" r="25" fill="#0d6e63"/><text x="480" y="127" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">3</text>
+      <circle cx="640" cy="180" r="25" fill="#bc5227"/><text x="640" y="187" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">4</text>
+      <circle cx="845" cy="140" r="25" fill="#0d6e63"/><text x="845" y="147" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">5</text>
+      <circle cx="905" cy="215" r="25" fill="#bc5227"/><text x="905" y="222" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">6</text>
+      <text x="120" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 1 站</text>
+      <text x="120" y="277" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">季風國</text>
+      <text x="300" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 2 站</text>
+      <text x="300" y="277" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">人口天平</text>
+      <text x="480" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 3 站</text>
+      <text x="480" y="277" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">農田到工廠</text>
+      <text x="640" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 4 站</text>
+      <text x="640" y="277" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">世界工廠</text>
+      <text x="845" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 5 站</text>
+      <text x="845" y="277" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">島國半島</text>
+      <text x="908" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 6 站</text>
+      <text x="908" y="277" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">漢江奇蹟</text>
+      <text x="480" y="312" text-anchor="middle" font-size="13" fill="#43564e">方向：由西向東下階梯，再跨海——階梯生季風、季風養人口、人口聚產業、產業出世界</text>
+    </svg>
+    <figcaption>圖 1：六站路徑圖。地形西高東低、三級階梯（站 1）→季風與秦嶺—淮河線（站 1）→人口東多西少（站 2）→農牧、工業、經濟核心聚在東部（站 3）→改革開放、世界工廠變世界市場（站 4）→同一陣季風吹過東北亞（站 5）→加工貿易與漢江奇蹟，日本工廠外移回頭餵大世界工廠（站 6，鏈條閉合回站 4）。</figcaption>
+  </figure>
+  <div class="tblwrap">
+  <table class="cmp">
+    <caption>六站一覽：站名、對應課次、一句話因果</caption>
+    <thead><tr><th>站</th><th>站名</th><th>對應課次</th><th>一句話因果</th></tr></thead>
+    <tbody>
+      <tr><td>第 1 站</td><td>三級階梯上的季風國</td><td>L1 中國的自然環境（1-1 地形、1-2 氣候）</td><td>地勢西高東低、三級階梯，決定河流向東流、階梯交界能發電；季風決定降水東南多、西北少，秦嶺—淮河線劃出南北。</td></tr>
+      <tr><td>第 2 站</td><td>東多西少的人口天平</td><td>L2 中國的人口成長與文化遷移（2-1 人口特徵、2-2 解決人口問題、2-3 近代人口向外遷移）</td><td>氣候與地形讓人口東多西少（黑河—騰衝線）；人口先太多、後太老，政策由一胎化轉向二孩、三孩；多餘的人口向外走，下南洋、赴美修鐵路。</td></tr>
+      <tr><td>第 3 站</td><td>從農田到工廠的東移</td><td>L3 中國的產業發展與地區差異（3-1 農牧業、3-2 工業條件、3-3 經濟核心）</td><td>秦嶺—淮河線以南種稻、以北種麥，400 毫米線以東農耕、以西畜牧；東部人口、礦產、政策齊全，工業基地與經濟核心都聚在東部沿海。</td></tr>
+      <tr><td>第 4 站</td><td>世界工廠變世界市場</td><td>L4 中國的經濟發展與全球關連（4-1 世界工業角色轉變、4-2 與全球關連）</td><td>沿海經濟核心率先開放：1978 改革開放→1980 經濟特區→2001 加入 WTO，中國先靠代工當世界工廠，再靠內需與高科技轉向世界市場，一帶一路連向全球。</td></tr>
+      <tr><td>第 5 站</td><td>季風吹過的島國與半島</td><td>L5 東北亞的自然環境（5-1 自然環境特色、5-2 環境影響日韓文化）</td><td>同一陣季風吹過東北亞：日本多火山地震、朝鮮半島東高西低、蒙古草原戈壁；環境直接長成文化——地震長出木造和室，寒冬長出暖炕與泡菜。</td></tr>
+      <tr><td>第 6 站</td><td>加工貿易與漢江奇蹟</td><td>L6 東北亞的經濟發展（6-1 日本產業、6-2 朝鮮半島產業）</td><td>日本資源貧乏、靠加工貿易出口，南韓靠財閥與五年計畫創造漢江奇蹟，北韓計畫經濟、封閉落後；日本工廠外移至中國，正是站 4 世界工廠的來源之一，鏈條閉合。</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="chain-note">
+    <p><strong>六站總複誦口訣：</strong>「階梯生季風、季風養人口、人口聚產業、產業出世界、季風到東北亞、島國拚出口。」六句對應六站，邊念邊在腦中由西向東下階梯、再跨海走一遍路徑。</p>
+  </div>
+</section>
+
+<section id="stations">
+  <div class="sec-head"><span class="kicker">組塊 ・ CHUNKS A–F</span><h2>六站組塊：18 個記憶點，五種方法一起用</h2></div>
+  <p>每一站是一個組塊，每個記憶點同時用上組塊、位置記憶、故事、口訣與對比表——標籤只標這個記憶點實際有的方法，沒有口訣的點不標「諧音／口訣」，內容不在對比表裡的點不標「對比表格」。先讀精華表建立全貌，再用記憶點的故事與口訣把最容易考、最容易混的配對釘住。</p>
+
+  <article class="station" id="st1">
+    <div class="st-head"><span class="st-no">第 1 站</span><h3>三級階梯上的季風國</h3><span class="st-where">L1 中國的自然環境（1-1 地形、1-2 氣候）｜位置記憶：站在青藏高原頂端，腳下是世界屋脊，面前是三級階梯一路向東下到大海。</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 A｜L1 中國的自然環境</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>地勢</td><td>西高東低，呈三級階梯狀；地勢＝高低起伏，地形＝種類（山地、高原、盆地、平原、丘陵）</td></tr>
+        <tr><td>第一階梯</td><td>青藏高原、柴達木盆地；平均海拔 4,000 公尺以上；「世界屋脊」</td></tr>
+        <tr><td>第二階梯</td><td>內蒙古高原、黃土高原、雲貴高原；塔里木盆地、準噶爾盆地、四川盆地；海拔約 1,000–2,000 公尺</td></tr>
+        <tr><td>第三階梯</td><td>東北平原、華北平原、長江中下游平原；東南丘陵；海拔多在 500 公尺以下</td></tr>
+        <tr><td>階梯界線</td><td>一、二階梯：昆侖山—祁連山—橫斷山脈；二、三階梯：大興安嶺—太行山—巫山—雪峰山</td></tr>
+        <tr><td>地形占比</td><td>山地約 33%、高原約 26%、盆地約 19%、平原約 12%、丘陵約 10%；山區（山地＋丘陵＋崎嶇高原）約占 2/3</td></tr>
+        <tr><td>四大高原／盆地／平原</td><td>高原：青藏、內蒙古、黃土、雲貴；盆地：塔里木（最大）、準噶爾、柴達木（地勢最高）、四川（紫色盆地）；平原：東北（最大）、華北、長江中下游</td></tr>
+        <tr><td>極值</td><td>珠穆朗瑪峰 8,848.86 公尺（2020 年中尼共同公布），世界最高峰；吐魯番盆地艾丁湖低於海平面約 154 公尺，中國陸地最低點</td></tr>
+        <tr><td>地勢影響</td><td>河流多由西向東流、注入太平洋；階梯交界落差大、適合水力發電（長江三峽、黃河龍羊峽）；下游平原平坦、水流平緩、適合航運（長江下游）；有利海洋濕潤氣流深入內陸；山區廣大→可耕地比例低、交通建設成本高，山地也提供林、礦資源</td></tr>
+        <tr><td>氣候總特徵</td><td>季風氣候顯著；氣候類型複雜多樣；大陸性氣候明顯</td></tr>
+        <tr><td>季風</td><td>夏季東南季風（來自太平洋），帶來豐沛雨水；冬季西北季風（來自西伯利亞／蒙古高原），乾冷；夏雨冬乾（時間分布）、東南多西北少（空間分布）</td></tr>
+        <tr><td>氣溫</td><td>冬季南北溫差大（緯度＋冬季季風，漠河最冷）；夏季南北溫差小、普遍高溫；青藏高原因海拔高而涼爽</td></tr>
+        <tr><td>秦嶺—淮河線</td><td>1 月均溫 0°C 等溫線；800 毫米等雨量線（以課本為準）；南方／北方、亞熱帶／暖溫帶、濕潤／半濕潤、水田／旱田的分界</td></tr>
+        <tr><td>等雨量線</td><td>500 毫米＝季風區與非季風區分界；400 毫米＝半濕潤與半乾旱、農耕區與畜牧區分界（大興安嶺—陰山—賀蘭山—巴顏喀拉山—岡底斯山一線）；250 毫米＝草原與沙漠分界</td></tr>
+        <tr><td>氣候類型</td><td>由南而北、由東而西：熱帶季風（海南、雷州半島、雲南南部）→亞熱帶季風（秦嶺—淮河以南）→溫帶季風（秦嶺—淮河以北）→溫帶大陸性（西北內陸）→高原山地氣候（青藏高原）；乾濕地區：濕潤、半濕潤、半乾旱、乾旱四區</td></tr>
+        <tr><td>兩河</td><td>長江＝最長、水量最大；黃河＝含沙量大，下游形成「地上河」；新疆「朝穿皮襖午穿紗」：大陸性氣候、日夜溫差大</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 300" role="img" aria-label="三級階梯剖面圖：第一階梯青藏高原四千公尺以上，第二階梯一千至兩千公尺，第三階梯五百公尺以下">
+        <path d="M60 70 H340 V140 H620 V205 H900" fill="none" stroke="#0d6e63" stroke-width="5"/>
+        <path d="M120 95 C 300 110, 500 165, 700 215 S 860 240, 895 242" fill="none" stroke="#2b5f8a" stroke-width="3"/>
+        <polygon points="895,242 868,232 870,252" fill="#2b5f8a"/>
+        <text x="90" y="45" font-size="14" font-weight="700" fill="#1c2b26">第一階梯</text>
+        <text x="90" y="115" font-size="13" fill="#43564e">青藏高原</text>
+        <text x="90" y="135" font-size="13" fill="#43564e">4,000 公尺以上</text>
+        <text x="400" y="115" font-size="14" font-weight="700" fill="#1c2b26">第二階梯</text>
+        <text x="400" y="135" font-size="13" fill="#43564e">1,000–2,000 公尺</text>
+        <text x="680" y="180" font-size="14" font-weight="700" fill="#1c2b26">第三階梯</text>
+        <text x="680" y="200" font-size="13" fill="#43564e">500 公尺以下</text>
+        <text x="300" y="255" font-size="13" fill="#43564e">昆侖山—祁連山</text>
+        <text x="300" y="275" font-size="13" fill="#43564e">橫斷山脈</text>
+        <text x="600" y="255" font-size="13" fill="#43564e">大興安嶺—太行山</text>
+        <text x="600" y="275" font-size="13" fill="#43564e">巫山—雪峰山</text>
+        <text x="730" y="95" font-size="13" font-weight="700" fill="#2b5f8a">河流向東流</text>
+        <text x="730" y="115" font-size="13" font-weight="700" fill="#2b5f8a">注入太平洋</text>
+      </svg>
+      <figcaption>圖 2：三級階梯剖面圖。階梯交界落差大、適合水力發電；下游平原水流平緩、適合航運——問發電選階梯交界，問航運選下游平原。</figcaption>
+    </figure>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 300" role="img" aria-label="秦嶺淮河線與等雨量線示意圖：八百毫米秦嶺淮河線、五百毫米季風分界、四百毫米農牧分界、二百五十毫米草原沙漠分界">
+        <line x1="60" y1="90" x2="900" y2="90" stroke="#bc5227" stroke-width="5"/>
+        <line x1="60" y1="150" x2="900" y2="150" stroke="#0d6e63" stroke-width="3"/>
+        <line x1="60" y1="205" x2="900" y2="205" stroke="#a97b12" stroke-width="3"/>
+        <line x1="60" y1="255" x2="900" y2="255" stroke="#2b5f8a" stroke-width="3"/>
+        <text x="70" y="35" font-size="14" font-weight="700" fill="#bc5227">秦嶺—淮河線</text>
+        <text x="70" y="57" font-size="13" fill="#43564e">1 月均溫 0°C</text>
+        <text x="70" y="77" font-size="13" fill="#43564e">800 毫米</text>
+        <text x="330" y="57" font-size="13" fill="#43564e">以南：亞熱帶、水田、稻米</text>
+        <text x="330" y="120" font-size="13" fill="#43564e">以北：暖溫帶、旱田、小麥</text>
+        <text x="640" y="35" font-size="14" font-weight="700" fill="#0d6e63">500 毫米</text>
+        <text x="640" y="57" font-size="13" fill="#43564e">季風／非季風</text>
+        <text x="640" y="140" font-size="14" font-weight="700" fill="#a97b12">400 毫米</text>
+        <text x="640" y="162" font-size="13" fill="#43564e">農耕／畜牧</text>
+        <text x="640" y="228" font-size="14" font-weight="700" fill="#2b5f8a">250 毫米</text>
+        <text x="640" y="250" font-size="13" fill="#43564e">草原／沙漠</text>
+      </svg>
+      <figcaption>圖 3：秦嶺—淮河線與等雨量線。先認數字、再認功能：800 毫米是秦嶺—淮河線，500 毫米是季風／非季風，400 毫米是農／牧，250 毫米是草原／沙漠。</figcaption>
+    </figure>
+    <div class="cards">
+      <div class="mcard">
+        <h3>A-1 三級階梯，一步一階下東海</h3>
+        <p class="story">想像中國是一座三級大樓梯，站在最頂層（青藏高原，4,000 公尺以上）往東走，每下一階就矮一截：第二階是三大高原加三大盆地（1,000–2,000 公尺），第三階是三大平原加東南丘陵（500 公尺以下），走到底就踩進太平洋。樓梯的扶手是兩排山：上排扶手叫昆侖山—祁連山—橫斷山脈，下排扶手叫大興安嶺—太行山—巫山—雪峰山，扶手一換，階梯就換層。</p>
+        <div class="vs"><b>對照：</b>第一階梯只有青藏高原＋柴達木盆地 ↔ 第二階梯的高原是內蒙古、黃土、雲貴，青藏高原絕不在第二階梯；一、二階梯界線是昆侖—祁連—橫斷 ↔ 二、三階梯界線是大興安嶺—太行—巫山—雪峰，兩組不可互換。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>青藏柴達木、一階四千上；內黃雲貴、塔準四川、二階千二；東北華北長江、三階五百下；昆祁橫斷分一二、興太巫雪分二三。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 1 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 A-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>A-2 黃土千溝 vs 雲貴石林</h3>
+        <p class="story">想像第二階梯上有兩塊個性完全相反的地：東邊那塊（黃土高原）是風從遠方吹來黃土堆成的，土質疏鬆，雨水一沖就切出千溝萬壑，水土流失嚴重，當地人乾脆把房子挖進黃土崖壁裡，成了冬暖夏涼的窯洞；南邊那塊（雲貴高原）是石灰岩被高溫多雨溶出來的，地面被溶成石林、地下被溶出鐘乳石洞，崎嶇得只能住在山間小盆地「壩子」裡。</p>
+        <div class="vs"><b>對照：</b>黃土高原＝風積＋水蝕、千溝萬壑、窯洞 ↔ 雲貴高原＝石灰岩溶蝕、喀斯特、石林、壩子；成因、地貌、聚落三項全不同，題目常三項一起換。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>黃土風積水蝕、千溝萬壑住窯洞；雲貴石灰溶蝕、石林鐘乳住壩子。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 1 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 A-2）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>A-3 季風兩張臉與三條等雨量線</h3>
+        <p class="story">想像季風是一年換兩張臉的風：夏天那張臉從太平洋吹來，暖濕多雨，是東南季風；冬天那張臉從西伯利亞吹來，乾冷，是西北季風。夏天多雨、冬天少雨叫「夏雨冬乾」，說的是時間；東南多雨、西北少雨叫「東南多、西北少」，說的是空間。雨量在地圖上畫出三條線：500 毫米線是季風區與非季風區的分界，400 毫米線是農耕與畜牧的分界，250 毫米線是草原與沙漠的分界；還有一條最有名的線——秦嶺—淮河線，同時是 0°C 等溫線與 800 毫米等雨量線。</p>
+        <div class="vs"><b>對照：</b>夏雨冬乾是時間分布 ↔ 東南多、西北少是空間分布，兩者不可混答；500 毫米＝季風／非季風 ↔ 400 毫米＝農／牧 ↔ 250 毫米＝草原／沙漠，數字與功能要配對正確。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>夏東南、冬西北，夏雨冬乾、東南多西北少；五百季風、四百農牧、二五草漠，秦淮八百零度線。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 1 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 A-3）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 A-1 三級階梯與界線對照</caption>
+      <thead><tr><th>階梯</th><th>組成</th><th>海拔</th><th>界線</th></tr></thead>
+      <tbody>
+        <tr><td>第一階梯</td><td>青藏高原、柴達木盆地</td><td>4,000 公尺以上</td><td>下界：昆侖山—祁連山—橫斷山脈</td></tr>
+        <tr><td>第二階梯</td><td>內蒙古、黃土、雲貴高原＋塔里木、準噶爾、四川盆地</td><td>約 1,000–2,000 公尺</td><td>下界：大興安嶺—太行山—巫山—雪峰山</td></tr>
+        <tr><td>第三階梯</td><td>東北、華北、長江中下游平原＋東南丘陵</td><td>多在 500 公尺以下</td><td>（東臨海洋）</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 A-2 黃土 vs 雲貴高原對照</caption>
+      <thead><tr><th>項目</th><th>黃土高原</th><th>雲貴高原</th></tr></thead>
+      <tbody>
+        <tr><td>位置</td><td>第二階梯東部（山西、陝西一帶）</td><td>第二階梯南部（雲南、貴州）</td></tr>
+        <tr><td>成因</td><td>風力堆積黃土＋流水侵蝕</td><td>石灰岩受高溫多雨溶蝕</td></tr>
+        <tr><td>地貌</td><td>千溝萬壑、水土流失嚴重</td><td>喀斯特地形：石林、鐘乳石洞，地表崎嶇</td></tr>
+        <tr><td>聚落</td><td>窯洞（冬暖夏涼）</td><td>多「壩子」（山間小盆地）</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 A-3 等雨量線對照</caption>
+      <thead><tr><th>等雨量線</th><th>分界意義</th></tr></thead>
+      <tbody>
+        <tr><td>800 毫米</td><td>秦嶺—淮河線：南北、亞熱帶／暖溫帶、濕潤／半濕潤、水田／旱田</td></tr>
+        <tr><td>500 毫米</td><td>季風區與非季風區</td></tr>
+        <tr><td>400 毫米</td><td>半濕潤與半乾旱、農耕區與畜牧區</td></tr>
+        <tr><td>250 毫米</td><td>草原與沙漠</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="station" id="st2">
+    <div class="st-head"><span class="st-no">第 2 站</span><h3>東多西少的人口天平</h3><span class="st-where">L2 中國的人口成長與文化遷移（2-1 人口特徵、2-2 解決人口問題、2-3 近代人口向外遷移）｜位置記憶：站在黑河—騰衝線正中央，一手托著東南側 94% 的人、一手托著西北側 6% 的人，天平嚴重向東南傾斜。</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 B｜L2 中國的人口成長與文化遷移</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>分布</td><td>東多西少、東密西疏；稠密區：東部沿海平原、長江中下游、華北平原、四川盆地；稀疏區：西部高原、沙漠、山區（青藏、內蒙古、新疆）</td></tr>
+        <tr><td>黑河—騰衝線</td><td>1935 年胡煥庸提出，原稱璦琿—騰衝線；由黑龍江黑河至雲南騰衝的假想線；線東南側約 44% 面積住約 94% 人口（2000 年第五次普查精算：東南側 43.8% 面積、94.1% 人口）；2020 年第七次全國人口普查約 14.12 億，最新總數待查證</td></tr>
+        <tr><td>分布不均原因</td><td>自然＋人文雙重原因：東部地形平坦、氣候濕潤、交通便利、經濟發達；西部高原沙漠、氣候乾寒、交通不便</td></tr>
+        <tr><td>民族</td><td>56 個民族；漢族為主；少數民族多分布於邊疆地區（西南、西北、東北）</td></tr>
+        <tr><td>結構問題</td><td>老齡化加深、少子化、性別比失衡（男性多於女性）；具體比例數字待查證</td></tr>
+        <tr><td>城鎮化</td><td>人口向城市與東部沿海集中；大量農村人口進城務工（流動人口／農民工）</td></tr>
+        <tr><td>政策演變</td><td>1979 年一胎化（計畫生育）→2016 年全面二孩→2021 年三孩；2021 年 7 月取消生育限制與社會撫養費；2015 年是二孩決議年，2016 年 1 月 1 日實施</td></tr>
+        <tr><td>政策轉向原因</td><td>出生率下降、人口老化、勞動力減少，政策由「控量」轉為「鼓勵生育」；一胎化背景是 1970 年代人口快速成長；一胎化有例外（少數民族、農村部分家庭等）</td></tr>
+        <tr><td>對策</td><td>老齡化：完善養老保險與社會保障、發展銀髮產業、延遲退休（2024 年通過、2025 年起實施；以課本為準，若課本未提則為補充）；少子化：生育補貼、育兒支持、托育服務（具體金額與地方做法待查證）；區域均衡：西部大開發（2000 年前後提出）、鄉村振興、扶貧與產業轉移；城鄉差距：戶籍制度改革、城鄉基本公共服務均等化（以課本為準）</td></tr>
+        <tr><td>外移</td><td>高峰在 19 世紀中葉以後（清末），鴉片戰爭後通商口岸開放；推力（國內）：戰亂、貧窮、土地不足、天災、人口壓力；拉力（國外）：海外勞工需求（金山淘金、修築鐵路、種植園）、通商與殖民地的招工</td></tr>
+        <tr><td>方向與僑鄉</td><td>「下南洋」：東南亞為最大移出目的地；其次為美洲、大洋洲；華人最多地區為東南亞（新加坡、馬來西亞、印尼、泰國、菲律賓、越南；各國華人人數待查證）；僑鄉：廣東、福建沿海（潮汕、閩南一帶）</td></tr>
+        <tr><td>華僑 vs 華人</td><td>華僑＝旅居海外仍具中國國籍者；華人＝已入籍當地、具中國血統者（以課本定義為準）；影響：僑匯回流促進僑鄉經濟、海外唐人街與中華文化傳播、移工匯款與技術回流；當代遷移：留學、技術移民、海外工作（一帶一路帶動工程與商務人員外派）</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 300" role="img" aria-label="黑河騰衝線人口分布示意圖：東南側約百分之四十四面積住約百分之九十四人口，西北側約百分之五十六面積住約百分之六人口">
+        <rect x="70" y="40" width="820" height="220" rx="18" fill="none" stroke="#43564e" stroke-width="2"/>
+        <line x1="300" y1="255" x2="640" y2="45" stroke="#bc5227" stroke-width="5"/>
+        <circle cx="640" cy="60" r="7" fill="#bc5227"/><circle cx="330" cy="240" r="7" fill="#bc5227"/>
+        <circle cx="700" cy="150" r="6" fill="#0d6e63"/><circle cx="740" cy="185" r="6" fill="#0d6e63"/><circle cx="665" cy="195" r="6" fill="#0d6e63"/><circle cx="780" cy="130" r="6" fill="#0d6e63"/><circle cx="715" cy="105" r="6" fill="#0d6e63"/><circle cx="800" cy="200" r="6" fill="#0d6e63"/>
+        <circle cx="180" cy="110" r="6" fill="#a97b12"/>
+        <text x="460" y="68" font-size="14" font-weight="700" fill="#bc5227">黑河—騰衝線</text>
+        <text x="460" y="90" font-size="13" fill="#43564e">1935 年</text>
+        <text x="460" y="112" font-size="13" fill="#43564e">胡煥庸</text>
+        <text x="660" y="218" font-size="14" font-weight="700" fill="#1c2b26">東南側</text>
+        <text x="660" y="240" font-size="13" fill="#43564e">約 44% 面積・約 94% 人口</text>
+        <text x="95" y="80" font-size="14" font-weight="700" fill="#1c2b26">西北側</text>
+        <text x="95" y="102" font-size="13" fill="#43564e">約 56% 面積・約 6% 人口</text>
+        <text x="660" y="85" font-size="13" fill="#43564e">東部沿海・長江中下游</text>
+        <text x="660" y="107" font-size="13" fill="#43564e">華北平原・四川盆地</text>
+      </svg>
+      <figcaption>圖 4：黑河—騰衝線人口分布。顏色與人點的疏密直接對應「東多西少」：東南側約 44% 面積住約 94% 人口，西北側地廣人稀。</figcaption>
+    </figure>
+    <div class="cards">
+      <div class="mcard">
+        <h3>B-1 黑河—騰衝線，94% 的人住在 44% 的地</h3>
+        <p class="story">想像中國地圖上斜斜畫了一條假想線，從黑龍江黑河畫到雲南騰衝，是地理學家胡煥庸在 1935 年畫下的，原名璦琿—騰衝線。線的東南側只占約 44% 的面積，卻住了約 94% 的人口（2000 年普查精算 43.8% 面積、94.1% 人口）；西北側占約 56% 的面積，只住約 6% 的人。為什麼？東部地形平坦、氣候濕潤、交通便利、經濟發達；西部高原沙漠、氣候乾寒、交通不便——自然＋人文雙重原因。</p>
+        <div class="vs"><b>對照：</b>東南側面積約 44%、人口約 94% ↔ 西北側面積約 56%、人口約 6%，面積與人口占比不要寫反；提出年份是 1935 年 ↔ 2000 年只是第五次普查精算占比，不是提出年。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>胡煥庸一九三五、黑河騰衝一線分；東南四四住九四、西北五六只六人。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 2 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 B-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>B-2 政策大轉彎，1979→2016→2021</h3>
+        <p class="story">想像中國人口政策是一輛開了四十多年的車：1979 年因為人口長太快，踩了煞車，叫一胎化（計畫生育），但煞車不是全車都踩，少數民族與農村部分家庭本就有例外；開到 2016 年，車上老人變多、年輕人變少、勞動力不夠了，改踩油門，全面二孩（2015 年只是開會決議，2016 年 1 月 1 日才正式上路）；2021 年油門再踩深一點，三孩，同時取消生育限制與社會撫養費。問「為什麼放寬」比「放寬了什麼」更常考——答案是出生率下降、人口老化、勞動力減少。</p>
+        <div class="vs"><b>對照：</b>一胎化是「控量」（人口太多）↔ 二孩、三孩是「鼓勵生育」（老化、少子化、勞動力減少），政策方向完全翻轉；2015 年是決議年 ↔ 2016 年 1 月 1 日是實施年。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>七九一胎控量、一六二孩放寬、二一三孩鼓勵；放寬因為老化少子、勞動力減少。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 2 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 B-2）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>B-3 推我出去、拉我下南洋</h3>
+        <p class="story">想像 19 世紀中葉的廣東、福建沿海，一邊是家鄉的推力在推人出去——戰亂、貧窮、土地不足、天災、人口壓力；另一邊是海外的拉力在拉人過去——美國金山淘金、修築太平洋鐵路、南洋種植園缺工人。推＋拉的結果是「下南洋」：東南亞成了華人最集中的地方，廣東、福建成了僑鄉（潮汕、閩南一帶），僑匯寄回家鄉蓋房子、修祠堂。國籍是區分華僑與華人的關鍵：仍具中國國籍的是華僑，已入籍當地的是華人。</p>
+        <div class="vs"><b>對照：</b>推力是國內原因（戰亂、貧窮、土地不足）↔ 拉力是國外原因（淘金、鐵路、種植園招工），金山淘金是拉力、不是推力；華人最集中在東南亞 ↔ 不是美洲；僑鄉在廣東、福建沿海 ↔ 不是內陸省份。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>推力戰亂貧窮、拉力淘金鐵路；下南洋東南亞、僑鄉廣東福建；華僑有國籍、華人已入籍。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 2 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 B-3）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 B-1 黑河—騰衝線兩側對照</caption>
+      <thead><tr><th>線側</th><th>面積占比</th><th>人口占比</th><th>特徵</th></tr></thead>
+      <tbody>
+        <tr><td>東南側</td><td>約 44%（精算 43.8%）</td><td>約 94%（精算 94.1%）</td><td>東部沿海平原、長江中下游、華北平原、四川盆地，人口稠密</td></tr>
+        <tr><td>西北側</td><td>約 56%</td><td>約 6%</td><td>青藏、內蒙古、新疆高原沙漠山區，地廣人稀</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 B-2 人口政策演變對照</caption>
+      <thead><tr><th>年份</th><th>政策</th><th>方向</th><th>原因</th></tr></thead>
+      <tbody>
+        <tr><td>1979 年</td><td>一胎化（計畫生育）</td><td>控量</td><td>1970 年代人口快速成長</td></tr>
+        <tr><td>2016 年 1 月 1 日</td><td>全面二孩</td><td>放寬（2015 年僅決議年）</td><td>出生率下降、人口老化、勞動力減少</td></tr>
+        <tr><td>2021 年</td><td>三孩＋取消生育限制與社會撫養費</td><td>鼓勵生育</td><td>同上，老化與少子化加深</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 B-3 推力 vs 拉力對照</caption>
+      <thead><tr><th>類型</th><th>原因</th><th>例子</th></tr></thead>
+      <tbody>
+        <tr><td>推力（國內）</td><td>戰亂、貧窮、土地不足、天災、人口壓力</td><td>家鄉戰亂、土地不足而離鄉</td></tr>
+        <tr><td>拉力（國外）</td><td>海外勞工需求、通商與殖民地招工</td><td>金山淘金、修築太平洋鐵路、種植園工作</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="station" id="st3">
+    <div class="st-head"><span class="st-no">第 3 站</span><h3>從農田到工廠的東移</h3><span class="st-where">L3 中國的產業發展與地區差異（3-1 農牧業、3-2 工業條件、3-3 經濟核心）｜位置記憶：站在秦嶺—淮河線上，左腳踩水田、右腳踩旱田，背後是東北的黑土地，面前是沿海的工廠煙囪。</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 C｜L3 中國的產業發展與地區差異</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>南北農業</td><td>秦嶺—淮河以南水田農業、以北旱田農業；南稻北麥；南方一年二至三熟、北方一年一至二熟、東北一年一熟（春小麥）</td></tr>
+        <tr><td>糧食作物</td><td>稻米（南方）、小麥（北方，冬小麥為主，華北）、玉米（東北、華北）；中國小麥以冬小麥為主，春小麥在東北、西北</td></tr>
+        <tr><td>經濟作物</td><td>棉花（新疆、黃河、長江流域，以新疆最著名）、油菜（長江流域）、甘蔗（南方）、甜菜（北方）、茶葉（南方丘陵）；甘蔗南、甜菜北</td></tr>
+        <tr><td>農牧分界</td><td>約 400 毫米等雨量線；東部農耕、西部畜牧；西部畜牧：內蒙古、新疆、西藏草原畜牧</td></tr>
+        <tr><td>畜產配對</td><td>內蒙古三河馬、三河牛；寧夏灘羊；新疆細毛羊；西藏犛牛（以課本列舉為準）</td></tr>
+        <tr><td>商品糧基地</td><td>東北平原（黑土地，機械化程度高）、華北平原、長江中下游平原；長江中下游「魚米之鄉」</td></tr>
+        <tr><td>農業轉型</td><td>精緻農業、設施農業（溫室）、休閒農業、生態／綠色農業；由追求產量轉向品質與永續；糧食安全：耕地保護政策（「18 億畝耕地紅線」為中國官方政策說法，最新數字待查證）；雜交水稻、袁隆平為課外補充，若課本未提則標補充</td></tr>
+        <tr><td>工業自然條件</td><td>礦產豐富：煤（山西、內蒙古、陝西）、鐵（鞍山、包頭）、石油（大慶、勝利、塔里木）</td></tr>
+        <tr><td>工業人文條件</td><td>勞動力充足且成本相對低、市場廣大、交通改善、政府政策支持（改革開放、經濟特區）</td></tr>
+        <tr><td>四大工業基地</td><td>遼中南（重工業，鞍鋼；煤鐵資源豐富）、京津唐（北方最大綜合工業基地；煤鐵石油俱全，北京高新技術中關村）、滬寧杭／長江三角洲（全國最大綜合工業基地；輕重工業俱全，經濟實力最強）、珠江三角洲（輕工業、出口加工；鄰近港澳、外資密集）</td></tr>
+        <tr><td>老工業基地</td><td>問題：資源耗竭、設備老舊、環境污染、產業結構單一（東北老工業基地轉型）；轉型方向：高新技術產業（北京中關村、深圳）、產業升級、節能減排、發展服務業；勿寫「煤鐵用完了所以工業衰退」</td></tr>
+        <tr><td>三大經濟帶</td><td>東部沿海（最發達）、中部（崛起）、西部（大開發，相對落後）；東西梯度東部＞中部＞西部</td></tr>
+        <tr><td>四大城市群</td><td>京津冀（北京政治、文化中心；天津北方港口與工業；雄安新區為補充，若課本未提則標補充）、長江三角洲（上海最大城市、經濟與金融中心；南京、杭州、蘇州）、珠江三角洲（廣州、深圳、珠海、東莞；外向型經濟、科技創新深圳）、成渝地區（成都、重慶；西部經濟核心）</td></tr>
+        <tr><td>東西／城鄉差距</td><td>東部沿海經濟發達、西部內陸相對落後；原因：區位、交通、政策、歷史基礎；城鄉差距：城市收入與公共服務高於農村，人口由農村流向城市；城市化率數字待查證</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 300" role="img" aria-label="南稻北麥與農牧分界示意圖：南方水田稻米、北方旱田小麥、東北一年一熟春小麥，四百毫米線以東農耕以西畜牧">
+        <rect x="60" y="150" width="840" height="110" rx="12" fill="#dcefe9"/>
+        <rect x="60" y="45" width="840" height="100" rx="12" fill="#f7ecd2"/>
+        <line x1="60" y1="150" x2="900" y2="150" stroke="#bc5227" stroke-width="4"/>
+        <line x1="330" y1="45" x2="330" y2="260" stroke="#a97b12" stroke-width="3" stroke-dasharray="8 6"/>
+        <text x="520" y="185" font-size="14" font-weight="700" fill="#1c2b26">南方</text>
+        <text x="520" y="207" font-size="13" fill="#43564e">水田・稻米</text>
+        <text x="520" y="229" font-size="13" fill="#43564e">一年二至三熟</text>
+        <text x="520" y="75" font-size="14" font-weight="700" fill="#1c2b26">北方</text>
+        <text x="520" y="97" font-size="13" fill="#43564e">旱田・小麥</text>
+        <text x="520" y="119" font-size="13" fill="#43564e">一年一至二熟</text>
+        <text x="740" y="75" font-size="14" font-weight="700" fill="#1c2b26">東北</text>
+        <text x="740" y="97" font-size="13" fill="#43564e">一年一熟</text>
+        <text x="740" y="119" font-size="13" fill="#43564e">春小麥</text>
+        <text x="90" y="75" font-size="14" font-weight="700" fill="#a97b12">400 毫米線</text>
+        <text x="90" y="97" font-size="13" fill="#43564e">東農耕</text>
+        <text x="90" y="119" font-size="13" fill="#43564e">西畜牧</text>
+        <text x="740" y="185" font-size="14" font-weight="700" fill="#1c2b26">甘蔗南</text>
+        <text x="740" y="207" font-size="13" fill="#43564e">甜菜北</text>
+        <text x="70" y="285" font-size="13" fill="#43564e">中線為秦嶺—淮河線：以南水田種稻、以北旱田種麥</text>
+      </svg>
+      <figcaption>圖 5：南稻北麥與農牧分界。同一條秦嶺—淮河線，在 L1 是氣候分界、在 L3 是農業分界；400 毫米線以東農耕、以西畜牧。</figcaption>
+    </figure>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 300" role="img" aria-label="四大工業基地與經濟核心分布示意圖：遼中南重工業、京津唐北方最大綜合、長三角全國最大綜合、珠三角輕工業出口加工">
+        <path d="M700 30 C 660 90, 690 140, 640 190 S 600 260, 640 285" fill="none" stroke="#2b5f8a" stroke-width="3"/>
+        <text x="730" y="60" font-size="13" fill="#43564e">沿海（東）</text>
+        <circle cx="665" cy="70" r="10" fill="#bc5227"/>
+        <circle cx="640" cy="120" r="10" fill="#bc5227"/>
+        <circle cx="625" cy="185" r="10" fill="#bc5227"/>
+        <circle cx="615" cy="245" r="10" fill="#bc5227"/>
+        <text x="480" y="55" font-size="14" font-weight="700" fill="#1c2b26">遼中南</text>
+        <text x="480" y="77" font-size="13" fill="#43564e">重工業</text>
+        <text x="400" y="105" font-size="14" font-weight="700" fill="#1c2b26">京津唐</text>
+        <text x="400" y="127" font-size="13" fill="#43564e">北方最大綜合</text>
+        <text x="400" y="170" font-size="14" font-weight="700" fill="#1c2b26">長三角</text>
+        <text x="400" y="192" font-size="13" fill="#43564e">全國最大綜合</text>
+        <text x="380" y="230" font-size="14" font-weight="700" fill="#1c2b26">珠三角</text>
+        <text x="380" y="252" font-size="13" fill="#43564e">輕工業、出口加工</text>
+        <text x="80" y="60" font-size="13" fill="#43564e">煤—山西</text>
+        <text x="80" y="90" font-size="13" fill="#43564e">鐵—鞍山</text>
+        <text x="80" y="120" font-size="13" fill="#43564e">石油—大慶</text>
+        <text x="80" y="180" font-size="13" fill="#43564e">北京：政治、文化</text>
+        <text x="80" y="210" font-size="13" fill="#43564e">上海：經濟、金融</text>
+        <text x="80" y="240" font-size="13" fill="#43564e">深圳：科技創新</text>
+      </svg>
+      <figcaption>圖 6：四大工業基地與經濟核心。礦產在哪裡、工廠就長在哪裡；四個基地的「最大」各有其主，上海與北京的角色絕不互換。</figcaption>
+    </figure>
+    <div class="cards">
+      <div class="mcard">
+        <h3>C-1 秦嶺—淮河線，南稻北麥的分水嶺</h3>
+        <p class="story">想像秦嶺—淮河線是一條畫在中國地圖正中央的分水嶺：線以南是水田，稻米泡在水裡長，一年可以收二至三熟，長江中下游因此叫「魚米之鄉」；線以北是旱田，小麥、玉米靠天吃飯，一年一至二熟，東北最冷，一年只收一熟，種的是春小麥。同一條線在 L1 是氣候分界（0°C 等溫線、800 毫米等雨量線），在 L3 是農業分界——一條線、兩課考法，是跨章綜合的典型考法。</p>
+        <div class="vs"><b>對照：</b>南方水田種稻、一年二至三熟 ↔ 北方旱田種麥、一年一至二熟；中國小麥以冬小麥為主（華北）↔ 春小麥只在東北、西北，絕不寫「北方都是春小麥」；甘蔗南 ↔ 甜菜北。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>秦淮以南水田稻、二三熟；以北旱田麥、一二熟；冬麥華北、春麥東北西北；甘蔗南、甜菜北，棉花新疆最著名。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 3 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 C-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>C-2 煤鐵石油與四大工業基地</h3>
+        <p class="story">想像中國地圖上散著三種寶藏：煤在山西、內蒙古、陝西；鐵在鞍山、包頭；石油在大慶、勝利、塔里木。寶藏在哪裡，工廠就長在哪裡：煤鐵豐富的遼寧長出重工業的遼中南（鞍鋼）；煤鐵石油俱全的北方長出北方最大的綜合基地京津唐，北京的中關村還長出高新技術；上海一帶的長三角輕重工業俱全，是全國最大的綜合工業基地、經濟實力最強；鄰近港澳的珠三角靠輕工業與出口加工、外資密集。老基地也會有老毛病：資源耗竭、設備老舊、環境污染、產業結構單一，東北老工業基地正在轉型——但轉型的原因不是「煤鐵用完了」一個。</p>
+        <div class="vs"><b>對照：</b>遼中南＝重工業 ↔ 京津唐＝北方最大綜合 ↔ 長三角＝全國最大綜合 ↔ 珠三角＝輕工業出口加工，四個「最大」各有其主；自然條件是礦產 ↔ 人文條件是勞力、市場、政策、交通，分類不要混。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>煤山西、鐵鞍山、油大慶；遼重、京北綜、長全國綜、珠輕出口；中關村、深圳高新技術。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 3 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 C-2）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>C-3 東強中起西開發，城市群四顆星</h3>
+        <p class="story">想像中國經濟是一道由東向西的斜坡：東部沿海最高、最發達，站著四顆星——京津冀的北京（政治、文化中心）與天津（北方港口與工業）、長三角的上海（最大城市、經濟與金融中心）、珠三角的廣州與深圳（外向型經濟、科技創新）；中部正在爬坡，叫「中部崛起」，工廠從沿海搬進來；西部還在坡底，靠西部大開發往上追，成渝（成都、重慶）是西部的經濟核心。東西差距的原因是自然（地形、氣候）＋人文（交通、政策、歷史）雙重原因，單一原因的答案通常不完整。</p>
+        <div class="vs"><b>對照：</b>上海＝經濟、金融中心 ↔ 北京＝政治、文化中心，兩城角色絕不互換；東部＞中部＞西部 ↔ 絕不把中部寫成最發達；成渝是西部經濟核心 ↔ 不是東部城市群。</div>
+        <p class="note">本點無口訣句，故不標「諧音／口訣」——標籤只標實際有的方法。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 3 站）</span><span class="tag">故事串連</span><span class="tag">對比表格（表 C-3）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 C-1 南稻北麥對照</caption>
+      <thead><tr><th>項目</th><th>南方（秦嶺—淮河以南）</th><th>北方（以北）</th></tr></thead>
+      <tbody>
+        <tr><td>耕作</td><td>水田</td><td>旱田</td></tr>
+        <tr><td>主食作物</td><td>稻米</td><td>小麥（冬小麥為主）、玉米</td></tr>
+        <tr><td>熟制</td><td>一年二至三熟</td><td>一年一至二熟，東北一年一熟（春小麥）</td></tr>
+        <tr><td>代表</td><td>長江中下游「魚米之鄉」</td><td>東北平原商品糧基地</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 C-2 四大工業基地對照</caption>
+      <thead><tr><th>基地</th><th>位置關鍵</th><th>特色</th></tr></thead>
+      <tbody>
+        <tr><td>遼中南</td><td>遼寧、煤鐵豐富</td><td>重工業，鞍山鋼鐵</td></tr>
+        <tr><td>京津唐</td><td>北方、煤鐵石油俱全</td><td>北方最大綜合工業基地，北京高新技術（中關村）</td></tr>
+        <tr><td>長江三角洲（滬寧杭）</td><td>上海一帶</td><td>全國最大綜合工業基地，輕重工業俱全，經濟實力最強</td></tr>
+        <tr><td>珠江三角洲</td><td>廣東、鄰近港澳</td><td>輕工業、出口加工，外資密集</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 C-3 三大經濟帶與城市群對照</caption>
+      <thead><tr><th>經濟帶</th><th>發展程度</th><th>城市群與核心城市</th></tr></thead>
+      <tbody>
+        <tr><td>東部沿海</td><td>最發達</td><td>京津冀（北京、天津）、長三角（上海）、珠三角（廣州、深圳）</td></tr>
+        <tr><td>中部</td><td>崛起</td><td>產業由沿海向中西部轉移</td></tr>
+        <tr><td>西部</td><td>大開發，相對落後</td><td>成渝（成都、重慶），西部經濟核心</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="station" id="st4">
+    <div class="st-head"><span class="st-no">第 4 站</span><h3>世界工廠變世界市場</h3><span class="st-where">L4 中國的經濟發展與全球關連（4-1 世界工業角色轉變、4-2 與全球關連）｜位置記憶：站在深圳經濟特區的關口，一手拿著代工的訂單、一手拿著高鐵的車票——左手是世界工廠，右手是世界市場。</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 D｜L4 中國的經濟發展與全球關連</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>改革開放</td><td>1978 年提出；由計畫經濟轉向市場經濟、對外開放</td></tr>
+        <tr><td>首批經濟特區</td><td>1980 年：深圳、珠海、汕頭、廈門；1988 年海南全省設為經濟特區（第五個）；深圳崛起原因：鄰近香港（資金、技術、市場）、政策優惠、勞動力充足、交通便利</td></tr>
+        <tr><td>世界工廠</td><td>1990 年代起；廉價勞力＋外資＋出口加工，成為全球製造中心；代工（OEM）為主</td></tr>
+        <tr><td>加入 WTO</td><td>2001 年加入世界貿易組織，對外貿易大幅成長</td></tr>
+        <tr><td>角色轉變</td><td>由「世界工廠」（代工出口）轉向「世界市場」（內需消費）與高科技製造；兩者是前後兩個階段，絕不混為一談</td></tr>
+        <tr><td>產業升級</td><td>由勞力密集轉向技術密集：高鐵、通訊設備、新能源汽車、電子商務；「中國製造 2025」為政策名稱（以課本為準）</td></tr>
+        <tr><td>轉型壓力</td><td>成本上升、貿易摩擦、產業外移至東南亞、人口紅利縮減、環境成本；代表企業華為、比亞迪、小米等（以課本列舉為準；企業排名與市值待查證）</td></tr>
+        <tr><td>一帶一路</td><td>2013 年提出；「絲綢之路經濟帶」（陸路）＋「21 世紀海上絲綢之路」（海路）；基礎建設、貿易、投資合作</td></tr>
+        <tr><td>貿易結構</td><td>進口原料與能源（石油、鐵礦、糧食）、出口工業製成品；貿易總額與順差數字待查證</td></tr>
+        <tr><td>區域合作</td><td>RCEP（區域全面經濟夥伴協定，2022 年生效）、金磚國家、亞洲基礎設施投資銀行（2016 年開業）</td></tr>
+        <tr><td>兩岸經貿</td><td>臺商赴中國投資設廠；ECFA（兩岸經濟合作架構協議，2010 年簽署）；以課本內容為準，具體投資金額待查證</td></tr>
+        <tr><td>全球影響</td><td>世界製造業供應鏈的重要環節；碳排放量居世界前列（排名待查證）；資源需求影響全球原物料市場；貿易摩擦與產業外移；海外華人華僑在貿易與投資中的橋梁角色（與 2-3 連結）</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 300" role="img" aria-label="經濟發展時間軸：一九七八年改革開放、一九八零年首批特區四個、二零零一年加入世貿、二零一三年一帶一路，海南一九八八年第五個">
+        <line x1="60" y1="130" x2="900" y2="130" stroke="#0d6e63" stroke-width="4"/>
+        <polygon points="900,130 872,120 872,140" fill="#0d6e63"/>
+        <circle cx="130" cy="130" r="11" fill="#bc5227"/>
+        <circle cx="330" cy="130" r="11" fill="#bc5227"/>
+        <circle cx="580" cy="130" r="11" fill="#bc5227"/>
+        <circle cx="820" cy="130" r="11" fill="#bc5227"/>
+        <text x="130" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">1978 年</text>
+        <text x="130" y="107" text-anchor="middle" font-size="13" fill="#43564e">改革開放</text>
+        <text x="330" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">1980 年</text>
+        <text x="330" y="107" text-anchor="middle" font-size="13" fill="#43564e">首批特區</text>
+        <text x="330" y="165" text-anchor="middle" font-size="13" fill="#43564e">四個：深圳、珠海</text>
+        <text x="330" y="187" text-anchor="middle" font-size="13" fill="#43564e">汕頭、廈門</text>
+        <text x="455" y="225" text-anchor="middle" font-size="13" fill="#43564e">海南</text>
+        <text x="455" y="247" text-anchor="middle" font-size="13" fill="#43564e">1988 年</text>
+        <text x="455" y="269" text-anchor="middle" font-size="13" fill="#43564e">第五個</text>
+        <line x1="430" y1="130" x2="455" y2="205" stroke="#a97b12" stroke-width="2"/>
+        <text x="580" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">2001 年</text>
+        <text x="580" y="107" text-anchor="middle" font-size="13" fill="#43564e">加入 WTO</text>
+        <text x="580" y="165" text-anchor="middle" font-size="13" fill="#43564e">1990 年代起</text>
+        <text x="580" y="187" text-anchor="middle" font-size="13" fill="#43564e">世界工廠</text>
+        <text x="820" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">2013 年</text>
+        <text x="820" y="107" text-anchor="middle" font-size="13" fill="#43564e">一帶一路</text>
+      </svg>
+      <figcaption>圖 7：經濟發展時間軸。1978 年在 1980 年之前，不得按課次順序排；首批特區只有四個，海南是 1988 年的第五個，絕不列入首批。</figcaption>
+    </figure>
+    <div class="cards">
+      <div class="mcard">
+        <h3>D-1 1978 開門、1980 設特區、四個名字不能多一個</h3>
+        <p class="story">想像 1978 年中國打開一扇大門，叫改革開放，從計畫經濟走向市場經濟、對外開放。兩年後，門口劃出四個試驗區，叫經濟特區：深圳、珠海、汕頭、廈門——四個名字，一個都不能多，海南是 1988 年才加入的第五個。深圳長得最快，因為它就站在香港旁邊：香港給資金、技術、市場，政策給優惠，勞動力充足、交通便利，四個條件湊齊，一個小漁村變成大城市。</p>
+        <div class="vs"><b>對照：</b>改革開放 1978 年 ↔ 經濟特區 1980 年 ↔ 加入 WTO 2001 年 ↔ 一帶一路 2013 年，四個年份各有其事，絕不互換；首批四個特區 ↔ 海南是 1988 年第五個，絕不列入首批。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>七八開門改革、一九八〇四特區，深珠汕廈、海南八八第五個；深圳靠香港、政策勞力交通全。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 4 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 D-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>D-2 世界工廠做代工，世界市場賣自己</h3>
+        <p class="story">想像 1990 年代起，全世界的工廠都搬來中國：廉價勞力＋外資＋出口加工，中國成了全球製造中心，專門幫別人代工（OEM），這叫「世界工廠」。但代工賺的是辛苦錢，成本一上升、貿易一摩擦，工廠就往東南亞搬；於是中國開始升級：由勞力密集轉向技術密集，做高鐵、通訊設備、新能源汽車、電子商務，同時靠自己龐大的人口當買家——這叫「世界市場」。工廠與市場是前後兩個階段，不是同一個東西。</p>
+        <div class="vs"><b>對照：</b>世界工廠＝代工出口、為全球生產 ↔ 世界市場＝內需消費、為全球提供市場；產業升級是由勞力密集轉向技術密集 ↔ 絕不寫反。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>九〇年代世界工廠、廉價勞力外資代工；升級技術密集、高鐵通訊新能車；工廠在前、市場在後。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 4 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 D-2）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>D-3 一帶一路兩條路，進口原料、出口成品</h3>
+        <p class="story">想像 2013 年中國在地圖上畫了兩條路：一條走陸路，叫「絲綢之路經濟帶」；一條走海路，叫「21 世紀海上絲綢之路」，合起來叫一帶一路，做基礎建設、貿易、投資合作。中國的貿易就像一座工廠的進出貨：進來的是原料與能源（石油、鐵礦、糧食），出去的是工業製成品，方向絕不能顛倒。加入的組織也要分層級：WTO 是全球多邊貿易組織（2001 年加入），RCEP 是區域協定（2022 年生效）；兩岸之間，臺商赴中國投資設廠，ECFA 在 2010 年簽署。</p>
+        <div class="vs"><b>對照：</b>一帶一路＝陸路經濟帶＋海路海上絲綢之路 ↔ 絕不寫成只有一條路；進口原料能源 ↔ 出口工業製成品，方向不可顛倒；WTO 是全球組織 ↔ RCEP 是區域協定，層級不同。</div>
+        <p class="note">本點無口訣句，故不標「諧音／口訣」——標籤只標實際有的方法。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 4 站）</span><span class="tag">故事串連</span><span class="tag">對比表格（表 D-3）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 D-1 經濟發展時間軸對照</caption>
+      <thead><tr><th>年份</th><th>事件</th></tr></thead>
+      <tbody>
+        <tr><td>1978 年</td><td>改革開放（計畫經濟→市場經濟、對外開放）</td></tr>
+        <tr><td>1980 年</td><td>首批經濟特區四個（深圳、珠海、汕頭、廈門）</td></tr>
+        <tr><td>1988 年</td><td>海南全省設為經濟特區（第五個，不在首批）</td></tr>
+        <tr><td>2001 年</td><td>加入 WTO</td></tr>
+        <tr><td>2013 年</td><td>提出一帶一路</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 D-2 世界工廠 vs 世界市場對照</caption>
+      <thead><tr><th>階段</th><th>做法</th><th>代表</th></tr></thead>
+      <tbody>
+        <tr><td>世界工廠</td><td>代工出口（OEM），廉價勞力＋外資＋出口加工，1990 年代起</td><td>為全球生產製成品</td></tr>
+        <tr><td>世界市場</td><td>內需消費＋高科技製造，產業升級由勞力密集轉向技術密集</td><td>為全球提供廣大消費市場</td></tr>
+        <tr><td>轉型壓力</td><td>成本上升、貿易摩擦、產業外移至東南亞、人口紅利縮減、環境成本</td><td>—</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 D-3 進口 vs 出口與 WTO vs RCEP 對照</caption>
+      <thead><tr><th>項目</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>進口</td><td>原料與能源（石油、鐵礦、糧食）</td></tr>
+        <tr><td>出口</td><td>工業製成品</td></tr>
+        <tr><td>WTO</td><td>全球多邊貿易組織，2001 年加入</td></tr>
+        <tr><td>RCEP</td><td>區域協定，2022 年生效</td></tr>
+        <tr><td>兩岸</td><td>臺商投資設廠，ECFA 2010 年簽署</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="station" id="st5">
+    <div class="st-head"><span class="st-no">第 5 站</span><h3>季風吹過的島國與半島</h3><span class="st-where">L5 東北亞的自然環境（5-1 自然環境特色、5-2 環境影響日韓文化）｜位置記憶：站在日本海邊，背後是火山，前方是朝鮮半島，左手邊是蒙古草原——三個地方同一陣季風吹過，長出三種地貌。</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 E｜L5 東北亞的自然環境</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>範圍</td><td>東北亞（課本定義為準）：中國東北、日本、韓國（南韓）、朝鮮（北韓）、蒙古；俄羅斯遠東是否納入以課本為準</td></tr>
+        <tr><td>緯度與氣候</td><td>多位於中緯度；溫帶季風氣候為主</td></tr>
+        <tr><td>日本</td><td>群島國家；四大島由北而南：北海道、本州（最大，富士山在其中央偏南）、四國、九州；多山地、平原小（關東平原最大）；環太平洋火山地震帶，火山、地震、溫泉多；河流短促、水力豐富</td></tr>
+        <tr><td>日本氣候</td><td>溫帶季風為主；北海道偏寒（亞寒帶）；梅雨、颱風、櫻花前線；冬季日本海側多雪（西北季風遇山地抬升）</td></tr>
+        <tr><td>朝鮮半島</td><td>地形東高西低、多山（太白山脈沿東岸）；平原集中於西部與南部；季風氣候，冬季寒冷、夏季多雨</td></tr>
+        <tr><td>蒙古</td><td>蒙古高原、草原與戈壁沙漠；溫帶大陸性氣候，冬冷夏熱、日夜溫差大、降水少；蒙古國是獨立國家，不是中國領土</td></tr>
+        <tr><td>中國東北</td><td>東北平原、大小興安嶺、長白山；溫帶季風，冬季寒冷漫長</td></tr>
+        <tr><td>共同特色</td><td>季風影響顯著；多山；地震與火山集中於日本（環太平洋火山帶）</td></tr>
+        <tr><td>日本文化</td><td>居住：木造和室、榻榻米、拉門（多地震，木造房屋較耐震且便於重建；高床式與架高地板防潮）；飲食：生魚片、壽司（四面環海、漁業發達）、稻米為主食（水田）、茶、清酒；服飾：和服（寬鬆、層疊，適應溫差與室內席地而坐的生活）；溫泉文化：火山多→溫泉多，泡湯文化盛行；防災文化：地震、海嘯防災意識強，建築耐震、防災演習頻繁</td></tr>
+        <tr><td>韓國文化</td><td>居住：韓屋、暖炕（溫突／地炕，冬季寒冷，地板下燒炕取暖；席地而坐的生活方式）；飲食：泡菜（冬季漫長寒冷，醃漬蔬菜以保存；辛辣（辣椒）飲食）、人參（高麗人參）；服飾：韓服（寬鬆、色彩鮮明）</td></tr>
+        <tr><td>共同與差異</td><td>共同文化：儒家思想、漢字文化圈、稻米飲食、敬老與家族觀念；歷史上受中國文化影響深；差異關鍵：日本＝島國、海洋性較強；韓國＝半島、大陸性較強，冬季更冷</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>E-1 日本四大島，由北而南數下來</h3>
+        <p class="story">想像日本是一串由北向南掛著的四顆島嶼：最北邊是北海道（最冷，亞寒帶），接著是最大的本州（富士山在其中央偏南），再來是四國，最南邊是九州。整串島嶼都站在環太平洋火山地震帶上，所以火山、地震、溫泉特別多；島上多山、平原小（關東平原最大），河流短促、水力豐富。氣候以溫帶季風為主，還有梅雨、颱風、櫻花前線；冬天西北季風吹來，遇到山地抬升，日本海側下大雪，太平洋側反而乾燥晴朗。</p>
+        <div class="vs"><b>對照：</b>四大島由北而南是北海道—本州—四國—九州 ↔ 絕不寫反；本州最大 ↔ 不是北海道最大；冬季多雪的是日本海側 ↔ 不是太平洋側。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>北海本四九、由北而南數；本州最大、富士中央偏南；火山地震溫泉多、河流短促水力豐。</div>
+        <p class="note">本點內容寫在精華表 E，不在本站對比表（表 E-1／E-2）內，故不標「對比表格」——標籤只標實際有的方法。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 5 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span></div>
+      </div>
+      <div class="mcard">
+        <h3>E-2 朝鮮半島東高西低，蒙古草原戈壁</h3>
+        <p class="story">想像朝鮮半島是一張向西傾斜的桌子：東邊高，太白山脈沿著東岸站成一排；西邊與南邊低，平原都集中在那裡。半島是季風氣候，冬季寒冷、夏季多雨。再往西走是蒙古：蒙古高原上是草原與戈壁沙漠，溫帶大陸性氣候，冬冷夏熱、日夜溫差大、降水少。蒙古國是獨立國家，東北亞範圍包含蒙古國，但蒙古國不是中國領土。</p>
+        <div class="vs"><b>對照：</b>朝鮮半島東高西低、太白山脈在東岸 ↔ 絕不寫成西高東低；蒙古是溫帶大陸性氣候 ↔ 絕不寫成季風氣候區；蒙古國是獨立國家 ↔ 不是中國的一部分。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>朝鮮東高西低、太白東岸、平原西與南；蒙古草原戈壁、大陸冬冷夏熱。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 5 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 E-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>E-3 地震長出木造屋，寒冬長出暖炕與泡菜</h3>
+        <p class="story">想像環境是一位雕刻家，在日本與韓國刻出不同的生活：日本地震多，房子就用木造和室、榻榻米、拉門，又耐震又好重建；火山多，溫泉就多，泡湯成了文化；四面環海、漁業發達，餐桌就出現生魚片與壽司，稻米則是水田農業的結果。韓國冬天寒冷，韓屋就在地板下燒炕取暖，叫暖炕（溫突）；冬天漫長寒冷，蔬菜放不久，就醃成泡菜保存下來——泡菜的主因是保存，不是單純喜歡吃辣。兩國也有共同點：儒家思想、漢字文化圈、稻米飲食；差別是日本是島國、海洋性強，韓國是半島、大陸性強、冬季更冷。</p>
+        <div class="vs"><b>對照：</b>地震多→木造和室 ↔ 火山多→溫泉 ↔ 冬季寒冷→暖炕 ↔ 冬季漫長→泡菜，四組配對各有其因；暖炕（溫突）是韓國 ↔ 榻榻米是日本，兩者絕不互換；共同＝儒家、漢字、稻米 ↔ 差異＝島國海洋性 vs 半島大陸性。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>地震木造、火山溫泉、四面環海生魚片；韓國寒冷暖炕、冬天漫長泡菜；暖炕韓國、榻榻米日本。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 5 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 E-2）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 E-1 東北亞三地自然對照</caption>
+      <thead><tr><th>地區</th><th>地形</th><th>氣候</th></tr></thead>
+      <tbody>
+        <tr><td>日本</td><td>群島、多山地、平原小，環太平洋火山地震帶</td><td>溫帶季風為主，北海道偏寒（亞寒帶），冬季日本海側多雪</td></tr>
+        <tr><td>朝鮮半島</td><td>東高西低、多山（太白山脈沿東岸），平原在西與南</td><td>季風氣候，冬季寒冷、夏季多雨</td></tr>
+        <tr><td>蒙古</td><td>蒙古高原、草原與戈壁沙漠</td><td>溫帶大陸性，冬冷夏熱、日夜溫差大、降水少</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 E-2 環境→文化配對對照</caption>
+      <thead><tr><th>環境</th><th>文化</th></tr></thead>
+      <tbody>
+        <tr><td>地震多</td><td>木造和室、榻榻米（日本）</td></tr>
+        <tr><td>火山多</td><td>溫泉、泡湯文化（日本）</td></tr>
+        <tr><td>四面環海、漁業發達</td><td>生魚片、壽司（日本）</td></tr>
+        <tr><td>冬季寒冷</td><td>暖炕（溫突）（韓國）</td></tr>
+        <tr><td>冬季漫長寒冷</td><td>泡菜，醃漬保存（韓國）</td></tr>
+        <tr><td>共同</td><td>儒家思想、漢字文化圈、稻米飲食</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="station" id="st6">
+    <div class="st-head"><span class="st-no">第 6 站</span><h3>加工貿易與漢江奇蹟</h3><span class="st-where">L6 東北亞的經濟發展（6-1 日本產業、6-2 朝鮮半島產業）｜位置記憶：站在太平洋工業帶的海岸線上，左手是日本的汽車工廠，右手是南韓的半導體廠，背後是北韓緊閉的大門。</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 F｜L6 東北亞的經濟發展</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>日本產業模式</td><td>加工貿易：進口原料、出口工業製品；資源貧乏、仰賴進口</td></tr>
+        <tr><td>發展三階段</td><td>輕工業（紡織）→重化學工業（鋼鐵、石化、造船）→高科技／先端技術產業（汽車、電子、精密機械）；順序不可顛倒</td></tr>
+        <tr><td>太平洋工業帶</td><td>由東京灣沿太平洋岸至北九州；京濱、中京、阪神、北九州四大工業地帶</td></tr>
+        <tr><td>四大工業地帶</td><td>中京：產值最大，汽車工業中心（豐田，愛知縣）；京濱：東京—橫濱，重化學工業與高科技；阪神：大阪—神戶，由紡織起家，轉向重化學與中小企業；北九州：八幡製鐵所起家，今以汽車為主</td></tr>
+        <tr><td>產業空洞化</td><td>工廠外移至工資較低的中國、東南亞，國內製造業衰退</td></tr>
+        <tr><td>農業與漁業</td><td>食料自給率低（具體數字待查證）；農民高齡化、後繼者不足；精緻農業為主；200 海里排他性經濟水域設定後，遠洋漁業衰退，轉向養殖業與栽培漁業；勿把「遠洋漁業發達」寫成現況</td></tr>
+        <tr><td>產業結構與交通</td><td>第三級產業（服務業）為主，占比約七成（具體數字待查證）；新幹線、高速公路網發達</td></tr>
+        <tr><td>南韓起點</td><td>1960 年代起，出口導向、五年經濟發展計畫；由貧窮農業國起步</td></tr>
+        <tr><td>漢江奇蹟</td><td>1960 年代至 1990 年代南韓經濟高速成長；漢江貫穿首爾</td></tr>
+        <tr><td>財閥</td><td>政府扶植的大型企業集團：三星、現代、LG 等；跨足多種產業；支柱產業：半導體、汽車、造船、鋼鐵、電子、石化</td></tr>
+        <tr><td>1997 與 1996</td><td>1997 年亞洲金融風暴：財閥過度擴張與負債問題爆發，政府推動結構調整，大宇集團解體；1996 年南韓加入 OECD，躋身已開發國家行列</td></tr>
+        <tr><td>韓流</td><td>影視、音樂、美妝等文化產業成為新興出口力量（以課本為準；若課本未提，視為補充，不進翻牌卡與測驗）</td></tr>
+        <tr><td>北韓體制</td><td>計畫經濟、重工業為主、對外封閉</td></tr>
+        <tr><td>北韓困境</td><td>糧食不足、能源短缺、技術落後、國際制裁；經濟遠落後於南韓</td></tr>
+        <tr><td>南北分裂</td><td>1953 年韓戰停戰，以北緯 38 度線附近的非軍事區分界；至今未簽和平條約；1945 年是分裂的起點，不是停戰年</td></tr>
+        <tr><td>南北對比</td><td>同民族、不同體制→經濟差距巨大；是會考最愛的對比題材</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 320" role="img" aria-label="日本四大島與太平洋工業帶示意圖：北海道、本州、四國、九州由北而南，工業帶由東京灣至北九州">
+        <ellipse cx="330" cy="55" rx="70" ry="26" fill="#e0ecf5" stroke="#2b5f8a" stroke-width="2"/>
+        <ellipse cx="360" cy="140" rx="95" ry="34" fill="#dcefe9" stroke="#0d6e63" stroke-width="2"/>
+        <ellipse cx="330" cy="215" rx="52" ry="20" fill="#e0ecf5" stroke="#2b5f8a" stroke-width="2"/>
+        <ellipse cx="300" cy="275" rx="58" ry="22" fill="#dcefe9" stroke="#0d6e63" stroke-width="2"/>
+        <path d="M455 130 C 560 160, 560 230, 470 285" fill="none" stroke="#bc5227" stroke-width="3" stroke-dasharray="8 6"/>
+        <text x="90" y="48" font-size="14" font-weight="700" fill="#1c2b26">北海道</text>
+        <text x="90" y="70" font-size="13" fill="#43564e">偏寒</text>
+        <text x="90" y="125" font-size="14" font-weight="700" fill="#1c2b26">本州</text>
+        <text x="90" y="147" font-size="13" fill="#43564e">最大</text>
+        <text x="90" y="169" font-size="13" fill="#43564e">富士山</text>
+        <text x="90" y="218" font-size="14" font-weight="700" fill="#1c2b26">四國</text>
+        <text x="90" y="278" font-size="14" font-weight="700" fill="#1c2b26">九州</text>
+        <text x="560" y="60" font-size="14" font-weight="700" fill="#bc5227">太平洋工業帶</text>
+        <text x="560" y="82" font-size="13" fill="#43564e">東京灣至北九州</text>
+        <text x="560" y="125" font-size="13" fill="#43564e">京濱：東京—橫濱</text>
+        <text x="560" y="160" font-size="13" fill="#43564e">中京：產值最大</text>
+        <text x="560" y="182" font-size="13" fill="#43564e">豐田（汽車）</text>
+        <text x="560" y="217" font-size="13" fill="#43564e">阪神：大阪—神戶</text>
+        <text x="560" y="252" font-size="13" fill="#43564e">北九州：八幡製鐵</text>
+      </svg>
+      <figcaption>圖 8：日本四大島與太平洋工業帶。四大島由北而南數：北海道—本州—四國—九州；工業帶先定位城市再想特色——中京產值最大、汽車中心。</figcaption>
+    </figure>
+    <div class="cards">
+      <div class="mcard">
+        <h3>F-1 日本沒原料，只好買原料、賣成品</h3>
+        <p class="story">想像日本是一個沒有原料的廚房：家裡沒有煤、鐵、石油，只好向外買原料進來，加工做成汽車、電子、精密機械再賣出去，這叫加工貿易。廚房的手藝分三個階段學會：先學輕工業（紡織），再學重化學工業（鋼鐵、石化、造船），最後學高科技（汽車、電子、精密機械）——順序不能顛倒。工廠都沿著太平洋岸排成一條帶，叫太平洋工業帶，從東京灣一路排到北九州。</p>
+        <div class="vs"><b>對照：</b>加工貿易＝進口原料、出口工業製品 ↔ 前提是資源貧乏、仰賴進口；三階段是輕工業→重化學→高科技 ↔ 順序不可顛倒。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>沒原料、買原料、賣成品，加工貿易；輕紡織、重化學、高科技，順序不能顛倒。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 6 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 F-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>F-2 太平洋工業帶，中京產值最大、豐田造車</h3>
+        <p class="story">想像太平洋岸邊排著四間工廠：最北邊東京—橫濱那間叫京濱，做重化學工業與高科技；名古屋一帶那間叫中京，是四間裡產值最大的一間，專門造汽車，豐田就在愛知縣；大阪—神戶那間叫阪神，最早是做紡織起家的，後來轉向重化學與中小企業；最南邊北九州那間是八幡製鐵所起家的，現在也以汽車為主。但日本的工廠正在往外搬——國內工資與成本較高，工廠外移至工資較低的中國、東南亞，國內製造業衰退，這叫產業空洞化；外移的工廠，正是站 4 世界工廠的來源之一。</p>
+        <div class="vs"><b>對照：</b>中京＝產值最大、汽車 ↔ 京濱＝東京橫濱 ↔ 阪神＝大阪神戶、紡織起家 ↔ 北九州＝八幡製鐵所起家，四個地帶的位置與特色要配對正確；產業空洞化＝工廠外移＋國內製造衰退 ↔ 原因（工資、成本）與結果（國內衰退）常合併出題。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>京濱東京橫濱、中京產值最大豐田、阪神大阪紡織起家、北九州八幡製鐵；工資高、工廠走、國內空。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 6 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 F-2）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>F-3 同民族、不同體制，南北天差地遠</h3>
+        <p class="story">想像朝鮮半島上住著同一個民族，卻在 1953 年韓戰停戰後被北緯 38 度線附近的非軍事區切成兩半，至今未簽和平條約。南邊的南韓從 1960 年代起走出口導向、五年經濟發展計畫，政府扶植財閥（三星、現代、LG），靠半導體、汽車、造船、鋼鐵、電子、石化創造漢江奇蹟，1996 年加入 OECD，躋身已開發國家行列（1997 年亞洲金融風暴時財閥過度擴張、負債爆發，大宇集團解體，政府推動結構調整）。北邊的北韓走計畫經濟、重工業為主、對外封閉，結果是糧食不足、能源短缺、技術落後、國際制裁，經濟遠落後於南韓。同民族、不同體制，是會考最愛的對比題材。</p>
+        <div class="vs"><b>對照：</b>南韓＝市場經濟、出口導向、財閥 ↔ 北韓＝計畫經濟、封閉、糧食能源短缺；漢江奇蹟是南韓的 ↔ 絕不寫成日本或中國的現象；1953 年是停戰年 ↔ 1945 年只是分裂的起點。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>同民族、不同體制；南韓出口財閥、漢江奇蹟；北韓計畫封閉、糧食能源短缺；三八線一九五三。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 6 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 F-3）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 F-1 日本產業三階段對照</caption>
+      <thead><tr><th>階段</th><th>產業</th><th>代表</th></tr></thead>
+      <tbody>
+        <tr><td>第一階段</td><td>輕工業</td><td>紡織</td></tr>
+        <tr><td>第二階段</td><td>重化學工業</td><td>鋼鐵、石化、造船</td></tr>
+        <tr><td>第三階段</td><td>高科技／先端技術產業</td><td>汽車、電子、精密機械</td></tr>
+        <tr><td>前提</td><td>加工貿易：進口原料、出口工業製品</td><td>資源貧乏、仰賴進口</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 F-2 太平洋工業帶四大工業地帶對照</caption>
+      <thead><tr><th>地帶</th><th>位置</th><th>特色</th></tr></thead>
+      <tbody>
+        <tr><td>京濱</td><td>東京—橫濱</td><td>重化學工業與高科技</td></tr>
+        <tr><td>中京</td><td>名古屋一帶（愛知縣）</td><td>產值最大，汽車工業中心（豐田）</td></tr>
+        <tr><td>阪神</td><td>大阪—神戶</td><td>由紡織起家，轉向重化學與中小企業</td></tr>
+        <tr><td>北九州</td><td>北九州</td><td>八幡製鐵所起家，今以汽車為主</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 F-3 南韓 vs 北韓對照</caption>
+      <thead><tr><th>項目</th><th>南韓</th><th>北韓</th></tr></thead>
+      <tbody>
+        <tr><td>體制</td><td>市場經濟、出口導向</td><td>計畫經濟、重工業為主、對外封閉</td></tr>
+        <tr><td>發展</td><td>漢江奇蹟（1960 年代起）、財閥（三星、現代、LG）、支柱產業半導體、汽車、造船、鋼鐵、電子、石化</td><td>糧食不足、能源短缺、技術落後、國際制裁，經濟遠落後</td></tr>
+        <tr><td>關鍵年份</td><td>1996 年加入 OECD、1997 年亞洲金融風暴</td><td>1953 年韓戰停戰、北緯 38 度線分界</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </article>
+</section>
+
+<section id="master-tables">
+  <div class="sec-head"><span class="kicker">備份組塊 G ・ SCAN</span><h2>陷阱、跨章連結與出題角度掃描</h2></div>
+  <p>備份組塊 G 不是第 7 站，不進六站路徑——它是考前快速橫向對齊用的掃描區：30 條易錯陷阱逐條對照正確說法、15 條跨章連結把六課串成因果網、8 個會考出題角度提醒你題目會怎麼問。G 沒有新口訣與新故事，它的視覺錨點就是陷阱表本身。</p>
+  <div class="tblwrap">
+  <table class="cmp">
+    <caption>G-1 易錯陷阱表 30 條（左邊是陷阱寫法，右邊才是正確說法）</caption>
+    <thead><tr><th>#</th><th>陷阱</th><th>正確說法</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>地勢＝地形</td><td>地勢是高低起伏（西高東低、三級階梯）；地形是種類（山地、高原、盆地、平原、丘陵）</td></tr>
+      <tr><td>2</td><td>青藏高原在第二階梯</td><td>青藏高原在第一階梯；第二階梯的高原是內蒙古、黃土、雲貴</td></tr>
+      <tr><td>3</td><td>柴達木盆地在第二階梯</td><td>柴達木盆地在第一階梯（青藏高原東北部）</td></tr>
+      <tr><td>4</td><td>一、二階梯界線寫成大興安嶺—太行山</td><td>大興安嶺—太行山—巫山—雪峰山是二、三階梯界線；一、二階梯界線是昆侖山—祁連山—橫斷山脈</td></tr>
+      <tr><td>5</td><td>塔里木盆地＝地勢最高盆地</td><td>塔里木是最大盆地；地勢最高的是柴達木盆地</td></tr>
+      <tr><td>6</td><td>四川盆地＝最大盆地</td><td>四川盆地是「紫色盆地」，最大的是塔里木盆地</td></tr>
+      <tr><td>7</td><td>秦嶺—淮河線雨量寫 750 毫米</td><td>以課本為準（常見 800 毫米）；網路另有 750 毫米之說，勿混用</td></tr>
+      <tr><td>8</td><td>500 毫米＝農牧分界</td><td>500 毫米是季風／非季風分界；農牧分界是 400 毫米線</td></tr>
+      <tr><td>9</td><td>夏雨冬乾＝東南多西北少</td><td>前者是時間分布，後者是空間分布</td></tr>
+      <tr><td>10</td><td>長江＝含沙量最大</td><td>長江是最長、水量最大；含沙量大、地上河是黃河</td></tr>
+      <tr><td>11</td><td>黑河—騰衝線東南側人口少</td><td>東南側約 94% 人口；西北側地廣人稀</td></tr>
+      <tr><td>12</td><td>胡煥庸線提出於 1950 年代</td><td>1935 年提出；原稱璦琿—騰衝線</td></tr>
+      <tr><td>13</td><td>全國所有家庭都只能生一個</td><td>一胎化有例外（少數民族、農村部分家庭等）；2016 年已全面二孩、2021 年三孩</td></tr>
+      <tr><td>14</td><td>二孩政策 2015 年實施</td><td>2015 年是決議年，2016 年 1 月 1 日正式實施</td></tr>
+      <tr><td>15</td><td>華人最集中在美洲</td><td>華人最集中在東南亞（下南洋）</td></tr>
+      <tr><td>16</td><td>僑鄉在內陸省份</td><td>僑鄉在廣東、福建沿海</td></tr>
+      <tr><td>17</td><td>南方種小麥、北方種稻米</td><td>南稻北麥；南方水田、北方旱田</td></tr>
+      <tr><td>18</td><td>北方都是春小麥</td><td>中國小麥以冬小麥為主（華北）；春小麥在東北、西北</td></tr>
+      <tr><td>19</td><td>甘蔗在北方、甜菜在南方</td><td>甘蔗南、甜菜北</td></tr>
+      <tr><td>20</td><td>經濟特區首批包括海南</td><td>首批四個：深圳、珠海、汕頭、廈門；海南是 1988 年第五個</td></tr>
+      <tr><td>21</td><td>改革開放＝1980 年</td><td>改革開放 1978 年；經濟特區 1980 年</td></tr>
+      <tr><td>22</td><td>世界工廠＝世界市場</td><td>世界工廠是代工出口階段；世界市場是內需消費階段，兩者是前後轉變</td></tr>
+      <tr><td>23</td><td>上海＝政治中心、北京＝經濟中心</td><td>上海是經濟、金融中心；北京是政治、文化中心</td></tr>
+      <tr><td>24</td><td>一帶一路只有一條路</td><td>陸路「絲綢之路經濟帶」＋海路「21 世紀海上絲綢之路」</td></tr>
+      <tr><td>25</td><td>WTO 加入年份寫 2013 年</td><td>加入 WTO 是 2001 年；一帶一路提出是 2013 年</td></tr>
+      <tr><td>26</td><td>蒙古是中國的一部分</td><td>蒙古是獨立國家（蒙古國），東北亞範圍包含蒙古國，但不是中國領土</td></tr>
+      <tr><td>27</td><td>日本四大島順序寫反</td><td>由北而南：北海道—本州—四國—九州</td></tr>
+      <tr><td>28</td><td>暖炕是日本、榻榻米是韓國</td><td>暖炕（溫突）是韓國；榻榻米是日本</td></tr>
+      <tr><td>29</td><td>漢江奇蹟是日本的</td><td>漢江奇蹟是南韓的；漢江貫穿首爾</td></tr>
+      <tr><td>30</td><td>北韓經濟發達、與南韓相當</td><td>北韓計畫經濟、糧食能源短缺，經濟遠落後於南韓</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="tblwrap">
+  <table class="cmp">
+    <caption>G-2 跨章連結表 15 條（會考最愛的跨章綜合就從這裡出）</caption>
+    <thead><tr><th>連結</th><th>說明</th></tr></thead>
+    <tbody>
+      <tr><td>L1-1 三級階梯 → L3-2 工業基地</td><td>地形與礦產分布決定工業區位：遼中南靠煤鐵、長三角靠平原與水運</td></tr>
+      <tr><td>L1-1 地勢西高東低 → L3-3 東西差距</td><td>自然條件的東西差異是經濟東西梯度的基礎之一</td></tr>
+      <tr><td>L1-2 秦嶺—淮河線 → L3-1 南北農業</td><td>同一條線同時是氣候、南北、農作（南稻北麥）、水田／旱田的分界</td></tr>
+      <tr><td>L1-2 季風 → L5-1 東北亞氣候</td><td>中國與東北亞同受季風影響；溫帶季風由中國東北延伸至朝鮮半島與日本</td></tr>
+      <tr><td>L1-2 400 毫米線 → L3-1 農牧分界</td><td>氣候分界直接對應產業分界，是跨章因果的典型考法</td></tr>
+      <tr><td>L2-1 黑河—騰衝線 → L2-2 區域均衡</td><td>人口分布不均是西部大開發、鄉村振興等政策的背景</td></tr>
+      <tr><td>L2-1 人口東多西少 → L3-3 經濟核心</td><td>人口與產業同樣集中於東部沿海，相互強化</td></tr>
+      <tr><td>L2-3 華人外移 → L4-2 全球關連</td><td>海外華人網絡是中國對外貿易與投資的橋梁</td></tr>
+      <tr><td>L3-2 工業條件 → L4-1 世界工廠</td><td>廉價勞力＋礦產＋政策是「世界工廠」形成的條件</td></tr>
+      <tr><td>L3-3 三大經濟帶 → L4-1 產業升級</td><td>沿海經濟核心率先升級，帶動中西部產業轉移</td></tr>
+      <tr><td>L4-1 改革開放 → L6-1 產業空洞化</td><td>日本工廠外移至中國是中國「世界工廠」的來源之一，也是日本空洞化的原因</td></tr>
+      <tr><td>L5-1 環太平洋火山帶 → L5-2 日本文化</td><td>地震、火山、溫泉共同塑造日本的居住、飲食與防災文化</td></tr>
+      <tr><td>L5-2 日韓文化 → L6-2 韓流</td><td>文化特色轉化為文化產業（韓流）是經濟發展的新面向</td></tr>
+      <tr><td>L1-2 長江、黃河 → L3-1 農業</td><td>長江中下游「魚米之鄉」、黃河下游「地上河」與農業、水利的關係</td></tr>
+      <tr><td>L2-2 人口政策 → L6-1 日本少子高齡化</td><td>中國與日本都面臨少子高齡化，但成因與階段不同，可作對比</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3 style="margin-top:22px">G-3 會考出題角度（不是猜題，是題目會怎麼問）</h3>
+  <div class="angle"><h3>1. 圖表判讀</h3><p>三級階梯剖面圖、黑河—騰衝線人口分布圖、秦嶺—淮河線與等雨量線圖、太平洋工業帶分布圖——給圖問地名、界線或分界意義。</p></div>
+  <div class="angle"><h3>2. 因果鏈</h3><p>地勢→河流流向／發電／航運；季風→降水分布；環境→文化（地震→木造、寒冷→暖炕／泡菜）；政策→人口結構變化。</p></div>
+  <div class="angle"><h3>3. 對比題</h3><p>黃土 vs 雲貴高原；長江 vs 黃河；南稻 vs 北麥；南韓 vs 北韓；日本加工貿易 vs 中國世界工廠；東部 vs 西部。</p></div>
+  <div class="angle"><h3>4. 時間軸</h3><p>1978 改革開放 → 1980 經濟特區 → 2001 加入 WTO → 2013 一帶一路；1979 一胎化 → 2016 二孩 → 2021 三孩。</p></div>
+  <div class="angle"><h3>5. 名詞定義</h3><p>加工貿易、產業空洞化、黑河—騰衝線、漢江奇蹟、財閥、經濟特區、世界工廠、季風。</p></div>
+  <div class="angle"><h3>6. 「何者錯誤」型</h3><p>陷阱表 30 條皆為出題素材，尤其注意界線山脈、等雨量線數字、政策年份、特區名單的對調。</p></div>
+  <div class="angle"><h3>7. 跨章綜合</h3><p>秦嶺—淮河線同時考氣候與農業；日本產業空洞化連結中國世界工廠；人口分布連結區域發展政策。</p></div>
+  <div class="angle"><h3>8. 時事連結</h3><p>一帶一路、RCEP、產業外移、少子高齡化——以課本概念為答題依據，不考時事細節數字。</p></div>
+  <figure class="diagram">
+    <svg viewBox="0 0 960 320" role="img" aria-label="南韓北韓對比與朝鮮半島時間軸：一九五三年韓戰停戰、一九九六年加入經合組織、一九九七年亞洲金融風暴">
+      <rect x="70" y="35" width="380" height="150" rx="12" fill="#dcefe9"/>
+      <rect x="510" y="35" width="380" height="150" rx="12" fill="#fbe7e4"/>
+      <text x="95" y="70" font-size="15" font-weight="900" fill="#1c2b26">南韓</text>
+      <text x="95" y="97" font-size="13" fill="#43564e">市場經濟</text>
+      <text x="95" y="119" font-size="13" fill="#43564e">出口導向</text>
+      <text x="95" y="141" font-size="13" fill="#43564e">財閥</text>
+      <text x="95" y="163" font-size="13" fill="#43564e">漢江奇蹟</text>
+      <text x="535" y="70" font-size="15" font-weight="900" fill="#1c2b26">北韓</text>
+      <text x="535" y="97" font-size="13" fill="#43564e">計畫經濟</text>
+      <text x="535" y="119" font-size="13" fill="#43564e">封閉</text>
+      <text x="535" y="141" font-size="13" fill="#43564e">糧食能源短缺</text>
+      <text x="535" y="163" font-size="13" fill="#43564e">經濟遠落後</text>
+      <text x="480" y="215" text-anchor="middle" font-size="13" font-weight="700" fill="#bc5227">北緯 38 度線・非軍事區</text>
+      <line x1="70" y1="255" x2="890" y2="255" stroke="#0d6e63" stroke-width="3"/>
+      <circle cx="180" cy="255" r="9" fill="#bc5227"/><circle cx="480" cy="255" r="9" fill="#bc5227"/><circle cx="760" cy="255" r="9" fill="#bc5227"/>
+      <text x="180" y="290" text-anchor="middle" font-size="13" fill="#43564e">1953 年・韓戰停戰</text>
+      <text x="480" y="290" text-anchor="middle" font-size="13" fill="#43564e">1996 年・加入 OECD</text>
+      <text x="760" y="290" text-anchor="middle" font-size="13" fill="#43564e">1997 年・亞洲金融風暴</text>
+    </svg>
+    <figcaption>圖 9：南韓 vs 北韓對比與朝鮮半島時間軸。同民族、不同體制，經濟差距巨大；1953 年是停戰年，1945 年只是分裂的起點。</figcaption>
+  </figure>
+</section>
+
+<section id="flips">
+  <div class="sec-head"><span class="kicker">翻牌卡 ・ FLASHCARDS</span><h2>翻牌卡 30 張：每課 5 張，先想再翻</h2></div>
+  <p>點卡片翻面看答案。30 張刻意覆蓋測驗未覆蓋的核心點：珠峰海拔、艾丁湖、窯洞／壩子、熟制、畜產配對、中關村、深圳崛起原因、ECFA、日本海側多雪、富士山位置、產業三階段、OECD 與金融風暴等。翻之前先在心裡說出答案，說錯的卡多翻兩輪。</p>
+  <div class="flipgrid" id="flipgrid"></div>
+</section>
+
+<section id="quiz">
+  <div class="sec-head"><span class="kicker">提取練習 ・ QUIZ</span><h2>測驗 60 題：每課 10 題，逐字取自題庫</h2></div>
+  <p>60 題全部逐字取自第三冊題庫（686 題），按題號順序出題、不洗牌；答題後立刻看詳解與知識點。極性混合：「何者正確」15 題、「何者錯誤」18 題、單選 27 題；答案分布 A、B、C、D 各 15 題。題幹中「小明／小華／小美」開頭的情境文字照題庫原文保留，練習時請自己對照課本地圖與圖表找線索。</p>
+  <div class="quizbox">
+    <p class="small" id="qcount"></p>
+    <div class="progress"><div class="bar" id="qbar"></div></div>
+    <div id="qarea"></div>
+    <div class="feedback" id="qfb"></div>
+    <div id="qresult"></div>
+    <div class="btn-row">
+      <button type="button" class="btn" id="qnext" style="display:none">下一題</button>
+      <button type="button" class="btn btn-sub" id="qrestart">重新開始（重置路徑）</button>
+    </div>
+  </div>
+</section>
+
+<section id="coding">
+  <div class="sec-head"><span class="kicker">編碼活動 ・ ENCODING</span><h2>編碼活動：把「看過」變成「記得」</h2></div>
+  <p>以下 6 個活動任選 3 個做完（每個都有計時）。最短組合：活動 2（10 分）＋活動 5（10 分）＋活動 3（12 分）＝32 分鐘；最完整組合：活動 1（15 分）＋活動 4（15 分）＋活動 6（12 分）＝42 分鐘。</p>
+  <div class="actgrid">
+    <div class="act"><h3>活動 1：默畫六站路徑圖</h3><p>合上頁面，憑記憶畫出六站路徑（青藏高原頂端→三級階梯下東部沿海→出海口→跨海到日本與朝鮮半島）與每站一句因果，再打開第 1 站對照補漏。畫不出的站就是沒編碼成功的站。</p><p class="time">15 分鐘</p></div>
+    <div class="act"><h3>活動 2：自編一條口訣</h3><p>挑最容易混的一組配對（例如昆侖—祁連—橫斷 vs 大興安嶺—太行—巫山—雪峰、500／400／250 毫米線、1978／1980／2001／2013 年、暖炕 vs 榻榻米），自己編一句有押韻或畫面的口訣，寫在課本空白處。自己編的比背現成的記得久。</p><p class="time">10 分鐘</p></div>
+    <div class="act"><h3>活動 3：對比表遮蓋自問</h3><p>遮住任一張對比表的右欄，只看左欄說出內容；說錯的格子圈起來，隔天再測一次。優先遮表 A-2（黃土 vs 雲貴）、表 C-2（四大工業基地）、表 F-3（南韓 vs 北韓）。</p><p class="time">12 分鐘</p></div>
+    <div class="act"><h3>活動 4：故事接龍口述</h3><p>用每站的生動圖像（三級大樓梯、人口天平、寶藏地圖與四座工廠、四把鑰匙、四顆島嶼項鍊、沒有原料的廚房），從第 1 站一路口述到第 6 站，中間卡住就回該站重看圖像再接下去，直到能一口氣講完。</p><p class="time">15 分鐘</p></div>
+    <div class="act"><h3>活動 5：陷阱改錯練習</h3><p>把紅線句故意改錯一句（例如把「青藏高原在第一階梯」改成「青藏高原在第二階梯」、把「首批特區四個」改成「首批特區包括海南」、把「暖炕是韓國」改成「暖炕是日本」），再自己抓出錯在哪、正確寫法是什麼。能出題改錯，就不會被題目騙。</p><p class="time">10 分鐘</p></div>
+    <div class="act"><h3>活動 6：地圖指認快問快答</h3><p>對著圖 2（三級階梯剖面）、圖 3（秦嶺—淮河與等雨量線）、圖 4（黑河—騰衝線）、圖 8（日本四大島與太平洋工業帶），隨手指一個區塊，3 秒內說出它的地形、氣候或產業招牌；慢的區塊標記起來重練。</p><p class="time">12 分鐘</p></div>
+  </div>
+
+  <h3 style="margin-top:26px">為什麼追問鏈 3 條（把「背起來」變「想得通」）</h3>
+  <div class="why">
+    <h3>追問鏈 1：地勢西高東低為什麼能同時決定河流、發電與航運？</h3>
+    <p class="step">為什麼河流多由西向東流？<span class="arrow"> → </span>因為地勢西高東低，河流順地勢由西向東流，注入太平洋。</p>
+    <p class="step">為什麼階梯交界適合發電、下游適合航運？<span class="arrow"> → </span>因為階梯交界落差大、水流急，蘊藏豐富水力（如長江三峽、黃河龍羊峽）；下游平原平坦、水流平緩，船才開得穩。</p>
+    <p class="step">那西高東低跟降水有什麼關係？<span class="arrow"> → </span>西高東低有利海洋濕潤氣流深入內陸，形成降水；但內陸降水少是因為距海遠等因素，不能反過來說「西高東低阻擋水氣」。</p>
+  </div>
+  <div class="why">
+    <h3>追問鏈 2：中國人口政策為什麼從「控量」轉向「鼓勵生育」？</h3>
+    <p class="step">為什麼 1979 年要一胎化？<span class="arrow"> → </span>因為 1970 年代人口快速成長，政府以計畫生育控制人口數量。</p>
+    <p class="step">為什麼 2016 年改成二孩、2021 年改成三孩？<span class="arrow"> → </span>因為出生率下降、人口老化、勞動力減少，問題從「人太多」變成「人太老、人生太少」。</p>
+    <p class="step">那人口分布不均怎麼辦？<span class="arrow"> → </span>靠區域均衡政策：西部大開發（2000 年前後）、鄉村振興、扶貧與產業轉移，引導人口與產業向中西部分散；黑河—騰衝線的分布不均正是這些政策的背景。</p>
+  </div>
+  <div class="why">
+    <h3>追問鏈 3：日本工廠外移為什麼同時造成日本空洞化與中國世界工廠？</h3>
+    <p class="step">為什麼日本工廠要外移？<span class="arrow"> → </span>因為日本國內工資與成本較高，工廠移往工資較低的中國、東南亞。</p>
+    <p class="step">外移對日本有什麼結果？<span class="arrow"> → </span>國內製造業衰退，叫產業空洞化；同時日本的農業（食料自給率低、農民高齡化）與漁業（遠洋衰退、轉向養殖）也在轉型。</p>
+    <p class="step">外移對中國有什麼結果？<span class="arrow"> → </span>外移的工廠正是中國「世界工廠」的來源之一（廉價勞力＋外資＋出口加工）；中國再靠產業升級，由世界工廠轉向世界市場——同一條鏈，兩邊都是因果。</p>
+  </div>
+
+  <h3 style="margin-top:26px">自問任務（做完一輪，逐項自問，共 8 項）</h3>
+  <ul class="checks">
+    <li>我能不看頁面，依序說出六站站名與每站一句因果嗎？</li>
+    <li>我能說出三級階梯的組成與兩組界線山脈（昆侖—祁連—橫斷 vs 大興安嶺—太行—巫山—雪峰），並分清塔里木（最大盆地）與柴達木（地勢最高盆地）嗎？</li>
+    <li>我能說出秦嶺—淮河線的多重意義（0°C 等溫線、800 毫米等雨量線、南北、水田／旱田、南稻北麥），並配對 500／400／250 毫米線的功能嗎？</li>
+    <li>我能說出黑河—騰衝線三個數字（1935 年胡煥庸、東南側約 44% 面積、約 94% 人口），並說出人口政策時間軸（1979→2016→2021）與放寬原因嗎？</li>
+    <li>我能分清推力與拉力，並說出下南洋（東南亞）、僑鄉（廣東、福建）、華僑 vs 華人（國籍）嗎？</li>
+    <li>我能說出四大工業基地的特色配對（遼中南重工業、京津唐北方最大綜合、長三角全國最大綜合、珠三角輕工業出口加工），並說出上海 vs 北京的角色嗎？</li>
+    <li>我能背出經濟發展時間軸（1978 改革開放→1980 首批特區→2001 加入 WTO→2013 一帶一路），並分清世界工廠 vs 世界市場、WTO vs RCEP 嗎？</li>
+    <li>我能說出日本四大島順序（北海道—本州—四國—九州）、環境→文化四組配對（地震→木造、火山→溫泉、寒冷→暖炕、漫長冬季→泡菜），以及南韓 vs 北韓的體制對比與 1953 年停戰、北緯 38 度線嗎？</li>
+  </ul>
+
+  <h3 style="margin-top:26px">紅線自查（看到這些寫法先警覺）</h3>
+  <div class="redline">
+    <p>「青藏高原在第二階梯」錯——青藏高原在第一階梯；「柴達木盆地在第二階梯」錯——柴達木盆地在第一階梯；「大興安嶺—太行山是一、二階梯界線」錯——那是二、三階梯界線；「塔里木盆地是地勢最高盆地」錯——塔里木是最大盆地，地勢最高的是柴達木盆地；「秦嶺—淮河線是 750 毫米等雨量線」錯——以課本為準是 800 毫米；「500 毫米是農牧分界」錯——農牧分界是 400 毫米線；「長江含沙量最大」錯——含沙量大、地上河是黃河；「黑河—騰衝線東南側人口少」錯——東南側約 94% 人口；「二孩政策 2015 年實施」錯——2015 年是決議年，2016 年 1 月 1 日實施；「全國所有家庭都只能生一個」錯——一胎化有例外；「華人最集中在美洲」錯——最集中在東南亞；「北方都是春小麥」錯——中國小麥以冬小麥為主；「甘蔗在北方、甜菜在南方」錯——甘蔗南、甜菜北；「首批經濟特區包括海南」錯——首批四個是深圳、珠海、汕頭、廈門，海南是 1988 年第五個；「改革開放 1980 年」錯——改革開放 1978 年；「世界工廠＝世界市場」錯——前後兩個階段；「上海是政治中心、北京是經濟中心」錯——上海是經濟、金融中心，北京是政治、文化中心；「一帶一路只有一條路」錯——陸路經濟帶＋海路海上絲綢之路；「加入 WTO 是 2013 年」錯——加入 WTO 是 2001 年，一帶一路才是 2013 年；「蒙古是中國的一部分」錯——蒙古國是獨立國家；「暖炕是日本、榻榻米是韓國」錯——暖炕是韓國，榻榻米是日本；「漢江奇蹟是日本的」錯——漢江奇蹟是南韓的；「北韓經濟發達、與南韓相當」錯——北韓計畫經濟、糧食能源短缺，經濟遠落後於南韓；「珠穆朗瑪峰 8,844.43 公尺」錯——2020 年中尼共同公布是 8,848.86 公尺。</p>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="sec-head"><span class="kicker">衝刺計畫 ・ SPRINT</span><h2>會考衝刺計畫：五階段</h2></div>
+  <p>會考在 2027 年 5 月 15 日。第三冊是八年級上學期的內容，寒假（考前 16–12 週）是第三冊總複習的關鍵期。每個階段分必做與選做，分鐘數逐項列出、加總可驗算。</p>
+  <div class="phase">
+    <h3>階段一：基礎重建（考前 16–12 週，寒假） <span class="ph-total">必做 150 分鐘＋選做 37 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做（150 分鐘）</h4><ul>
+        <li>六站因果鏈精讀＋默畫路徑 <span class="min">60 分鐘</span></li>
+        <li>翻牌卡 30 張做兩輪 <span class="min">60 分鐘</span></li>
+        <li>9 張 SVG 圖逐張口述重點 <span class="min">30 分鐘</span></li>
+      </ul></div>
+      <div class="col"><h4>選做（37 分鐘）</h4><ul>
+        <li>編碼活動任選 3 個（活動 1＋2＋3＝15＋10＋12）<span class="min">37 分鐘</span></li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="phase">
+    <h3>階段二：分課刷題（考前 11–8 週） <span class="ph-total">必做 180 分鐘＋選做 25 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做（180 分鐘）</h4><ul>
+        <li>本頁測驗 L1、L2 共 20 題＋看詳解 <span class="min">50 分鐘</span></li>
+        <li>本頁測驗 L3、L4 共 20 題＋看詳解 <span class="min">50 分鐘</span></li>
+        <li>本頁測驗 L5、L6 共 20 題＋看詳解 <span class="min">50 分鐘</span></li>
+        <li>錯題回組塊重讀並重做 <span class="min">30 分鐘</span></li>
+      </ul></div>
+      <div class="col"><h4>選做（25 分鐘）</h4><ul>
+        <li>為什麼追問鏈 3 條口述練習 <span class="min">25 分鐘</span></li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="phase">
+    <h3>階段三：跨冊綜合（考前 7–4 週） <span class="ph-total">必做 150 分鐘＋選做 30 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做（150 分鐘）</h4><ul>
+        <li>跨章連結表（G-2）＋易錯陷阱表 30 條（G-1）自問 <span class="min">40 分鐘</span></li>
+        <li>題型攻略五節逐節演練 <span class="min">50 分鐘</span></li>
+        <li>歷屆圖表判讀題練習（以 G-3 所列四種圖為準）<span class="min">40 分鐘</span>＋會考出題角度提示（G-3）對照 <span class="min">20 分鐘</span></li>
+      </ul></div>
+      <div class="col"><h4>選做（30 分鐘）</h4><ul>
+        <li>自問任務 8 項全套檢核 <span class="min">30 分鐘</span></li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="phase">
+    <h3>階段四：考前衝刺（考前 2 週） <span class="ph-total">必做 130 分鐘＋選做 15 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做（130 分鐘）</h4><ul>
+        <li>易錯陷阱 30 條＋紅線自查快速掃描 <span class="min">45 分鐘</span></li>
+        <li>本頁測驗 60 題限時重測 <span class="min">60 分鐘</span></li>
+        <li>錯題最後掃描，只看詳解與知識點 <span class="min">25 分鐘</span></li>
+      </ul></div>
+      <div class="col"><h4>選做（15 分鐘）</h4><ul>
+        <li>六站口訣總複誦 <span class="min">15 分鐘</span></li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="phase">
+    <h3>階段五：考前三天 <span class="ph-total">必做 60 分鐘＋選做 10 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做（60 分鐘）</h4><ul>
+        <li>只看因果鏈路徑圖（圖 1）＋陷阱表，不學新東西 <span class="min">30 分鐘</span></li>
+        <li>翻牌卡 30 張快速輪 <span class="min">30 分鐘</span></li>
+      </ul></div>
+      <div class="col"><h4>選做（10 分鐘）</h4><ul>
+        <li>故事版口述全冊主線一遍（六站圖像接龍）<span class="min">10 分鐘</span></li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="tblwrap">
+  <table class="cmp">
+    <caption>階段合計表（分鐘）</caption>
+    <thead><tr><th>階段</th><th>必做</th><th>選做</th></tr></thead>
+    <tbody>
+      <tr><td>一：基礎重建</td><td>150</td><td>37</td></tr>
+      <tr><td>二：分課刷題</td><td>180</td><td>25</td></tr>
+      <tr><td>三：跨冊綜合</td><td>150</td><td>30</td></tr>
+      <tr><td>四：考前衝刺</td><td>130</td><td>15</td></tr>
+      <tr><td>五：考前三天</td><td>60</td><td>10</td></tr>
+      <tr><td><strong>合計</strong></td><td><strong>670</strong></td><td><strong>117</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="totalbar"><span class="grand">總計 787 分鐘</span>（必做 670 分鐘＋選做 117 分鐘）——不用一次做完，照五個階段推進度就好。</div>
+</section>
+
+<section id="strategy">
+  <div class="sec-head"><span class="kicker">題型攻略 ・ STRATEGY</span><h2>題型攻略 5 節</h2></div>
+  <p>第三冊最常見的題型是「何者正確／何者錯誤」，也是最容易失分的題型。只看答案索引、不逐項判斷真假，是這類題目最常見的失分原因——本冊題庫已逐題檢查每個選項的真假值。以下五節，每節都有辨識特徵、解題步驟、檢查清單、常見錯誤與例題索引（題號指本頁測驗題號，括號內為題庫編號）。</p>
+  <div class="strat">
+    <h3>一、「何者正確／何者錯誤」題：先判每一個選項的真假，不要只找答案</h3>
+    <p><span class="lbl">辨識特徵：</span>題幹看似正確，選項藏一個詞的差別（方向、數字、名單、階段）。</p>
+    <p><span class="lbl">解題步驟：</span>1. 看到「何者正確」，先把 4 個選項各自判真假，找出唯一為真的那一個；看到「何者錯誤」，找出唯一為假的那一個；2. 不要憑第一印象選答案，也不要只驗證自己想選的那一項；3. 遇到有兩個選項看起來都錯時，先回想陷阱表 30 條：課本明確寫過的數字與名單（如首批特區四個、秦嶺—淮河線 800 毫米）優先視為正確，另一個再細看；4. 不確定的題先做記號，最後再回頭用刪去法。</p>
+    <p><span class="lbl">檢查清單：</span>
+      <label class="chk"><input type="checkbox">每個選項都判過真假了</label>
+      <label class="chk"><input type="checkbox">陷阱表對過了</label>
+      <label class="chk"><input type="checkbox">方向、數字、名單、階段四種陷阱都檢查過了</label>
+      <label class="chk"><input type="checkbox">不確定的題有做記號</label></p>
+    <p><span class="lbl">常見錯誤：</span>方向顛倒（東高西低寫成西高東低、南稻北麥寫成南麥北稻）、數字互換（500 毫米與 400 毫米、1978 年與 2001 年）、名單互換（暖炕與榻榻米、上海與北京、遼中南與珠三角）、階段混淆（世界工廠與世界市場、輕工業與高科技階段）。</p>
+    <p><span class="lbl">例題索引：</span>本頁測驗第 1、4、7、8、10、11、13、14、19、20、21、23、24、25、27、28、34、35、36、37、38、39、41、43、45、49、50、53、54、55、58、59 題（題庫 Q2、Q46、Q82、Q85、Q99、Q112、Q115、Q131、Q181、Q185、Q206、Q215、Q236、Q243、Q272、Q273、Q332、Q356、Q363、Q368、Q376、Q398、Q419、Q423、Q459、Q476、Q507、Q530、Q546、Q560、Q591、Q593）。</p>
+  </div>
+  <div class="strat">
+    <h3>二、圖表判讀題：先讀圖例與座標，再對照課本數字</h3>
+    <p><span class="lbl">辨識特徵：</span>題目附地圖、剖面圖、等雨量線圖、工業帶分布圖，問地名、界線或分界意義；會考最愛給圖：三級階梯剖面圖、黑河—騰衝線人口分布圖、秦嶺—淮河線與等雨量線圖、太平洋工業帶分布圖。</p>
+    <p><span class="lbl">解題步驟：</span>1. 三級階梯剖面圖：先看海拔刻度——4,000 公尺以上是第一階梯，1,000–2,000 公尺是第二階梯，500 公尺以下是第三階梯；再看界線山脈；2. 人口分布圖：顏色深淺代表密度，黑河—騰衝線東南側深、西北側淺，直接對應「東多西少」，記住精算數字 43.8% 面積、94.1% 人口；3. 等雨量線圖：先認數字再認功能——800 毫米是秦嶺—淮河線，500 毫米是季風／非季風，400 毫米是農／牧，250 毫米是草原／沙漠；4. 工業帶分布圖：先定位城市——東京灣是京濱、名古屋一帶是中京、大阪灣是阪神、北九州是北九州；再想特色——中京產值最大、汽車中心，京濱重化學與高科技，阪神由紡織起家，北九州八幡製鐵所起家。</p>
+    <p><span class="lbl">檢查清單：</span>
+      <label class="chk"><input type="checkbox">圖名圖例看過了</label>
+      <label class="chk"><input type="checkbox">數字與功能配對寫出來了</label>
+      <label class="chk"><input type="checkbox">規律用一句話說得出來</label>
+      <label class="chk"><input type="checkbox">選項有圖上依據，沒有腦補</label></p>
+    <p><span class="lbl">常見錯誤：</span>數字與功能配對錯誤（500 毫米寫成農牧分界）；把季風風向讀反（夏季東南、冬季西北）；把氣候帶順序讀反；圖上沒有的憑印象作答。</p>
+    <p><span class="lbl">例題索引：</span>本頁測驗第 9、26 題（題庫 Q92、Q252）；題庫圖表判讀題另見 Q11、Q45、Q70、Q83、Q107、Q121、Q129、Q250、Q454。</p>
+  </div>
+  <div class="strat">
+    <h3>三、因果鏈題：抓住「因為……所以……」的主幹</h3>
+    <p><span class="lbl">辨識特徵：</span>題目把因果鏈拆開、問其中一環；第三冊的因果鏈有五條主線。</p>
+    <p><span class="lbl">解題步驟：</span>1. 地勢鏈：西高東低→河流向東流→階梯交界落差大、水力發電→下游平原水流平緩、航運，問發電選階梯交界，問航運選下游平原；2. 季風鏈：夏季東南季風→降水豐沛→夏雨冬乾，降水東南多、西北少→水田／旱田、南稻北麥，注意時間分布與空間分布不可混答；3. 環境→文化鏈：地震多→木造和室，火山多→溫泉，冬季寒冷→暖炕，冬季漫長→泡菜，四面環海→生魚片、壽司，配對題先想環境、再想文化；4. 人口→政策鏈：人口快速成長→一胎化，老化、少子化、勞動力減少→放寬二孩、三孩，人口分布不均→西部大開發、鄉村振興，問「為什麼放寬」比「放寬了什麼」更常考；5. 產業鏈：廉價勞力＋礦產＋政策→世界工廠，成本上升＋貿易摩擦→產業外移、產業升級，日本工廠外移→中國世界工廠、同時造成日本產業空洞化。</p>
+    <p><span class="lbl">檢查清單：</span>
+      <label class="chk"><input type="checkbox">鏈條方向畫出來了</label>
+      <label class="chk"><input type="checkbox">因果沒有顛倒</label>
+      <label class="chk"><input type="checkbox">時間分布與空間分布分清楚了</label>
+      <label class="chk"><input type="checkbox">環境→文化的配對先想環境</label></p>
+    <p><span class="lbl">常見錯誤：</span>因果顛倒（如「因為產業外移，所以成本下降」）；把結果寫成原因；把「夏雨冬乾」當成空間分布。</p>
+    <p><span class="lbl">例題索引：</span>本頁測驗第 6、35、47、51、53 題（題庫 Q79、Q356、Q467、Q512、Q530）；題庫因果題另見 Q21、Q24、Q25、Q59、Q96、Q98、Q110、Q120、Q130、Q142、Q143、Q165、Q207。</p>
+  </div>
+  <div class="strat">
+    <h3>四、對比題：先列兩邊的關鍵詞，再找不同點</h3>
+    <p><span class="lbl">辨識特徵：</span>題目考「兩者差在哪裡」，不是「兩者是什麼」；先在草稿上寫出兩邊各 2–3 個關鍵詞，再比對。</p>
+    <p><span class="lbl">解題步驟：</span>1. 黃土 vs 雲貴：成因（風積＋水蝕 vs 石灰岩溶蝕）、地貌（千溝萬壑 vs 喀斯特、石林）、聚落（窯洞 vs 壩子）；2. 長江 vs 黃河：長江最長、水量最大，黃河含沙量大、地上河，兩河特色絕不互換；3. 南稻 vs 北麥：南方水田、一年二至三熟，北方旱田、一年一至二熟，東北一年一熟；4. 南韓 vs 北韓：同民族、不同體制，南韓市場經濟、出口導向、財閥，北韓計畫經濟、封閉、糧食能源短缺；5. 日本加工貿易 vs 中國世界工廠：日本資源貧乏、進口原料出口製品，中國廉價勞力、代工出口、全球製造中心；6. 上海 vs 北京：上海經濟、金融中心、最大城市，北京政治、文化中心；7. 日本 vs 韓國：日本島國、海洋性強，韓國半島、大陸性強、冬季更冷，共同點是儒家、漢字、稻米。</p>
+    <p><span class="lbl">檢查清單：</span>
+      <label class="chk"><input type="checkbox">兩邊關鍵詞都列出來了</label>
+      <label class="chk"><input type="checkbox">相同／不同分清楚了</label>
+      <label class="chk"><input type="checkbox">只要確認一個關鍵詞屬於哪一邊，就能刪掉兩個選項</label>
+      <label class="chk"><input type="checkbox">沒有把兩邊特徵互換</label></p>
+    <p><span class="lbl">常見錯誤：</span>對比題的錯誤選項常把兩邊的特徵互換；只記一邊就作答。</p>
+    <p><span class="lbl">例題索引：</span>本頁測驗第 23、24、25、35、50、58 題（題庫 Q215、Q236、Q243、Q356、Q507、Q591）；題庫對比題另見 Q27、Q30、Q39、Q77、Q86、Q95、Q123、Q132、Q152、Q161、Q168、Q191、Q194、Q201、Q223、Q243、Q582。</p>
+  </div>
+  <div class="strat">
+    <h3>五、時間軸題：先背四條主軸，再排先後</h3>
+    <p><span class="lbl">辨識特徵：</span>題目常把不同軸的事件混在一起考先後；第三冊有四條必背時間軸。</p>
+    <p><span class="lbl">解題步驟：</span>1. 人口政策軸：1979 一胎化→2016 全面二孩→2021 三孩，陷阱：2015 年只是二孩決議年，實施是 2016 年 1 月 1 日；2. 經濟發展軸：1978 改革開放→1980 首批經濟特區→2001 加入 WTO→2013 一帶一路，陷阱：改革開放 1978 年比一胎化 1979 年早一年，海南 1988 年是第五個特區、不在首批；3. 朝鮮半島軸：1953 韓戰停戰→1960 年代南韓出口導向起步→1996 加入 OECD→1997 亞洲金融風暴，陷阱：1945 年是分裂起點、不是停戰年；4. 人口分布軸：1935 胡煥庸提出黑河—騰衝線（原稱璦琿—騰衝線）→2000 第五次普查精算 43.8%／94.1%，陷阱：不要寫成 1950 年代提出。</p>
+    <p><span class="lbl">檢查清單：</span>
+      <label class="chk"><input type="checkbox">四個選項的年份寫出來了</label>
+      <label class="chk"><input type="checkbox">最早與最晚的兩個事件先定位</label>
+      <label class="chk"><input type="checkbox">成立年與更替年分清楚了</label>
+      <label class="chk"><input type="checkbox">待查證的數字沒有硬背</label></p>
+    <p><span class="lbl">常見錯誤：</span>憑感覺排先後；把決議年當實施年；把分裂起點當停戰年；把海南寫進首批特區。</p>
+    <p><span class="lbl">例題索引：</span>本頁測驗第 14、15、26、34、37、38、56、57 題（題庫 Q131、Q141、Q252、Q332、Q368、Q376、Q579、Q586）；題庫時間軸題另見 Q11、Q35、Q71、Q101、Q137、Q139、Q140、Q157、Q158、Q166、Q167、Q183、Q190。</p>
+  </div>
+</section>
+
+<footer>
+  <p>九年級地理第三冊高效記憶版｜康軒版地理第三冊 L1–L6 全冊（115 版為準）・116 會考總複習。內容依據第三冊複習事實來源與 686 題題庫；待查證的數字（人口最新總數、城市化率、貿易總額、日本食料自給率等）不寫成固定答案。範圍以南科國中任課教師公告為準。</p>
+</footer>
+  </div>
+<script>
+var FLIPS = [{"lesson": "L1", "q": "珠穆朗瑪峰有多高？用哪一年的測量值？中國陸地最低點在哪裡、低多少？", "a": "珠穆朗瑪峰 8,848.86 公尺（2020 年中尼共同公布），世界最高峰，勿用舊版 8,844.43 公尺；最低點是吐魯番盆地艾丁湖，湖面低於海平面約 154 公尺。"}, {"lesson": "L1", "q": "第一階梯與第二階梯的分界線是哪一組山脈？第二與第三階梯呢？", "a": "一、二階梯界線：昆侖山—祁連山—橫斷山脈；二、三階梯界線：大興安嶺—太行山—巫山—雪峰山。口訣：昆祁橫斷分一二、興太巫雪分二三。"}, {"lesson": "L1", "q": "黃土高原的民居叫什麼？有什麼特色？雲貴高原的聚落叫什麼？", "a": "黃土高原的民居是窯洞，冬暖夏涼；雲貴高原的聚落多在山間小盆地「壩子」。口訣：黃土風積水蝕、千溝萬壑住窯洞；雲貴石灰溶蝕、石林鐘乳住壩子。"}, {"lesson": "L1", "q": "中國夏季吹什麼風、冬季吹什麼風？「夏雨冬乾」與「東南多、西北少」各說什麼分布？", "a": "夏季東南季風（來自太平洋，暖濕多雨）、冬季西北季風（來自西伯利亞／蒙古高原，乾冷）；「夏雨冬乾」是時間分布，「東南多、西北少」是空間分布，兩者不可混答。"}, {"lesson": "L1", "q": "三條等雨量線的數字與功能各是什麼？", "a": "500 毫米＝季風區與非季風區的分界；400 毫米＝半濕潤與半乾旱、農耕區與畜牧區的分界；250 毫米＝草原與沙漠的分界。口訣：五百季風、四百農牧、二五草漠。"}, {"lesson": "L2", "q": "黑河—騰衝線是誰、何時提出的？原稱是什麼？東南側面積與人口占比各是多少？", "a": "1935 年胡煥庸提出，原稱璦琿—騰衝線；東南側約 44% 面積住約 94% 人口（2000 年普查精算 43.8% 面積、94.1% 人口）。口訣：胡煥庸一九三五、黑河騰衝一線分。"}, {"lesson": "L2", "q": "中國人口結構的三大問題是什麼？老齡化加深會造成什麼影響？", "a": "老齡化加深、少子化、性別比失衡（男性多於女性）；老齡化使勞動力減少、扶養比上升。具體比例數字待查證，不背固定數字。"}, {"lesson": "L2", "q": "中國人口政策的時間軸與轉向原因？", "a": "1979 年一胎化（控量）→2016 年全面二孩→2021 年三孩；放寬原因是出生率下降、人口老化、勞動力減少。2015 年只是二孩決議年，2016 年 1 月 1 日實施。"}, {"lesson": "L2", "q": "什麼是「下南洋」？僑鄉在哪裡？華僑與華人怎麼分？", "a": "「下南洋」指華人向南遷往東南亞，東南亞是華人最集中的地區；僑鄉在廣東、福建沿海（潮汕、閩南一帶）；華僑＝旅居海外仍具中國國籍者，華人＝已入籍當地、具中國血統者，區分關鍵是國籍。"}, {"lesson": "L2", "q": "19 世紀華工赴美做什麼工作？當代中國人口向外遷移的主要形式是什麼？", "a": "19 世紀華工赴美淘金（金山）與修築太平洋鐵路；當代以留學、技術移民、海外工作為主，一帶一路帶動工程與商務人員外派。"}, {"lesson": "L3", "q": "南方與北方的農業怎麼分？熟制各是多少？", "a": "秦嶺—淮河以南水田、種稻，一年二至三熟；以北旱田、種小麥，一年一至二熟；東北一年一熟（春小麥）。口訣：秦淮以南水田稻、二三熟；以北旱田麥、一二熟。"}, {"lesson": "L3", "q": "中國的畜產配對：內蒙古、寧夏、新疆、西藏各產什麼？", "a": "內蒙古三河馬、三河牛；寧夏灘羊；新疆細毛羊；西藏犛牛（以課本列舉為準）。"}, {"lesson": "L3", "q": "中國煤、鐵、石油各產在哪裡？", "a": "煤—山西、內蒙古、陝西；鐵—鞍山、包頭；石油—大慶、勝利、塔里木。口訣：煤山西、鐵鞍山、油大慶。"}, {"lesson": "L3", "q": "四大工業基地的特色配對？", "a": "遼中南＝重工業（鞍鋼）；京津唐＝北方最大綜合工業基地（北京高新技術中關村）；長三角＝全國最大綜合工業基地；珠三角＝輕工業、出口加工。口訣：遼重、京北綜、長全國綜、珠輕出口。"}, {"lesson": "L3", "q": "上海與北京的角色怎麼分？四大城市群的核心城市各是誰？", "a": "上海＝經濟、金融中心（最大城市）；北京＝政治、文化中心，兩城角色絕不互換。城市群：京津冀—北京、天津；長三角—上海；珠三角—廣州、深圳；成渝—成都、重慶。"}, {"lesson": "L4", "q": "深圳為什麼能崛起？", "a": "鄰近香港（資金、技術、市場）、政策優惠、勞動力充足、交通便利。"}, {"lesson": "L4", "q": "首批經濟特區是哪四個？海南是什麼時候的第幾個？", "a": "首批四個（1980 年）：深圳、珠海、汕頭、廈門；海南是 1988 年第五個，絕不列入首批。"}, {"lesson": "L4", "q": "中國產業升級的方向與代表是什麼？轉型壓力有哪些？", "a": "由勞力密集轉向技術密集，代表為高鐵、通訊設備、新能源汽車、電子商務；轉型壓力：成本上升、貿易摩擦、產業外移至東南亞、人口紅利縮減、環境成本。"}, {"lesson": "L4", "q": "一帶一路是哪兩條路？哪一年提出？", "a": "2013 年提出；陸路「絲綢之路經濟帶」＋海路「21 世紀海上絲綢之路」，絕不寫成只有一條路。"}, {"lesson": "L4", "q": "中國進口什麼、出口什麼？WTO 與 RCEP 各是什麼層級、哪一年？ECFA 呢？", "a": "進口原料與能源（石油、鐵礦、糧食）、出口工業製成品；WTO 是全球多邊貿易組織（2001 年加入），RCEP 是區域協定（2022 年生效）；ECFA（兩岸經濟合作架構協議）2010 年簽署。"}, {"lesson": "L5", "q": "日本四大島由北而南的順序？哪個島最大？富士山在哪個島？", "a": "北海道—本州—四國—九州；本州最大，富士山在其中央偏南。口訣：北海本四九、由北而南數。"}, {"lesson": "L5", "q": "日本為什麼多火山、地震、溫泉？冬季哪一側多雪？", "a": "日本位於環太平洋火山地震帶、板塊交界，所以火山、地震、溫泉多；冬季西北季風遇山地抬升，日本海側多雪，太平洋側較乾燥晴朗。"}, {"lesson": "L5", "q": "朝鮮半島地形有什麼特徵？蒙古的氣候與地形是什麼？", "a": "朝鮮半島東高西低、多山（太白山脈沿東岸），平原集中於西部與南部；蒙古是蒙古高原、草原與戈壁沙漠，溫帶大陸性氣候，冬冷夏熱、日夜溫差大、降水少。蒙古國是獨立國家。"}, {"lesson": "L5", "q": "日本的居住與飲食如何反映環境？", "a": "地震多→木造和室、榻榻米、拉門（耐震、便於重建）；火山多→溫泉、泡湯文化；四面環海、漁業發達→生魚片、壽司；稻米為主食（水田農業的結果）。"}, {"lesson": "L5", "q": "暖炕是日本還是韓國的？泡菜的成因是什麼？日韓有什麼共同文化？", "a": "暖炕（溫突）是韓國的，榻榻米是日本的，兩者絕不互換；泡菜是因為冬季漫長寒冷、醃漬蔬菜以保存，主因是保存、不是單純喜歡吃辣；共同文化：儒家思想、漢字文化圈、稻米飲食。"}, {"lesson": "L6", "q": "日本產業發展的三個階段順序？前提是什麼？", "a": "輕工業（紡織）→重化學工業（鋼鐵、石化、造船）→高科技／先端技術產業（汽車、電子、精密機械）；前提是加工貿易（進口原料、出口工業製品），因為日本資源貧乏、仰賴進口。"}, {"lesson": "L6", "q": "太平洋工業帶四大工業地帶的位置與特色？", "a": "京濱—東京、橫濱，重化學與高科技；中京—名古屋一帶，產值最大、汽車中心（豐田，愛知縣）；阪神—大阪、神戶，由紡織起家；北九州—八幡製鐵所起家，今以汽車為主。"}, {"lesson": "L6", "q": "什麼是「產業空洞化」？", "a": "工廠外移至工資較低的中國、東南亞，國內製造業衰退；原因是國內工資與成本較高。外移的工廠是中國世界工廠的來源之一。"}, {"lesson": "L6", "q": "南韓的財閥是什麼？舉例與支柱產業？", "a": "財閥是政府扶植的大型企業集團，跨足多種產業，如三星、現代、LG；支柱產業：半導體、汽車、造船、鋼鐵、電子、石化。"}, {"lesson": "L6", "q": "南韓三個關鍵年份：漢江奇蹟起步、加入 OECD、亞洲金融風暴？北韓分裂的分界與年份？", "a": "南韓 1960 年代起出口導向、創造漢江奇蹟；1996 年加入 OECD；1997 年亞洲金融風暴（財閥過度擴張與負債爆發，大宇集團解體）。南北分裂：1953 年韓戰停戰，以北緯 38 度線附近的非軍事區分界，至今未簽和平條約。"}];
+var LESSON_NAME = {L1:'L1 中國的自然環境', L2:'L2 中國的人口成長與文化遷移', L3:'L3 中國的產業發展與地區差異', L4:'L4 中國的經濟發展與全球關連', L5:'L5 東北亞的自然環境', L6:'L6 東北亞的經濟發展'};
+var flipgrid = document.getElementById('flipgrid');
+FLIPS.forEach(function(f){
+  var btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'flip';
+  btn.setAttribute('aria-label', '翻牌卡：' + f.q);
+  var inner = document.createElement('span'); inner.className = 'flip-inner';
+  var front = document.createElement('span'); front.className = 'face front';
+  var les = document.createElement('span'); les.className = 'lesson'; les.textContent = LESSON_NAME[f.lesson];
+  var q = document.createElement('span'); q.className = 'q'; q.textContent = f.q;
+  var hint = document.createElement('span'); hint.className = 'hint'; hint.textContent = '先想答案，再點卡片翻面';
+  front.appendChild(les); front.appendChild(q); front.appendChild(hint);
+  var back = document.createElement('span'); back.className = 'face back';
+  var les2 = document.createElement('span'); les2.className = 'lesson'; les2.textContent = LESSON_NAME[f.lesson];
+  var a = document.createElement('span'); a.className = 'a'; a.textContent = f.a;
+  var hint2 = document.createElement('span'); hint2.className = 'hint'; hint2.textContent = '點卡片翻回正面';
+  back.appendChild(les2); back.appendChild(a); back.appendChild(hint2);
+  inner.appendChild(front); inner.appendChild(back);
+  btn.appendChild(inner);
+  btn.addEventListener('click', function(){ btn.classList.toggle('flip-on'); });
+  flipgrid.appendChild(btn);
+});
+var QUIZ = [{"q": 2, "lesson": "L1", "stem": "下列關於中國地勢與地形的敘述，何者錯誤？", "A": "地勢是指地表高低起伏的情形", "B": "地形是指山地、高原、盆地等地表種類", "C": "中國地勢西高東低，呈三級階梯狀", "D": "中國地形種類單一，以平原為主", "ans": "D", "expl": "中國地形種類多樣，山地約 33%、高原約 26%、盆地約 19%、平原約 12%、丘陵約 10%，平原占比最低之一，並非以平原為主。", "kp": "地勢 vs 地形", "type": "何者錯誤・概念"}, {"q": 3, "lesson": "L1", "stem": "下列何者是第一階梯的組成？", "A": "內蒙古高原與黃土高原", "B": "青藏高原與柴達木盆地", "C": "塔里木盆地與四川盆地", "D": "東北平原與華北平原", "ans": "B", "expl": "第一階梯只有青藏高原與柴達木盆地，平均海拔 4,000 公尺以上。", "kp": "第一階梯", "type": "單選・概念"}, {"q": 29, "lesson": "L1", "stem": "雲貴高原常見的石林、鐘乳石洞等地貌，屬於下列何種地形？", "A": "喀斯特地形", "B": "雅丹地形", "C": "沙丘地形", "D": "冰蝕地形", "ans": "A", "expl": "雲貴高原石灰岩受高溫多雨溶蝕，形成喀斯特地形，如石林、鐘乳石洞，地表崎嶇。", "kp": "雲貴高原", "type": "單選・概念"}, {"q": 46, "lesson": "L1", "stem": "下列關於「山區」的敘述，何者正確？", "A": "山區僅指山地，約占全國面積 1/3", "B": "山區包括山地、丘陵與崎嶇高原，約占全國面積 2/3", "C": "山區僅指高原與盆地，約占全國面積 1/2", "D": "山區包括平原與丘陵，約占全國面積 2/3", "ans": "B", "expl": "山區＝山地＋丘陵＋崎嶇高原，約占全國面積 2/3，這也是中國可耕地比例低的主因。", "kp": "地形占比", "type": "何者正確・概念"}, {"q": 51, "lesson": "L1", "stem": "某水電公司想在中國選址興建水力發電站，下列哪個地點的條件最有利？", "A": "長江下游平原河段", "B": "長江上游的階梯交界河段", "C": "華北平原的平緩河段", "D": "東北平原的平緩河段", "ans": "B", "expl": "階梯交界處落差大、水流急，適合水力發電，如長江三峽；下游平原河段水流平緩，適合航運而非發電。", "kp": "地勢影響", "type": "單選・情境應用"}, {"q": 79, "lesson": "L1", "stem": "黃河下游形成「地上河」的主要原因是下列何者？", "A": "下游河道落差大，侵蝕作用強", "B": "黃河含沙量大，泥沙在下游淤積，河床不斷抬高", "C": "下游降水過多，河水暴漲", "D": "下游地勢高，河水無法向東流", "ans": "B", "expl": "黃河含沙量大，泥沙在下游平原淤積，河床逐年抬高，形成河床高於兩岸地面的「地上河」。", "kp": "黃河", "type": "單選・因果"}, {"q": 82, "lesson": "L1", "stem": "下列關於秦嶺—淮河線的敘述，何者錯誤？", "A": "秦嶺—淮河線以南種稻米，以北種小麥", "B": "秦嶺—淮河線是 1 月均溫 0°C 等溫線", "C": "秦嶺—淮河線是 800 毫米等雨量線", "D": "秦嶺—淮河線以南是暖溫帶，以北是亞熱帶", "ans": "D", "expl": "秦嶺—淮河線以南是亞熱帶，以北是暖溫帶，D 項南北顛倒。", "kp": "秦嶺—淮河線", "type": "何者錯誤・概念"}, {"q": 85, "lesson": "L1", "stem": "下列關於中國季風與降水的敘述，何者錯誤？", "A": "夏季東南季風帶來豐沛雨水", "B": "冬季西北季風乾冷，降水少", "C": "中國降水時間分布為夏雨冬乾", "D": "中國降水空間分布為西北多、東南少", "ans": "D", "expl": "降水空間分布是東南多、西北少，D 項方向顛倒。", "kp": "降水分布", "type": "何者錯誤・概念"}, {"q": 92, "lesson": "L1", "stem": "在中國乾濕地區圖上，甲區年降水量多於 800 毫米，乙區年降水量介於 400–800 毫米之間。甲、乙兩區最可能是下列何者？", "A": "甲：濕潤區；乙：半濕潤區", "B": "甲：乾旱區；乙：半乾旱區", "C": "甲：半乾旱區；乙：濕潤區", "D": "甲：半濕潤區；乙：乾旱區", "ans": "A", "expl": "年降水量 800 毫米以上為濕潤區，400–800 毫米為半濕潤區；秦嶺—淮河線正是濕潤與半濕潤的分界。", "kp": "乾濕地區", "type": "單選・圖表判讀"}, {"q": 99, "lesson": "L1", "stem": "下列關於中國氣候特徵的總述，何者正確？", "A": "季風氣候顯著，降水夏雨冬乾、東南多西北少", "B": "全年降水均勻，沒有季節差異", "C": "全國氣溫南北差異在冬夏兩季都一樣大", "D": "降水由西北向東南遞減", "ans": "A", "expl": "中國季風氣候顯著，降水時間分布夏雨冬乾、空間分布東南多西北少；冬季南北溫差大、夏季小。", "kp": "氣候總特徵", "type": "何者正確・概念"}, {"q": 112, "lesson": "L2", "stem": "中國的民族數量與分布，下列何者正確？", "A": "56 個民族，少數民族占人口多數", "B": "只有漢族一個民族", "C": "56 個民族，漢族為主，少數民族多分布於邊疆地區", "D": "漢族多分布於邊疆，少數民族集中在東部沿海", "ans": "C", "expl": "中國有 56 個民族，漢族為主；少數民族多分布於西南、西北、東北等邊疆地區。", "kp": "民族分布", "type": "何者正確・概念"}, {"q": 113, "lesson": "L2", "stem": "下列關於中國民族分布的敘述，何者錯誤？", "A": "中國共有 56 個民族", "B": "漢族是中國人口最多的民族", "C": "少數民族多分布於西南、西北、東北邊疆地區", "D": "少數民族主要集中在東部沿海平原", "ans": "D", "expl": "少數民族多分布於邊疆地區，東部沿海平原以漢族為主。", "kp": "民族分布", "type": "何者錯誤・概念"}, {"q": 115, "lesson": "L2", "stem": "下列關於中國人口結構問題的敘述，何者錯誤？", "A": "老齡化加深是中國人口問題之一", "B": "少子化是中國人口問題之一", "C": "性別比失衡（男性多於女性）是中國人口問題之一", "D": "中國人口結構沒有老齡化與少子化問題", "ans": "D", "expl": "老齡化加深與少子化都是中國當前的人口結構問題，D 項與事實相反。", "kp": "人口結構問題", "type": "何者錯誤・概念"}, {"q": 131, "lesson": "L2", "stem": "下列關於黑河—騰衝線的敘述，何者錯誤？", "A": "它是一條由黑龍江黑河至雲南騰衝的假想線", "B": "它由胡煥庸於 1935 年提出", "C": "它原稱璦琿—騰衝線", "D": "它由胡煥庸於 2000 年第五次人口普查時提出", "ans": "D", "expl": "黑河—騰衝線是 1935 年提出的；2000 年第五次普查只是精算了線兩側的面積與人口占比（43.8%／94.1%）。", "kp": "黑河—騰衝線", "type": "何者錯誤・概念"}, {"q": 141, "lesson": "L2", "stem": "中國三孩政策開始於下列哪一年？", "A": "2016 年", "B": "2019 年", "C": "2021 年", "D": "1979 年", "ans": "C", "expl": "2021 年實施三孩政策，同年 7 月取消生育限制與社會撫養費。", "kp": "三孩政策", "type": "單選・概念"}, {"q": 144, "lesson": "L2", "stem": "1970 年代中國實施計畫生育（一胎化）的背景是下列何者？", "A": "人口老化嚴重，政府希望增加人口", "B": "勞動力不足，政府希望鼓勵生育", "C": "人口快速成長，政府希望控制人口數量", "D": "出生率太低，政府希望提高出生率", "ans": "C", "expl": "1970 年代人口快速成長，政府以計畫生育控制人口數量；鼓勵生育是 2016 年以後的轉向。", "kp": "一胎化背景", "type": "單選・概念"}, {"q": 146, "lesson": "L2", "stem": "下列何者是中國因應老齡化的對策？", "A": "取消所有養老保險", "B": "禁止老年人工作", "C": "完善養老保險與社會保障、發展銀髮產業", "D": "減少醫療資源投入", "ans": "C", "expl": "老齡化對策包括完善養老保險與社會保障、發展銀髮產業等。", "kp": "老齡化對策", "type": "單選・概念"}, {"q": 178, "lesson": "L2", "stem": "中國近代的「僑鄉」主要位於下列何處？", "A": "廣東、福建沿海", "B": "內蒙古、新疆", "C": "東北三省內陸", "D": "青藏高原", "ans": "A", "expl": "廣東、福建沿海（潮汕、閩南一帶）是主要僑鄉；僑鄉不在內陸省份。", "kp": "僑鄉", "type": "單選・概念"}, {"q": 181, "lesson": "L2", "stem": "下列關於華僑與華人的敘述，何者正確？", "A": "華僑是旅居海外仍具中國國籍者", "B": "華人是旅居海外仍具中國國籍者", "C": "華僑是已入籍當地者", "D": "華僑與華人的定義完全相同", "ans": "A", "expl": "華僑仍具中國國籍；華人已入籍當地、具中國血統。兩者定義不同。", "kp": "華僑 vs 華人", "type": "何者正確・概念"}, {"q": 185, "lesson": "L2", "stem": "下列關於 19 世紀華工赴美的敘述，何者錯誤？", "A": "華工赴美淘金，稱美國為「金山」", "B": "華工參與修築太平洋鐵路", "C": "華工赴美是 19 世紀的事", "D": "華工赴美淘金是 20 世紀末的事", "ans": "D", "expl": "華工赴美淘金與修築鐵路是 19 世紀的事，不是 20 世紀末。", "kp": "金山與鐵路", "type": "何者錯誤・概念"}, {"q": 206, "lesson": "L3", "stem": "下列關於中國南北農業的敘述，何者錯誤？", "A": "南方以水田農業為主，種稻米", "B": "北方以旱田農業為主，種小麥", "C": "南方種小麥、北方種稻米", "D": "秦嶺—淮河線是南北農業的分界", "ans": "C", "expl": "南稻北麥，南方種稻、北方種麥；C 項南北顛倒。", "kp": "南北農業差異", "type": "何者錯誤・概念"}, {"q": 210, "lesson": "L3", "stem": "中國東北地區的農作物熟制是下列何者？", "A": "一年二至三熟", "B": "一年一熟", "C": "一年四熟", "D": "兩年三熟", "ans": "B", "expl": "東北緯度高、熱量少，一年一熟，以春小麥為主。", "kp": "熟制", "type": "單選・概念"}, {"q": 215, "lesson": "L3", "stem": "中國經濟作物「甘蔗」與「甜菜」的分布，下列何者正確？", "A": "甘蔗在南方，甜菜在北方", "B": "甘蔗在北方，甜菜在南方", "C": "甘蔗與甜菜都在南方", "D": "甘蔗與甜菜都在北方", "ans": "A", "expl": "甘蔗喜高溫多雨，在南方；甜菜耐寒，在北方；「甘蔗南、甜菜北」是高頻配對題。", "kp": "經濟作物配對", "type": "何者正確・概念"}, {"q": 236, "lesson": "L3", "stem": "秦嶺—淮河線同時是氣候分界與農業分界，下列敘述何者正確？", "A": "線以南亞熱帶、水田、種稻；線以北暖溫帶、旱田、種麥", "B": "線以南暖溫帶、旱田、種麥；線以北亞熱帶、水田、種稻", "C": "線南北兩側氣候與農業完全相同", "D": "線以南是溫帶季風，線以北是熱帶季風", "ans": "A", "expl": "秦嶺—淮河線以南亞熱帶、水田、稻米；以北暖溫帶、旱田、小麥，是跨章綜合的典型考法。", "kp": "跨章連結", "type": "何者正確・概念"}, {"q": 243, "lesson": "L3", "stem": "下列關於中國礦產分布的配對，何者錯誤？", "A": "煤—山西", "B": "鐵—鞍山", "C": "石油—大慶", "D": "煤—大慶", "ans": "D", "expl": "大慶是石油產地，不是煤礦；煤在山西、內蒙古、陝西。", "kp": "礦產分布", "type": "何者錯誤・對比"}, {"q": 252, "lesson": "L3", "stem": "某工業基地分布圖上，甲地位於遼寧、煤鐵豐富；乙地位於廣東、鄰近香港。甲、乙兩地的工業特色依序為下列何者？", "A": "甲：輕工業出口加工；乙：重工業", "B": "甲：重工業；乙：輕工業出口加工", "C": "甲、乙都是重工業", "D": "甲、乙都是高新技術產業", "ans": "B", "expl": "甲是遼中南（重工業、鞍鋼），乙是珠三角（輕工業、出口加工）。", "kp": "四大工業基地", "type": "單選・時間軸"}, {"q": 272, "lesson": "L3", "stem": "下列關於 3-2 的綜合敘述，何者正確？", "A": "中國工業只靠礦產，不需要勞力與市場", "B": "四大工業基地特色完全相同，都是重工業", "C": "中國工業靠礦產等自然條件與勞力、市場、政策等人文條件發展，四大基地各有特色，老工業基地面臨轉型", "D": "老工業基地沒有任何問題，不需要轉型", "ans": "C", "expl": "3-2 核心為工業條件（自然＋人文）、礦產配對、四大工業基地特色配對、老工業基地問題與轉型。", "kp": "3-2 總複習", "type": "何者正確・概念"}, {"q": 273, "lesson": "L3", "stem": "中國三大經濟帶的發展程度，下列何者正確？", "A": "西部最發達、中部其次、東部最落後", "B": "中部最發達、東部其次、西部最落後", "C": "東部沿海最發達、中部崛起、西部相對落後", "D": "三大經濟帶發展程度完全相同", "ans": "C", "expl": "三大經濟帶呈東西梯度：東部沿海最發達、中部崛起、西部大開發相對落後。", "kp": "三大經濟帶", "type": "何者正確・概念"}, {"q": 276, "lesson": "L3", "stem": "京津冀城市群的核心城市是下列何者？", "A": "北京、天津", "B": "上海、南京", "C": "廣州、深圳", "D": "成都、重慶", "ans": "A", "expl": "京津冀以北京（政治、文化中心）與天津（北方港口與工業）為核心。", "kp": "京津冀", "type": "單選・概念"}, {"q": 301, "lesson": "L3", "stem": "小明的家鄉在中部，近年來政府推動「中部崛起」，有工廠從沿海搬到家鄉，工作機會變多。這個現象最能說明下列何者？", "A": "三大經濟帶中，中部正在崛起，產業由沿海向中西部轉移", "B": "中部是最發達的經濟帶", "C": "沿海產業全部停止發展", "D": "西部大開發與中部無關", "ans": "A", "expl": "中部崛起是三大經濟帶的發展態勢，沿海經濟核心率先升級，帶動中西部產業轉移。", "kp": "三大經濟帶", "type": "單選・情境應用"}, {"q": 309, "lesson": "L4", "stem": "中國首批經濟特區（1980 年）包括下列何者？", "A": "深圳、珠海、汕頭、廈門", "B": "深圳、珠海、汕頭、海南", "C": "深圳、上海、廈門、海南", "D": "珠海、汕頭、廈門、上海", "ans": "A", "expl": "首批四個經濟特區是深圳、珠海、汕頭、廈門；海南是 1988 年第五個，不列入首批。", "kp": "經濟特區", "type": "單選・概念"}, {"q": 314, "lesson": "L4", "stem": "中國成為「世界工廠」大約開始於下列哪個時期？", "A": "1950 年代", "B": "1970 年代", "C": "1990 年代起", "D": "2010 年代", "ans": "C", "expl": "1990 年代起，中國以廉價勞力＋外資＋出口加工，成為全球製造中心，稱為「世界工廠」。", "kp": "世界工廠", "type": "單選・概念"}, {"q": 323, "lesson": "L4", "stem": "中國產業升級的方向是下列何者？", "A": "由技術密集轉向勞力密集", "B": "由高科技轉向代工", "C": "由勞力密集轉向技術密集", "D": "由製造業轉向農業", "ans": "C", "expl": "產業升級由勞力密集轉向技術密集，代表為高鐵、通訊設備、新能源汽車、電子商務。", "kp": "產業升級", "type": "單選・概念"}, {"q": 332, "lesson": "L4", "stem": "下列關於中國經濟發展的敘述，何者錯誤？", "A": "改革開放於 1978 年提出", "B": "首批經濟特區於 1980 年設立", "C": "中國於 2001 年加入 WTO", "D": "首批經濟特區包括海南", "ans": "D", "expl": "首批四個經濟特區是深圳、珠海、汕頭、廈門；海南是 1988 年第五個。", "kp": "經濟特區", "type": "何者錯誤・概念"}, {"q": 356, "lesson": "L4", "stem": "關於日本產業空洞化與中國世界工廠的關係，下列何者正確？", "A": "日本工廠外移與中國世界工廠無關", "B": "日本工廠外移至中國，促成中國世界工廠，也造成日本國內製造業衰退", "C": "日本產業空洞化使中國工業衰退", "D": "中國世界工廠造成日本工業成長", "ans": "B", "expl": "日本工廠外移至中國等低工資地區，是中國世界工廠的來源之一，也是日本產業空洞化的原因，兩者是一體兩面。", "kp": "跨章連結", "type": "何者正確・概念"}, {"q": 363, "lesson": "L4", "stem": "下列關於中國貿易結構的敘述，何者錯誤？", "A": "中國進口石油、鐵礦、糧食等原料與能源", "B": "中國出口工業製成品", "C": "中國進口工業製成品、出口原料與能源", "D": "中國是世界製造業供應鏈的重要環節", "ans": "C", "expl": "中國是進口原料能源、出口工業製成品；C 項進出口方向顛倒。", "kp": "貿易結構", "type": "何者錯誤・概念"}, {"q": 368, "lesson": "L4", "stem": "下列關於中國區域合作的敘述，何者錯誤？", "A": "RCEP 於 2022 年生效", "B": "亞投行於 2016 年開業", "C": "中國參與金磚國家合作", "D": "RCEP 於 2001 年生效，亞投行於 2022 年開業", "ans": "D", "expl": "RCEP 是 2022 年生效，亞投行是 2016 年開業；D 項兩者年份互換。", "kp": "區域合作", "type": "何者錯誤・概念"}, {"q": 376, "lesson": "L4", "stem": "下列關於中國與全球關連的敘述，何者錯誤？", "A": "一帶一路於 2013 年提出", "B": "中國進口原料能源、出口工業製成品", "C": "RCEP 是全球多邊貿易組織，WTO 是區域協定", "D": "中國是世界製造業供應鏈的重要環節", "ans": "C", "expl": "WTO 是全球多邊貿易組織，RCEP 是區域協定；C 項兩者層級顛倒。", "kp": "WTO vs RCEP", "type": "何者錯誤・概念"}, {"q": 398, "lesson": "L4", "stem": "關於中國「世界工廠」與「世界市場」的全球意義，下列何者正確？", "A": "世界工廠與世界市場意義完全相同", "B": "世界工廠：為全球生產製成品；世界市場：為全球提供廣大消費市場", "C": "世界工廠是指中國只消費不生產", "D": "世界市場是指中國只生產不消費", "ans": "B", "expl": "世界工廠是代工出口、為全球生產；世界市場是內需消費、為全球提供市場，兩者是前後兩個階段。", "kp": "角色轉變", "type": "何者正確・概念"}, {"q": 400, "lesson": "L4", "stem": "某新聞報導：「中國企業在東南亞設廠，產品出口到歐美；同時中國消費者大量購買進口商品。」這則報導最能說明中國的哪種全球角色？", "A": "只是世界工廠，不是世界市場", "B": "同時是世界工廠（生產出口）與世界市場（消費進口）", "C": "只是世界市場，不是世界工廠", "D": "既不是世界工廠，也不是世界市場", "ans": "B", "expl": "生產出口反映世界工廠角色，消費進口反映世界市場角色，中國正處於兩者轉變的過程中。", "kp": "角色轉變", "type": "單選・情境應用"}, {"q": 419, "lesson": "L5", "stem": "日本河流的特徵，下列何者正確？", "A": "河流漫長、水流平緩", "B": "河流短促、水力豐富", "C": "河流稀少、沒有水力", "D": "河流都注入日本海", "ans": "B", "expl": "日本多山地、平原小，河流短促，但落差大、水力豐富。", "kp": "日本河流", "type": "何者正確・概念"}, {"q": 420, "lesson": "L5", "stem": "日本氣候的主要類型是下列何者？", "A": "熱帶季風氣候為主", "B": "溫帶大陸性氣候為主", "C": "溫帶季風氣候為主", "D": "溫帶海洋性氣候為主", "ans": "C", "expl": "日本氣候以溫帶季風為主；北海道偏寒，屬亞寒帶。", "kp": "日本氣候", "type": "單選・概念"}, {"q": 423, "lesson": "L5", "stem": "下列關於日本氣候的敘述，何者錯誤？", "A": "日本以溫帶季風氣候為主", "B": "日本有梅雨、颱風與櫻花前線等現象", "C": "冬季日本海側多雪", "D": "日本冬季太平洋側比日本海側多雪", "ans": "D", "expl": "冬季多雪的是日本海側，不是太平洋側；太平洋側冬季較乾燥晴朗。", "kp": "日本氣候", "type": "何者錯誤・概念"}, {"q": 434, "lesson": "L5", "stem": "中國東北地區的氣候特徵是下列何者？", "A": "熱帶季風氣候，全年高溫", "B": "溫帶季風氣候，冬季寒冷漫長", "C": "溫帶大陸性氣候，降水豐沛", "D": "高原山地氣候，全年寒冷", "ans": "B", "expl": "中國東北屬溫帶季風氣候，冬季寒冷漫長；與朝鮮半島、日本的溫帶季風相連。", "kp": "中國東北", "type": "單選・概念"}, {"q": 459, "lesson": "L5", "stem": "下列關於 5-1 的綜合敘述，何者正確？", "A": "東北亞包括中國東北、日本、韓國、朝鮮、蒙古；中緯度、溫帶季風為主；日本火山多、朝鮮半島東高西低、蒙古大陸性氣候", "B": "東北亞包括東南亞各國，以熱帶氣候為主", "C": "日本四大島由南而北為北海道、本州、四國、九州", "D": "蒙古是中國領土，朝鮮半島西高東低", "ans": "A", "expl": "5-1 核心內容完整總述；C 項島嶼順序顛倒，D 項蒙古是獨立國家、朝鮮半島東高西低。", "kp": "5-1 總複習", "type": "何者正確・概念"}, {"q": 463, "lesson": "L5", "stem": "日本的主食是下列何者？", "A": "小麥", "B": "玉米", "C": "稻米", "D": "馬鈴薯", "ans": "C", "expl": "日本以稻米為主食，是水田農業的結果；茶、清酒也是日本飲食文化的一部分。", "kp": "日本飲食", "type": "單選・概念"}, {"q": 467, "lesson": "L5", "stem": "韓國發展出暖炕（溫突）取暖方式的主要原因是下列何者？", "A": "冬季寒冷，需要在地板下燒炕取暖", "B": "夏季炎熱，需要降溫", "C": "地震頻繁，需要耐震", "D": "火山多，需要利用地熱", "ans": "A", "expl": "韓國冬季寒冷，韓屋以暖炕在地板下燒炕取暖，配合席地而坐的生活方式。", "kp": "韓國居住", "type": "單選・因果"}, {"q": 472, "lesson": "L5", "stem": "日本的傳統服飾是下列何者？", "A": "韓服", "B": "旗袍", "C": "和服", "D": "紗麗", "ans": "C", "expl": "日本傳統服飾是和服（寬鬆、層疊，適應溫差與室內席地而坐的生活）；韓服是韓國的。", "kp": "日韓服飾", "type": "單選・概念"}, {"q": 476, "lesson": "L5", "stem": "下列關於日韓共同文化的敘述，何者錯誤？", "A": "日韓都有儒家思想的影響", "B": "日韓都屬於漢字文化圈", "C": "日韓都以稻米為主食", "D": "日韓沒有任何共同文化特色", "ans": "D", "expl": "日韓有儒家、漢字、稻米等共同文化特色；D 項否認共同點，是錯誤的。", "kp": "日韓共同文化", "type": "何者錯誤・概念"}, {"q": 507, "lesson": "L5", "stem": "關於日本生魚片與韓國泡菜成因的比較，下列何者正確？", "A": "生魚片：冬季漫長、醃漬保存；泡菜：四面環海、漁業發達", "B": "兩者成因完全相同", "C": "生魚片：四面環海、漁業發達；泡菜：冬季漫長、醃漬保存", "D": "生魚片與泡菜都與環境無關", "ans": "C", "expl": "生魚片成因是海洋漁業，泡菜成因是冬季保存需求，兩者都是環境影響飲食的例子，但成因不同。", "kp": "日韓飲食對比", "type": "何者正確・對比"}, {"q": 512, "lesson": "L6", "stem": "日本發展加工貿易的主要原因是下列何者？", "A": "資源貧乏、仰賴進口原料", "B": "資源豐富，不需要進口", "C": "國內市場狹小，不需要出口", "D": "日本禁止對外貿易", "ans": "A", "expl": "日本資源貧乏，必須進口原料，加工後出口工業製品，是加工貿易的前提。", "kp": "加工貿易", "type": "單選・因果"}, {"q": 522, "lesson": "L6", "stem": "中京工業地帶的特色是下列何者？", "A": "產值最大，汽車工業中心（豐田，愛知縣）", "B": "東京—橫濱，重化學工業與高科技", "C": "大阪—神戶，由紡織起家", "D": "八幡製鐵所起家，今以汽車為主", "ans": "A", "expl": "中京產值最大，汽車工業中心在豐田（愛知縣）；B 是京濱，C 是阪神，D 是北九州。", "kp": "中京工業地帶", "type": "單選・概念"}, {"q": 530, "lesson": "L6", "stem": "日本產業空洞化的原因，下列何者正確？", "A": "國內工資與成本較高，工廠外移至工資較低的中國、東南亞", "B": "日本國內工資太低，工廠外移", "C": "日本資源太豐富，不需要製造業", "D": "日本政府禁止製造業發展", "ans": "A", "expl": "日本工廠外移至工資較低的中國、東南亞，導致國內製造業衰退，是產業空洞化的原因與結果。", "kp": "產業空洞化", "type": "何者正確・因果"}, {"q": 546, "lesson": "L6", "stem": "下列關於日本農業與漁業的敘述，何者錯誤？", "A": "日本農業以精緻農業為主", "B": "日本農民面臨高齡化、後繼者不足的問題", "C": "日本漁業由遠洋轉向養殖與栽培漁業", "D": "日本食料自給率高，完全不需要進口糧食", "ans": "D", "expl": "日本食料自給率低，需要進口糧食；D 項與事實相反。", "kp": "日本農業問題", "type": "何者錯誤・概念"}, {"q": 560, "lesson": "L6", "stem": "下列關於日本產業結構的敘述，何者錯誤？", "A": "日本產業結構以第三級產業為主", "B": "日本農業以精緻農業為主", "C": "日本漁業轉向養殖業與栽培漁業", "D": "日本產業結構以第一級產業為主，服務業占比最小", "ans": "D", "expl": "日本產業結構以第三級產業（服務業）為主，不是第一級產業。", "kp": "日本產業結構", "type": "何者錯誤・概念"}, {"q": 579, "lesson": "L6", "stem": "朝鮮半島南北分裂的分界，大約是下列何者？", "A": "北緯 23.5 度線", "B": "北緯 38 度線附近的非軍事區", "C": "赤道", "D": "北極圈", "ans": "B", "expl": "1953 年韓戰停戰，以北緯 38 度線附近的非軍事區為南北分界，至今未簽和平條約。", "kp": "南北分裂", "type": "單選・概念"}, {"q": 586, "lesson": "L6", "stem": "南韓由貧窮農業國起步，走向經濟高速成長，靠的是下列何者？", "A": "閉關自守、禁止出口", "B": "出口導向、五年經濟發展計畫、政府扶植財閥", "C": "計畫經濟、對外封閉", "D": "只發展農業，不發展工業", "ans": "B", "expl": "南韓自 1960 年代起採出口導向、五年經濟發展計畫，政府扶植財閥，推動工業化，創造漢江奇蹟。", "kp": "漢江奇蹟", "type": "單選・概念"}, {"q": 591, "lesson": "L6", "stem": "關於日本與南韓經濟發展的比較，下列何者正確？", "A": "日本靠財閥，南韓靠加工貿易", "B": "兩國都採出口導向，日本靠加工貿易、南韓靠財閥與五年計畫", "C": "兩國都採計畫經濟、對外封閉", "D": "日本與南韓經濟發展模式完全相同", "ans": "B", "expl": "日本靠加工貿易發展工業，南韓靠出口導向、五年計畫與財閥發展，兩國都重視出口，但模式不同。", "kp": "日韓經濟對比", "type": "何者正確・對比"}, {"q": 593, "lesson": "L6", "stem": "下列關於北韓的敘述，何者錯誤？", "A": "北韓以重工業為主", "B": "北韓對外封閉", "C": "北韓技術落後、受國際制裁", "D": "北韓以服務業為主，對外開放", "ans": "D", "expl": "北韓採計畫經濟、重工業為主、對外封閉；D 項與事實完全相反。", "kp": "北韓體制", "type": "何者錯誤・概念"}, {"q": 594, "lesson": "L6", "stem": "某南韓大企業同時生產半導體、手機、家電與汽車，這種企業型態最可能是下列何者？", "A": "小型農場", "B": "財閥", "C": "國營漁場", "D": "合作社", "ans": "B", "expl": "財閥是政府扶植的大型企業集團，跨足多種產業，如三星、現代、LG。", "kp": "財閥", "type": "單選・情境應用"}];
+var qi = 0, score = 0, answered = false, wrong = [];
+var qarea = document.getElementById('qarea'), qfb = document.getElementById('qfb'),
+    qnext = document.getElementById('qnext'), qcount = document.getElementById('qcount'),
+    qbar = document.getElementById('qbar'), qresult = document.getElementById('qresult');
+function renderQ(){
+  answered = false;
+  var q = QUIZ[qi];
+  qcount.textContent = '第 ' + (qi+1) + ' / ' + QUIZ.length + ' 題（題庫 Q' + q.q + '）';
+  qbar.style.width = (qi / QUIZ.length * 100) + '%';
+  qfb.className = 'feedback'; qfb.innerHTML = '';
+  qnext.style.display = 'none'; qresult.innerHTML = '';
+  var html = '<div class="qmeta"><span class="pill pill-lesson">' + LESSON_NAME[q.lesson] + '</span><span class="pill">題型：' + q.type + '</span><span class="pill">知識點：' + q.kp + '</span></div>';
+  html += '<p class="stem"></p><div class="opts">';
+  ['A','B','C','D'].forEach(function(L){
+    html += '<button type="button" class="opt" data-l="' + L + '"><span class="letter">' + L + '</span><span class="otext"></span></button>';
+  });
+  html += '</div>';
+  qarea.innerHTML = html;
+  qarea.querySelector('.stem').textContent = q.stem;
+  qarea.querySelectorAll('.opt').forEach(function(btn){
+    btn.querySelector('.otext').textContent = q[btn.getAttribute('data-l')];
+    btn.addEventListener('click', function(){ pick(btn, q); });
+  });
+}
+function pick(btn, q){
+  if (answered) return;
+  answered = true;
+  var chosen = btn.getAttribute('data-l');
+  var right = chosen === q.ans;
+  qarea.querySelectorAll('.opt').forEach(function(b){
+    b.disabled = true;
+    if (b.getAttribute('data-l') === q.ans) b.classList.add('opt-right');
+  });
+  if (right) { score++; } else { btn.classList.add('opt-wrong'); wrong.push(q); }
+  qfb.className = 'feedback fb-show ' + (right ? 'fb-ok' : 'fb-no');
+  qfb.innerHTML = '<p class="verdict">' + (right ? '答對了！' : '答錯了，正確答案是 ' + q.ans) + '</p><p></p><p class="small"></p>';
+  qfb.querySelectorAll('p')[1].textContent = '詳解：' + q.expl;
+  qfb.querySelectorAll('p')[2].textContent = '知識點：' + q.kp + '｜題型：' + q.type + '｜題庫編號 Q' + q.q;
+  qbar.style.width = ((qi+1) / QUIZ.length * 100) + '%';
+  qnext.textContent = (qi === QUIZ.length - 1) ? '看成績' : '下一題';
+  qnext.style.display = 'inline-flex';
+}
+qnext.addEventListener('click', function(){
+  if (qi < QUIZ.length - 1) { qi++; renderQ(); }
+  else {
+    qarea.innerHTML = ''; qfb.className = 'feedback'; qnext.style.display = 'none';
+    qcount.textContent = '測驗完成';
+    var html = '<p class="score-big">' + score + ' / ' + QUIZ.length + ' 分</p>';
+    if (wrong.length === 0) { html += '<p>全對！把這股手感帶進考場：先走一遍六站路徑，再逐題圈限定詞。</p>'; }
+    else {
+      html += '<p>錯題知識點（回對應站重讀故事與對比表）：</p><ul>';
+      wrong.forEach(function(q){ html += '<li>Q' + q.q + '（' + LESSON_NAME[q.lesson] + '）' + q.kp + '——正確答案 ' + q.ans + '</li>'; });
+      html += '</ul>';
+    }
+    qresult.innerHTML = html;
+    qbar.style.width = '100%';
+  }
+});
+document.getElementById('qrestart').addEventListener('click', function(){
+  qi = 0; score = 0; wrong = []; renderQ();
+});
+renderQ();
+</script>
+  </body>
+</html>
