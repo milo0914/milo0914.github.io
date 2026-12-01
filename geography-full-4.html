@@ -1,0 +1,1339 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>九年級地理第四冊高效記憶版｜康軒第四冊 L1–L6 會考總複習</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#f4f6f3; --panel:#ffffff; --panel2:#eef3ee; --ink:#1c2b26; --ink2:#43564e;
+  --line:#cfdcd2; --teal:#0d6e63; --teal-soft:#dcefe9; --rust:#bc5227; --rust-soft:#fbe9dd;
+  --gold:#a97b12; --gold-soft:#f7ecd2; --blue:#2b5f8a; --blue-soft:#e0ecf5;
+  --good:#177245; --good-soft:#e2f3e8; --bad:#b3352b; --bad-soft:#fbe7e4;
+  --shadow:0 2px 10px rgba(20,50,40,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#101613; --panel:#182019; --panel2:#1e2a20; --ink:#e8efe9; --ink2:#b3c4b6;
+    --line:#33473a; --teal:#4cc2b0; --teal-soft:#173b34; --rust:#eda06f; --rust-soft:#40281a;
+    --gold:#e3bc55; --gold-soft:#3d3417; --blue:#84b6dd; --blue-soft:#1d3247;
+    --good:#6fd598; --good-soft:#173527; --bad:#f0937f; --bad-soft:#402019;
+    --shadow:0 2px 10px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.75;font-size:16px}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px 64px}
+h1,h2,h3{font-family:"Noto Serif TC","Noto Sans TC",serif;line-height:1.35}
+h1{font-size:clamp(1.7rem,5.5vw,2.6rem);margin:.2em 0 .3em;font-weight:900}
+h2{font-size:clamp(1.35rem,4vw,1.8rem);margin:0 0 .4em}
+h3{font-size:1.12rem;margin:0 0 .35em}
+p{margin:.4em 0}
+.small{font-size:.88rem;color:var(--ink2)}
+.hero{padding:28px 0 8px}
+.hero .scope{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--rust);border-radius:10px;padding:14px 18px;box-shadow:var(--shadow)}
+.hero .scope strong{color:var(--rust)}
+.lede{font-size:1.06rem;color:var(--ink2);max-width:46em}
+.master{background:var(--teal);color:#fff;border-radius:12px;padding:16px 20px;margin:18px 0 6px}
+.master .big{font-size:1.15rem;font-weight:900}
+.master p{color:#eafaf5}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+nav.toc a{display:inline-flex;align-items:center;min-height:2.25rem;padding:4px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}
+nav.toc a:hover{border-color:var(--teal);color:var(--teal)}
+section{margin-top:44px}
+.sec-head{border-bottom:3px solid var(--teal);padding-bottom:6px;margin-bottom:14px}
+.sec-head .kicker{color:var(--teal);font-weight:900;font-size:.85rem;letter-spacing:.12em}
+figure.diagram{margin:14px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--shadow)}
+figure.diagram svg{width:100%;height:auto;display:block}
+figure.diagram figcaption{font-size:.88rem;color:var(--ink2);margin-top:8px}
+.station{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:22px 0;box-shadow:var(--shadow)}
+.station .st-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;border-bottom:2px dashed var(--line);padding-bottom:10px;margin-bottom:12px}
+.station .st-no{background:var(--rust);color:#fff;font-weight:900;border-radius:8px;padding:2px 12px;font-size:.95rem}
+.station .st-where{color:var(--ink2);font-size:.9rem;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:12px 0}
+.mcard{background:var(--panel2);border-radius:10px;padding:14px 16px;border-top:5px solid var(--teal)}
+.mcard h3{color:var(--teal)}
+.mcard .story{font-size:.96rem}
+.mcard .vs{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:.92rem;margin:8px 0}
+.mcard .vs b{color:var(--rust)}
+.mcard .kou{background:var(--gold-soft);border-radius:8px;padding:8px 12px;font-weight:700;font-size:.95rem}
+.mcard .kou .kou-label{color:var(--gold);font-weight:900}
+.mcard .note{font-size:.88rem;color:var(--ink2)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags .tag{font-size:.78rem;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--teal-soft);color:var(--teal)}
+table.cmp{width:100%;border-collapse:collapse;margin:12px 0;font-size:.94rem;background:var(--panel)}
+table.cmp caption{text-align:left;font-weight:900;padding:6px 2px;color:var(--teal)}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.cmp thead th{background:var(--teal-soft);color:var(--ink)}
+.tblwrap{overflow-x:auto}
+.chain-note{background:var(--blue-soft);border-radius:10px;padding:12px 16px;font-size:.95rem}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.flip{display:block;perspective:900px;background:none;border:none;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+.flip .flip-inner{display:block;position:relative;width:100%;min-height:235px;transform-style:preserve-3d;transition:transform .55s}
+.flip .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);box-shadow:var(--shadow);overflow:auto}
+.flip .front{background:var(--panel)}
+.flip .back{background:var(--teal-soft);transform:rotateY(180deg)}
+.flip .lesson{align-self:flex-start;font-size:.75rem;font-weight:900;border-radius:999px;padding:1px 10px;background:var(--rust-soft);color:var(--rust)}
+.flip .q{font-weight:700;font-size:1rem}
+.flip .a{font-size:.95rem}
+.flip .hint{margin-top:auto;font-size:.78rem;color:var(--ink2)}
+.flip-on .flip-inner{transform:rotateY(180deg)}
+@media (prefers-color-scheme: dark){ figure.diagram{background:#edf1ea} figure.diagram figcaption{color:#43564e} }
+@media (prefers-reduced-motion: reduce){ .flip .flip-inner{transition:none} html{scroll-behavior:auto} }
+.quizbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.quizbox .qmeta{display:flex;flex-wrap:wrap;gap:8px;font-size:.82rem;font-weight:700}
+.quizbox .qmeta .pill{border-radius:999px;padding:2px 12px;background:var(--blue-soft);color:var(--blue)}
+.quizbox .qmeta .pill-lesson{background:var(--rust-soft);color:var(--rust)}
+.quizbox .stem{font-size:1.08rem;font-weight:700;margin:12px 0}
+.opts{display:grid;gap:10px}
+.opts .opt{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--panel2);border:2px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit;cursor:pointer;color:var(--ink);width:100%}
+.opts .opt .letter{font-weight:900;color:var(--teal);flex:none}
+.opts .opt:hover{border-color:var(--teal)}
+.opts .opt-right{border-color:var(--good);background:var(--good-soft)}
+.opts .opt-wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opts .opt:disabled{cursor:default;opacity:.92}
+.feedback{border-radius:10px;padding:12px 16px;margin-top:14px;font-size:.95rem;display:none}
+.fb-show{display:block}
+.fb-ok{background:var(--good-soft)}
+.fb-no{background:var(--bad-soft)}
+.feedback .verdict{font-weight:900}
+.progress{height:10px;background:var(--panel2);border-radius:99px;overflow:hidden;margin:10px 0}
+.progress .bar{height:100%;background:var(--teal);width:0%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--teal);color:#fff;border:none;border-radius:10px;padding:10px 22px;font:inherit;font-weight:900;cursor:pointer;min-height:2.75rem}
+.btn-sub{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.score-big{font-size:2rem;font-weight:900;color:var(--teal)}
+.actgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.act{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:var(--shadow)}
+.act .time{font-weight:900;color:var(--rust)}
+.why{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:10px;padding:14px 18px;margin:12px 0}
+.why .step{margin:6px 0}
+.why .arrow{color:var(--gold);font-weight:900}
+ul.checks{list-style:none;padding:0;margin:10px 0}
+ul.checks li{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}
+ul.checks li::before{content:"□ ";font-weight:900;color:var(--teal)}
+.phase{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
+.phase h3 .ph-total{color:var(--rust)}
+.phase .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.phase .col{background:var(--panel2);border-radius:10px;padding:12px 16px}
+.phase .col h4{margin:0 0 6px;font-size:1rem}
+.phase ul{margin:6px 0;padding-left:1.2em}
+.phase .min{font-weight:700;color:var(--teal)}
+.totalbar{background:var(--rust);color:#fff;border-radius:12px;padding:16px 20px;font-weight:700}
+.totalbar .grand{font-size:1.25rem;font-weight:900}
+.strat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
+.strat h3{color:var(--teal)}
+.strat .lbl{font-weight:900;color:var(--rust)}
+.strat .chk{display:inline-flex;align-items:center;gap:.35em;cursor:pointer}
+.strat .chk input{width:1.15rem;height:1.15rem;margin:0;flex:none;accent-color:var(--teal);cursor:pointer}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:14px;color:var(--ink2);font-size:.88rem}
+.redline{background:var(--bad-soft);border-radius:10px;padding:12px 16px;font-size:.94rem}
+.inquiry{background:var(--gold-soft);border-radius:10px;padding:12px 16px;font-size:.95rem;margin:14px 0}
+.inquiry p{margin:.3em 0}
+.angle{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.angle h3{color:var(--teal)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>九年級地理第四冊高效記憶版</h1>
+  <p class="lede">康軒地理第四冊 L1–L6 全冊總複習：把六課、13 小節重組成一趟由東向西橫越印度洋的「季風之旅」——從麻六甲海峽出發，乘西南季風到印度，越過阿拉伯海到波斯灣，穿過撒哈拉到東非高原，最後南下到開普敦。回想時在腦中重走這條路，六站依序浮現。</p>
+  <div class="scope">
+    <p><strong>考試：</strong>116 年國中教育會考，2027 年 5 月 15 日（六）～16 日（日），<strong>社會科在 5 月 15 日第一天</strong>。</p>
+    <p><strong>範圍聲明：</strong>南科國中未公布範圍表，本文件範圍依 2026-12-01 範圍報告（康軒官方 115 教材簡介／多校 113–114 學年度八下教學計畫表／學生筆記三來源交叉驗證）為推斷，教師公告為準。</p>
+    <p><strong>2-3 小節註記：</strong>「2-3 南亞的環境問題為何日益加劇？」在康軒簡介本未單獨列出，但竹崎高中附設國中部 114 學年度計畫表及期末全冊複習清單均列有此小節，本文件依計畫表納入為正式小節。</p>
+    <p><strong>提醒：</strong>正式內容以課本與南科老師發的範圍為準；若老師的範圍與本頁有出入，以老師的為準。</p>
+  </div>
+  <div class="master">
+    <p class="big">全冊一句話主線</p>
+    <p>自然條件決定維生方式，宗教與殖民決定文化與紛爭，區域合作與公平貿易決定發展出路。季風塑造了東南亞與南亞的農業與生活，伊斯蘭文化貫穿西亞與北非，殖民歷史則決定了漠南非洲的經濟困境。</p>
+  </div>
+  <nav class="toc">
+    <a href="#chain">因果鏈・六站路徑</a>
+    <a href="#stations">六站組塊</a>
+    <a href="#master-tables">對照總表・陷阱表</a>
+    <a href="#flips">翻牌卡 30 張</a>
+    <a href="#quiz">測驗 60 題</a>
+    <a href="#coding">編碼活動</a>
+    <a href="#plan">會考衝刺計畫</a>
+    <a href="#strategy">題型攻略</a>
+  </nav>
+  <h3 style="margin-top:20px">本次不考（排除清單，總複習時另排進度）</h3>
+  <div class="tblwrap">
+  <table class="cmp">
+    <thead><tr><th>排除內容</th><th>歸屬</th><th>備註</th></tr></thead>
+    <tbody>
+      <tr><td>歐洲（一）</td><td>第五冊第 1 課</td><td>國三上</td></tr>
+      <tr><td>歐洲（二）與俄羅斯</td><td>第五冊第 2 課</td><td>國三上</td></tr>
+      <tr><td>北美洲</td><td>第五冊第 3 課</td><td>國三上</td></tr>
+      <tr><td>中南美洲</td><td>第五冊第 4 課</td><td>國三上</td></tr>
+      <tr><td>大洋洲</td><td>第五冊第 5 課</td><td>國三上；最容易誤植進第四冊的一課</td></tr>
+      <tr><td>兩極地區與全球氣候變遷</td><td>第五冊第 6 課</td><td>國三上；同上</td></tr>
+      <tr><td>中國的自然環境／人口／產業／經濟全球關連</td><td>第三冊第 1–4 課</td><td>國二上</td></tr>
+      <tr><td>東北亞的自然環境／經濟發展</td><td>第三冊第 5、6 課</td><td>國二上</td></tr>
+      <tr><td>臺灣地理（位置、地形、海域、氣候、水文、人口、產業、聚落、區域發展）</td><td>第一、二冊</td><td>國一</td></tr>
+      <tr><td>臺灣的地名文化、臺灣的農業與食品安全</td><td>第六冊第 1、2 課</td><td>國三下</td></tr>
+      <tr><td>電流、電與磁等自然科內容</td><td>自然科對照表</td><td>與地理無關，搜尋陷阱，已排除</td></tr>
+    </tbody>
+  </table>
+  </div>
+</header>
+
+<section id="chain">
+  <div class="sec-head"><span class="kicker">位置記憶法 ・ LOCI</span><h2>全冊因果鏈：六站位置記憶路徑</h2></div>
+  <p>把整冊想成一趟由東向西、橫越印度洋的「季風之旅」：從麻六甲海峽出發，乘西南季風到印度，越過阿拉伯海到波斯灣，穿過撒哈拉到東非高原，最後南下到開普敦。每到一站，站裡的知識就掛在那個地點上——回想時只需要在腦中重走這條路，六站依序浮現，站內的組塊、故事與對比表會跟著被提取出來。</p>
+  <figure class="diagram">
+    <svg viewBox="0 0 960 300" role="img" aria-label="六站路徑圖：由東向西從麻六甲海峽經印度、波斯灣、撒哈拉、東非高原到開普敦">
+      <path d="M880 190 C 740 90, 620 210, 500 130 S 260 80, 90 150" fill="none" stroke="#0d6e63" stroke-width="4" stroke-dasharray="10 7"/>
+      <polygon points="90,150 118,138 114,166" fill="#0d6e63"/>
+      <circle cx="880" cy="190" r="26" fill="#bc5227"/><text x="880" y="197" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">1</text>
+      <circle cx="712" cy="140" r="26" fill="#bc5227"/><text x="712" y="147" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">2</text>
+      <circle cx="548" cy="168" r="26" fill="#bc5227"/><text x="548" y="175" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">3</text>
+      <circle cx="392" cy="118" r="26" fill="#bc5227"/><text x="392" y="125" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">4</text>
+      <circle cx="238" cy="152" r="26" fill="#bc5227"/><text x="238" y="159" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">5</text>
+      <circle cx="90" cy="150" r="26" fill="#bc5227"/><text x="90" y="157" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">6</text>
+      <text x="880" y="245" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 1 站</text>
+      <text x="880" y="267" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">十字路口</text>
+      <text x="712" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 2 站</text>
+      <text x="712" y="104" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">次大陸</text>
+      <text x="548" y="225" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 3 站</text>
+      <text x="548" y="247" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">伊斯蘭紐帶</text>
+      <text x="392" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 4 站</text>
+      <text x="392" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">紛爭</text>
+      <text x="238" y="207" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 5 站</text>
+      <text x="238" y="229" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">高原大陸</text>
+      <text x="90" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">第 6 站</text>
+      <text x="90" y="117" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">公平貿易</text>
+      <text x="880" y="150" text-anchor="middle" font-size="13" fill="#43564e">麻六甲海峽（起點）</text>
+      <text x="112" y="212" text-anchor="middle" font-size="13" fill="#43564e">開普敦（終點）</text>
+      <text x="480" y="288" text-anchor="middle" font-size="13" fill="#43564e">方向：由東向西，乘著季風走——風養稻米、人養軟體、旱生信仰、油水生亂、鏡照高原、公平翻身</text>
+    </svg>
+    <figcaption>圖 1：六站路徑圖。站與站之間是因果，不是並列：季風先養出稻米與人口，乾旱再逼出信仰與維生方式，石油與水引出紛爭，最後由公平貿易找出路。</figcaption>
+  </figure>
+  <div class="tblwrap">
+  <table class="cmp">
+    <caption>六站一覽：站名、對應課次、一句話因果</caption>
+    <thead><tr><th>站</th><th>站名</th><th>對應課次</th><th>一句話因果</th></tr></thead>
+    <tbody>
+      <tr><td>第 1 站</td><td>十字路口的季風糧倉</td><td>L1 東南亞</td><td>季風帶來雨水、養出稻米，海峽帶來船隻、養出貿易，東南亞靠農礦出口與代工崛起。</td></tr>
+      <tr><td>第 2 站</td><td>次大陸的季風與人口紅利</td><td>L2 南亞</td><td>同一陣季風決定南亞農業的成敗，而印度的人口紅利把季風之國推向軟體與服務業。</td></tr>
+      <tr><td>第 3 站</td><td>乾旱高原上的伊斯蘭紐帶</td><td>L3 西亞與北非的自然環境與文化</td><td>乾旱逼出綠洲農業與游牧，伊斯蘭教在阿拉伯半島興起、隨貿易成為橫跨兩洲的共同文化。</td></tr>
+      <tr><td>第 4 站</td><td>石油、水與聖城的紛爭</td><td>L4 西亞與北非的動盪與展望</td><td>石油與水都藏在乾旱之下，宗教、族群與資源三股力量交織，紛爭不斷、轉型求生。</td></tr>
+      <tr><td>第 5 站</td><td>赤道鏡子下的高原大陸</td><td>L5 漠南非洲的自然環境與傳統文化</td><td>氣候帶以赤道為鏡面南北對稱，高原與裂谷之上，是游牧、游耕與部落文化的傳統生活。</td></tr>
+      <tr><td>第 6 站</td><td>單一出口與公平貿易的出路</td><td>L6 漠南非洲的發展與挑戰</td><td>殖民定型的單一出口讓財富外流，加工、基建與公平貿易是把報酬還給生產者的三條路。</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="chain-note">
+    <p><strong>六站總複誦口訣：</strong>「風養稻米、人養軟體、旱生信仰、油水生亂、鏡照高原、公平翻身。」六句對應六站，邊念邊在腦中由東向西走一遍路徑。</p>
+  </div>
+</section>
+
+<section id="stations">
+  <div class="sec-head"><span class="kicker">組塊 ・ CHUNKS A–F</span><h2>六站組塊：每站一組塊，掛在路徑上</h2></div>
+  <p>每個記憶點都標了它實際用到的記憶方法（組塊、位置記憶法、諧音／口訣、故事串連、對比表格）——標籤只標真的有的方法：有故事段才標「故事串連」，有口訣句才標「諧音／口訣」，內容真的出現在本站對比表裡才標「對比表格」並註明表名。每點下方的「對照句」是幫你分辨易混概念的對照散文，不是方法標籤。</p>
+
+  <article class="station" id="st1">
+    <div class="st-head"><span class="st-no">第 1 站</span><h3>十字路口的季風糧倉——L1 東南亞</h3><span class="st-where">位置記憶：站在麻六甲海峽口，看船從印度洋開進太平洋</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 A｜L1 東南亞</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>位置</td><td>亞洲東南部，亞洲與大洋洲、太平洋與印度洋之間的十字路口；麻六甲海峽連接印度洋與太平洋</td></tr>
+        <tr><td>國家</td><td>地理 11 國：中南半島 5 國（越南、寮國、柬埔寨、泰國、緬甸）＋馬來群島 6 國（馬來西亞、新加坡、汶萊、印尼、菲律賓、東帝汶）；東協 10 國不含東帝汶</td></tr>
+        <tr><td>地形</td><td>中南半島多山、山河南北縱走（湄公河、伊洛瓦底江、昭披耶河）；馬來群島多火山、地震（環太平洋火山地震帶）；印尼是世界上最大的群島國家</td></tr>
+        <tr><td>氣候</td><td>赤道附近熱帶雨林氣候（終年高溫多雨）；中南半島內陸熱帶季風氣候（有乾濕季）；山區高地氣候</td></tr>
+        <tr><td>河流</td><td>湄公河是東南亞最長的河流，流經中、緬、寮、泰、柬、越六國，注入南海</td></tr>
+        <tr><td>文化</td><td>中華、印度、伊斯蘭、西方文化交融；印尼是世界上穆斯林人口最多的國家；人口約 2.8 億、世界第四，集中在爪哇島</td></tr>
+        <tr><td>經濟</td><td>熱帶栽培業（稻米、橡膠、油棕）＋礦產（錫、石油、天然氣）出口導向，受國際價格波動大；低廉勞力承接代工（紡織、成衣、電子組裝）；新加坡扼麻六甲海峽，以轉口貿易、金融、航運成為區域經貿中心，人均所得東南亞最高</td></tr>
+        <tr><td>區域結盟</td><td>東協 ASEAN：1967 年 8 月 8 日曼谷宣言成立，創始 5 國（印尼、馬來西亞、菲律賓、新加坡、泰國），現有 10 個會員國；2015 年底成立東協經濟共同體（AEC）</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>A-1 十字路口與 11 國 vs 東協 10 國</h3>
+        <p class="story">想像一張世界地圖，東南亞正好卡在四個方向的正中間——上面是亞洲、下面是大洋洲、左邊是印度洋、右邊是太平洋，船要從印度洋去太平洋，非走麻六甲海峽不可。數國家時伸出兩隻手：左手五指是中南半島 5 國，右手六指是馬來群島 6 國，合起來 11 國；但東協開會時右手少了一指——東帝汶不在裡面，只有 10 國。</p>
+        <p class="story"><strong>生動圖像：兩隻手數國家</strong>——左手五指各站一國，右手六指各站一國，右手小指（東帝汶）往後退一步，退出東協的圓圈。</p>
+        <div class="vs"><b>對照：</b>地理上的東南亞共 11 國 ↔ 東協只有 10 國，差的那一國是東帝汶；問「東南亞有幾國」答 11 國，問「東協有幾國」才答 10 國。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>地理十一、東協十，東帝汶在門外等；麻六甲連印太，新加坡扼要衝。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 1 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 A-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>A-2 中南半島多山、馬來群島火山地震、湄公河串六國</h3>
+        <p class="story">想像湄公河是一條長繩子，從中國一路往南，把緬甸、寮國、泰國、柬埔寨、越南六個國家像粽子一樣串起來，最後放進南海。中南半島的山脈和河谷像梳子的齒一樣南北縱走；馬來群島那一邊則是火山帶，島嶼底下是環太平洋火山地震帶，地震與火山是日常。</p>
+        <div class="vs"><b>對照：</b>中南半島多山、山河南北縱走 ↔ 馬來群島多火山、地震；湄公河是東南亞最長的河流，流經六國，不是只流經一兩國。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>湄公串六國，中緬寮泰柬越；半島山縱走，群島火山多。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 1 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 A-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>A-3 氣候兩型、農礦出口困境、代工崛起、新加坡</h3>
+        <p class="story">想像東南亞是一間大賣場：赤道附近的貨架終年高溫多雨，擺的是油棕和橡膠；中南半島內陸的貨架有乾季、濕季兩種陳列，擺的是稻米。但賣場有個毛病——賣的東西價格由別人決定，國際價格一跌就虧錢，路又不好走。於是賣場改開代工區，用便宜勞力幫已開發國家做衣服、組電子；門口的新加坡不種田，站在麻六甲海峽口收過路費、做金融與航運，成了全區最有錢的門房。</p>
+        <div class="vs"><b>對照：</b>赤道附近熱帶雨林（終年高溫多雨）↔ 中南半島內陸熱帶季風（有乾濕季）；農礦出口導向、受價格波動大 ↔ 代工靠低廉勞力＋外資設廠，出口與就業一起長。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>雨林終年雨，季風有乾濕；稻米橡膠油棕錫，代工紡織電子組；新加坡扼海峽，轉口金融航運富。</div>
+        <p class="note">數字錨點：東協 1967 年成立、創始 5 國、現有 10 國；2015 年底成立東協經濟共同體（AEC）——2015 年是共同體，不是東協本身。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 1 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 A-2）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 A-1 東南亞國家與地形對照</caption>
+      <thead><tr><th>分區</th><th>國家</th><th>地形關鍵詞</th></tr></thead>
+      <tbody>
+        <tr><td>中南半島</td><td>越南、寮國、柬埔寨、泰國、緬甸（5 國）</td><td>多山、山河南北縱走</td></tr>
+        <tr><td>馬來群島</td><td>馬來西亞、新加坡、汶萊、印尼、菲律賓、東帝汶（6 國）</td><td>多火山、地震</td></tr>
+        <tr><td>東帝汶</td><td>地理屬東南亞</td><td>不在東協 10 國內</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 A-2 東南亞氣候與產業對照</caption>
+      <thead><tr><th>地區</th><th>氣候</th><th>產業</th></tr></thead>
+      <tbody>
+        <tr><td>赤道附近</td><td>熱帶雨林氣候</td><td>油棕、橡膠</td></tr>
+        <tr><td>中南半島內陸</td><td>熱帶季風氣候</td><td>稻米、乾濕季農業</td></tr>
+        <tr><td>新加坡</td><td>（不以氣候分）</td><td>轉口貿易、金融、航運、代工承接地之一</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 430" role="img" aria-label="東南亞地形與海峽示意圖：中南半島多山、馬來群島多火山地震、麻六甲海峽連接印度洋與太平洋">
+        <rect x="30" y="30" width="400" height="240" rx="12" fill="#dcefe9" stroke="#0d6e63" stroke-width="2"/>
+        <path d="M90 230 L150 90 L210 230 Z" fill="#8fb8a8"/>
+        <path d="M190 230 L250 110 L310 230 Z" fill="#8fb8a8"/>
+        <path d="M290 230 L340 130 L390 230 Z" fill="#8fb8a8"/>
+        <path d="M120 60 C 180 120, 220 160, 300 240" fill="none" stroke="#2b5f8a" stroke-width="5"/>
+        <text x="230" y="70" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">中南半島</text>
+        <text x="230" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">多山</text>
+        <text x="330" y="180" font-size="14" font-weight="700" fill="#2b5f8a">湄公河</text>
+        <text x="330" y="202" font-size="14" font-weight="700" fill="#2b5f8a">東南亞最長</text>
+        <rect x="500" y="30" width="430" height="240" rx="12" fill="#fbe9dd" stroke="#bc5227" stroke-width="2"/>
+        <path d="M560 220 L610 120 L660 220 Z" fill="#d98c5f"/>
+        <path d="M690 220 L745 100 L800 220 Z" fill="#d98c5f"/>
+        <path d="M820 220 L865 140 L910 220 Z" fill="#d98c5f"/>
+        <ellipse cx="612" cy="112" rx="16" ry="7" fill="#b3352b"/>
+        <ellipse cx="747" cy="92" rx="16" ry="7" fill="#b3352b"/>
+        <text x="715" y="70" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">馬來群島</text>
+        <text x="715" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">多火山、地震</text>
+        <rect x="180" y="300" width="600" height="100" rx="12" fill="#e0ecf5" stroke="#2b5f8a" stroke-width="2"/>
+        <text x="480" y="332" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">麻六甲海峽</text>
+        <text x="480" y="356" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">連接印度洋</text>
+        <text x="480" y="378" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">與太平洋</text>
+        <rect x="30" y="300" width="130" height="100" rx="12" fill="#f7ecd2" stroke="#a97b12" stroke-width="2"/>
+        <text x="95" y="340" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">地理 11 國</text>
+        <text x="95" y="364" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">東協 10 國</text>
+        <text x="855" y="330" text-anchor="middle" font-size="13" fill="#43564e">新加坡扼</text>
+        <text x="855" y="352" text-anchor="middle" font-size="13" fill="#43564e">海峽要衝</text>
+      </svg>
+      <figcaption>圖 2：東南亞地形與海峽示意。左邊多山、右邊多火山，中間一條湄公河串起六國；下方海峽連接兩洋，國家數永遠記得「地理 11、東協 10」。</figcaption>
+    </figure>
+  </article>
+
+  <article class="station" id="st2">
+    <div class="st-head"><span class="st-no">第 2 站</span><h3>次大陸的季風與人口紅利——L2 南亞</h3><span class="st-where">位置記憶：站在喜馬拉雅山南邊的平原上，抬頭是雪山、腳下是恆河平原，季風從海面上吹來</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 B｜L2 南亞</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>位置與範圍</td><td>亞洲南部，三面環海、北面喜馬拉雅山阻隔，形似次大陸；印度、巴基斯坦、孟加拉、尼泊爾、不丹、斯里蘭卡、馬爾地夫（阿富汗依 SAARC 計亦屬南亞）</td></tr>
+        <tr><td>地形三段</td><td>北部喜馬拉雅山（聖母峰 8,848.86 公尺、世界最高峰）—中部印度河—恆河平原（農業精華區）—南部德干高原（古老結晶岩高原）</td></tr>
+        <tr><td>氣候</td><td>熱帶季風氣候為主；夏季西南季風（海洋→陸地，帶來雨水）；冬季東北季風（陸地→海洋，乾燥少雨）；一年分熱季、雨季、涼季</td></tr>
+        <tr><td>河流</td><td>印度河→阿拉伯海；恆河→孟加拉灣；布拉馬普特拉河注入孟加拉灣；三河下游沖積成恆河三角洲</td></tr>
+        <tr><td>農業</td><td>因地制宜：雨季種稻、旱季種小麥與棉花；黃麻（孟加拉）、茶葉（印度阿薩姆、斯里蘭卡高地）</td></tr>
+        <tr><td>人口與產業</td><td>印度約 14.29 億，2023 年依聯合國估計超越中國、成為世界人口最多的國家；年輕勞動力＋英語普及＋高等教育，帶動軟體與服務業；邦加羅爾有「印度矽谷」之稱，軟體外包是出口主力；傳統產業為紡織、黃麻、茶葉</td></tr>
+        <tr><td>區域合作</td><td>SAARC：1985 年 12 月 8 日成立，創始 7 國，2007 年阿富汗加入後現有 8 國，總部在尼泊爾加德滿都；印度與巴基斯坦長期對立（喀什米爾爭議），合作成效有限</td></tr>
+        <tr><td>環境問題</td><td>根源是人口多、成長快、發展快；恆河水污染、德里冬季空氣污染、孟加拉水患（地勢低窪、恆河三角洲）、地下水超抽、濫伐與過度放牧造成水土流失</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>B-1 地形三段與聖母峰</h3>
+        <p class="story">想像南亞是一塊三層蛋糕：最上層是喜馬拉雅山，奶油高高堆起，聖母峰是蛋糕頂上那顆櫻桃，8,848.86 公尺高；中間層是印度河—恆河平原，鬆軟的沖積土，是整塊蛋糕最好吃、最適合種田的部分；底層是德干高原，古老又堅硬的結晶岩底座。</p>
+        <p class="story"><strong>生動圖像：三層蛋糕</strong>——頂層雪山櫻桃（聖母峰）、中層平原奶油（印度河—恆河平原）、底層硬底座（德干高原），蛋糕側面切開，三層一目了然。</p>
+        <div class="vs"><b>對照：</b>北部喜馬拉雅山是年輕褶曲山 ↔ 南部德干高原是古老結晶岩高原；中間的平原是農業精華區，不是高原。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>喜平德三段，聖母峰頂 8848.86；平原種田、高原古老。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 2 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span></div>
+      </div>
+      <div class="mcard">
+        <h3>B-2 季風方向、三季、農業因地制宜</h3>
+        <p class="story">想像季風是一年開兩班的公車：夏天那班從海洋開往陸地，車上載滿水氣，下雨給稻田喝；冬天那班反方向，從陸地開往海洋，車上空空的，陸地乾燥少雨。公車時刻表一年分三站：熱季、雨季、涼季。農夫看著時刻表種田：雨季種最愛喝水的稻，旱季改種比較耐旱的小麥和棉花。</p>
+        <div class="vs"><b>對照：</b>夏季西南季風（海洋→陸地，帶來雨水）↔ 冬季東北季風（陸地→海洋，乾燥少雨）；雨季種稻 ↔ 旱季種小麥、棉花；印度河注入阿拉伯海 ↔ 恆河注入孟加拉灣（兩河注入海域不要寫反）。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>夏西南、冬東北，夏雨冬乾要分得；雨季稻、旱季麥，印度河阿拉伯、恆河孟加拉。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 2 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 B-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>B-3 印度人口第一、邦加羅爾、SAARC 與印巴對立、環境問題</h3>
+        <p class="story">想像印度是一間超大教室，2023 年學生人數超過中國，變成世界第一大班，而且學生都很年輕、很多人會說英語、很多人讀過大學。教室後排開了一間軟體公司叫邦加羅爾，專門幫歐美寫程式、接客服電話，成了「印度矽谷」。但教室裡有兩個同學（印度與巴基斯坦）為了喀什米爾吵架，班會 SAARC 開了等於沒開；教室人太多，恆河被弄髒、德里冬天空氣變差、孟加拉一下雨就淹水、地下水被抽到水位下降。</p>
+        <div class="vs"><b>對照：</b>印度人口世界第一、年輕勞動力多是紅利 ↔ 也是就業壓力與環境負荷；SAARC 1985 年成立、8 國、總部加德滿都 ↔ 東協 1967 年成立、10 國（年份與成員數不要混淆）。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>二三超中人口一，班加羅爾印度矽谷；SAARC 一九八五、八國加德滿都，印巴對立成效低。</div>
+        <p class="note">注意：2-3 環境問題只記課本方向——恆河污染、德里冬季空污、孟加拉水患、地下水超抽、濫伐過牧；成因細節屬補充推理，不寫成課本事實。</p>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 2 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 B-2）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 B-1 南亞季風與農業對照</caption>
+      <thead><tr><th>季節</th><th>風向</th><th>雨量</th><th>農事</th></tr></thead>
+      <tbody>
+        <tr><td>夏季</td><td>西南季風（海洋→陸地）</td><td>豐沛雨水</td><td>種稻</td></tr>
+        <tr><td>冬季</td><td>東北季風（陸地→海洋）</td><td>乾燥少雨</td><td>種小麥、棉花</td></tr>
+        <tr><td colspan="4">一年三季：熱季、雨季、涼季</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 B-2 東協 vs SAARC 對照</caption>
+      <thead><tr><th>組織</th><th>成立年</th><th>會員國數</th><th>總部</th><th>成效關鍵</th></tr></thead>
+      <tbody>
+        <tr><td>東協</td><td>1967 年</td><td>10 國</td><td>雅加達（印尼）</td><td>經濟共同體 2015 年底</td></tr>
+        <tr><td>SAARC</td><td>1985 年</td><td>8 國</td><td>加德滿都</td><td>印巴對立拖累成效有限</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="small">註：東協總部在印尼雅加達（經 asean.org 查證）；課本未列為考點，僅作對照補充。</p>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 560" role="img" aria-label="南亞地形三段與季風風向圖：喜馬拉雅山、印度河恆河平原、德干高原，夏季西南季風與冬季東北季風">
+        <rect x="30" y="24" width="620" height="130" rx="10" fill="#e0ecf5" stroke="#2b5f8a" stroke-width="2"/>
+        <path d="M90 140 L170 50 L250 140 Z" fill="#ffffff" stroke="#2b5f8a" stroke-width="2"/>
+        <path d="M230 140 L320 40 L410 140 Z" fill="#ffffff" stroke="#2b5f8a" stroke-width="2"/>
+        <path d="M390 140 L470 60 L550 140 Z" fill="#ffffff" stroke="#2b5f8a" stroke-width="2"/>
+        <text x="480" y="52" font-size="14" font-weight="900" fill="#1c2b26">喜馬拉雅山</text>
+        <text x="480" y="74" font-size="14" font-weight="700" fill="#1c2b26">聖母峰</text>
+        <text x="480" y="96" font-size="14" font-weight="700" fill="#1c2b26">8,848.86 公尺</text>
+        <rect x="30" y="170" width="620" height="100" rx="10" fill="#dcefe9" stroke="#0d6e63" stroke-width="2"/>
+        <text x="340" y="212" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">印度河—恆河平原</text>
+        <text x="340" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">農業精華區</text>
+        <rect x="30" y="286" width="620" height="100" rx="10" fill="#f7ecd2" stroke="#a97b12" stroke-width="2"/>
+        <text x="340" y="328" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">德干高原</text>
+        <text x="340" y="354" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">古老結晶岩</text>
+        <text x="120" y="430" font-size="14" font-weight="700" fill="#2b5f8a">印度河→阿拉伯海</text>
+        <text x="400" y="430" font-size="14" font-weight="700" fill="#2b5f8a">恆河→孟加拉灣</text>
+        <rect x="690" y="24" width="240" height="170" rx="10" fill="#e2f3e8" stroke="#177245" stroke-width="2"/>
+        <path d="M730 160 L880 60" stroke="#177245" stroke-width="5" marker-end="url(#arrG)"/>
+        <defs><marker id="arrG" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#177245"/></marker></defs>
+        <text x="810" y="222" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">夏季</text>
+        <text x="810" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">西南季風</text>
+        <text x="810" y="266" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">海洋→陸地</text>
+        <rect x="690" y="300" width="240" height="170" rx="10" fill="#fbe9dd" stroke="#bc5227" stroke-width="2"/>
+        <path d="M880 340 L730 440" stroke="#bc5227" stroke-width="5" marker-end="url(#arrR)"/>
+        <defs><marker id="arrR" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#bc5227"/></marker></defs>
+        <text x="810" y="498" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">冬季</text>
+        <text x="810" y="520" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">東北季風</text>
+        <text x="810" y="542" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">陸地→海洋</text>
+      </svg>
+      <figcaption>圖 3：南亞地形三段＋季風風向。由北向南「喜—平—德」三段；右邊兩支箭頭方向相反：夏季由海吹向陸（帶雨）、冬季由陸吹向海（乾燥）。</figcaption>
+    </figure>
+  </article>
+
+  <article class="station" id="st3">
+    <div class="st-head"><span class="st-no">第 3 站</span><h3>乾旱高原上的伊斯蘭紐帶——L3 西亞與北非的自然環境與文化</h3><span class="st-where">位置記憶：站在撒哈拉沙漠邊緣的綠洲裡，頭頂是副熱帶高壓的烈日，遠方是清真寺的圓頂與宣禮塔</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 C｜L3 西亞與北非的自然環境與文化</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>位置</td><td>亞洲西部＋非洲北部，介於亞、歐、非三洲之間；五海：地中海、紅海、阿拉伯海、黑海、裏海；蘇伊士運河 1869 年通航，連接地中海與紅海</td></tr>
+        <tr><td>地形</td><td>以高原為主：阿拉伯高原、安納托利亞高原（土耳其）、伊朗高原；美索不達米亞平原在幼發拉底河與底格里斯河之間</td></tr>
+        <tr><td>氣候</td><td>以乾燥氣候為主：熱帶沙漠氣候分布最廣（撒哈拉沙漠是世界最大的熱沙漠，約 920 萬平方公里，約占非洲三分之一）；地中海沿岸為地中海型氣候（夏乾冬雨）；高原山區溫差大</td></tr>
+        <tr><td>水資源</td><td>河流稀少且多為內流河；尼羅河是世界最長的河流（約 6,650 公里，標準量測值），由白尼羅河與青尼羅河匯流，注入地中海；幼發拉底河、底格里斯河是兩河流域命脈</td></tr>
+        <tr><td>維生方式</td><td>綠洲農業（椰棗是代表作物，耐旱）；游牧（駱駝、羊群逐水草而居，貝都因人為代表）；灌溉農業（尼羅河三角洲、兩河流域）；石油開採（波斯灣沿岸）</td></tr>
+        <tr><td>古文明</td><td>尼羅河流域（古埃及）、兩河流域（美索不達米亞）是世界古文明發源地；農業仰賴河水灌溉</td></tr>
+        <tr><td>伊斯蘭教</td><td>公元 7 世紀，穆罕默德在阿拉伯半島的麥加創立，後遷至麥地那；麥加、麥地那是兩大聖城；經典《古蘭經》；五功：念、禮、齋、課、朝；禁食豬肉、禁酒</td></tr>
+        <tr><td>派別與擴張</td><td>遜尼派為多數，什葉派集中於伊朗、伊拉克等地，分歧源於先知繼承人問題；阿拉伯語為宗教與共通語言，由右向左書寫；隨阿拉伯帝國征服與商隊貿易擴張，海路傳入東南亞（印尼成為穆斯林人口最多的國家即為海路傳播的結果）；清真寺（圓頂、宣禮塔）是代表建築；伊斯蘭曆為陰曆；耶路撒冷是三大宗教聖地（見 L4）</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>C-1 三洲五海、蘇伊士運河、高原為主</h3>
+        <p class="story">想像西亞與北非是一座三岔路口的市集，亞洲、歐洲、非洲三條路在這裡交會，市集周圍有五片海（地中海、紅海、阿拉伯海、黑海、裏海）。市集裡挖了一條捷徑叫蘇伊士運河，1869 年通航，船不用繞非洲好望角，直接從地中海開進紅海。市集的地基不是平原，是三座高原疊起來的平台：阿拉伯、安納托利亞、伊朗。</p>
+        <div class="vs"><b>對照：</b>蘇伊士運河連接地中海與紅海 ↔ 巴拿馬運河才連接太平洋與大西洋（第五冊）；地形以高原為主 ↔ 不是以平原為主。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>三洲五海、蘇伊士一八六九；三高原，阿拉伯、安納托利亞、伊朗。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 3 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 C-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>C-2 撒哈拉、尼羅河、維生四式</h3>
+        <p class="story">想像撒哈拉是一片黃色的大海，面積約 920 萬平方公里，是世界最大的熱沙漠。沙漠裡的綠洲是海上的島嶼，島上種著耐旱的椰棗樹；貝都因人騎著駱駝，像船一樣逐水草而居。沙漠邊緣有一條綠色的河——尼羅河，世界最長的河流，約 6,650 公里，白尼羅河與青尼羅河匯流後注入地中海，河邊的三角洲與兩河流域是古代文明的搖籃。</p>
+        <p class="story"><strong>生動圖像：沙漠海洋與綠洲島嶼</strong>——一片黃色沙海之中，幾座綠色綠洲像島嶼一樣浮著，島上立著椰棗樹；一隊駱駝商隊正走向最近的島嶼，遠方一條綠帶（尼羅河）橫切沙漠。</p>
+        <div class="vs"><b>對照：</b>撒哈拉是世界最大的「熱」沙漠 ↔ 計入南極、北極寒漠後它是世界第三大沙漠（「熱」字不能省）；尼羅河是世界最長的河流 ↔ 亞馬孫河是流量最大的河流（第五冊，長短之爭未定論，答題以課本數字 6,650 公里為準）。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>撒哈拉熱沙漠、九二〇萬平方公里；尼羅河最長、六六五〇白青匯流。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 3 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 C-2）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>C-3 伊斯蘭教起源、五功、派別、擴張</h3>
+        <p class="story">想像 7 世紀的阿拉伯半島，一位名叫穆罕默德的人在麥加創立伊斯蘭教，後來遷到麥地那，兩座城成了聖城。信仰像商隊一樣跟著駱駝走：向西走到北非、伊比利半島，向東走到中亞、南亞，再搭船走海路傳到東南亞，印尼因此成了穆斯林人口最多的國家。信徒每天要做五件事，像每天五次打卡：念、禮、齋、課、朝。</p>
+        <div class="vs"><b>對照：</b>遜尼派為多數 ↔ 什葉派集中於伊朗、伊拉克等地（分布不要寫反）；麥加、麥地那是伊斯蘭教兩大聖城 ↔ 耶路撒冷是三大宗教的聖地（不是伊斯蘭教的發源地）。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>七世紀麥加創教，五功念禮齋課朝；遜尼多數、什葉伊伊（伊朗、伊拉克）；清真寺圓頂宣禮塔，阿拉伯語右向左。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 3 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 C-3）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 C-1 三洲五海與高原對照</caption>
+      <thead><tr><th>項目</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>三洲</td><td>亞、歐、非</td></tr>
+        <tr><td>五海</td><td>地中海、紅海、阿拉伯海、黑海、裏海</td></tr>
+        <tr><td>三大高原</td><td>阿拉伯高原、安納托利亞高原、伊朗高原</td></tr>
+        <tr><td>運河</td><td>蘇伊士運河 1869 年通航，連接地中海與紅海</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 C-2 維生方式對照</caption>
+      <thead><tr><th>維生方式</th><th>地點</th><th>關鍵詞</th></tr></thead>
+      <tbody>
+        <tr><td>綠洲農業</td><td>沙漠中的綠洲</td><td>椰棗、耐旱</td></tr>
+        <tr><td>游牧</td><td>沙漠與草原</td><td>駱駝、羊群、貝都因人、逐水草而居</td></tr>
+        <tr><td>灌溉農業</td><td>尼羅河三角洲、兩河流域</td><td>仰賴河水</td></tr>
+        <tr><td>石油開採</td><td>波斯灣沿岸</td><td>世界重要產油區</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 C-3 伊斯蘭教五功對照</caption>
+      <thead><tr><th>五功</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>念</td><td>唸清真言</td></tr>
+        <tr><td>禮</td><td>每日五次禮拜</td></tr>
+        <tr><td>齋</td><td>齋月白天禁食</td></tr>
+        <tr><td>課</td><td>天課、濟貧</td></tr>
+        <tr><td>朝</td><td>有生之年朝覲麥加一次</td></tr>
+        <tr><td colspan="2">經典《古蘭經》；禁食豬肉、禁酒</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 470" role="img" aria-label="西亞北非三洲五海與蘇伊士運河示意圖">
+        <rect x="30" y="20" width="900" height="290" rx="14" fill="#f3e9d2" stroke="#a97b12" stroke-width="2"/>
+        <text x="200" y="60" font-size="16" font-weight="900" fill="#1c2b26">歐洲</text>
+        <text x="700" y="60" font-size="16" font-weight="900" fill="#1c2b26">亞洲</text>
+        <text x="200" y="290" font-size="16" font-weight="900" fill="#1c2b26">非洲</text>
+        <ellipse cx="330" cy="120" rx="120" ry="34" fill="#bcd6ea"/>
+        <text x="330" y="126" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">地中海</text>
+        <ellipse cx="620" cy="95" rx="70" ry="26" fill="#bcd6ea"/>
+        <text x="620" y="101" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">黑海</text>
+        <ellipse cx="800" cy="130" rx="55" ry="40" fill="#bcd6ea"/>
+        <text x="800" y="136" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">裏海</text>
+        <ellipse cx="430" cy="215" rx="60" ry="24" fill="#bcd6ea" transform="rotate(35 430 215)"/>
+        <text x="430" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">紅海</text>
+        <ellipse cx="640" cy="265" rx="95" ry="28" fill="#bcd6ea"/>
+        <text x="640" y="271" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">阿拉伯海</text>
+        <rect x="520" y="150" width="150" height="80" rx="8" fill="#e5d3a1"/>
+        <text x="595" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">阿拉伯高原</text>
+        <text x="480" y="130" font-size="13" font-weight="700" fill="#1c2b26">安納托利亞高原</text>
+        <text x="720" y="185" font-size="13" font-weight="700" fill="#1c2b26">伊朗高原</text>
+        <rect x="230" y="330" width="500" height="118" rx="10" fill="#e0ecf5" stroke="#2b5f8a" stroke-width="2"/>
+        <text x="480" y="360" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">蘇伊士運河</text>
+        <text x="480" y="384" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">1869 年通航</text>
+        <text x="480" y="408" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">連接地中海</text>
+        <text x="480" y="432" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">與紅海</text>
+      </svg>
+      <figcaption>圖 4：西亞北非三洲五海＋蘇伊士運河。三洲交會、五海環繞，運河是歐亞航運的捷徑——記住它連的是地中海與紅海，不是印度洋。</figcaption>
+    </figure>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 450" role="img" aria-label="撒哈拉成因與尼羅河水系示意圖">
+        <rect x="30" y="20" width="900" height="300" rx="14" fill="#efdfae" stroke="#a97b12" stroke-width="2"/>
+        <rect x="30" y="20" width="900" height="46" rx="14" fill="#bcd6ea"/>
+        <text x="120" y="50" font-size="14" font-weight="700" fill="#1c2b26">地中海型氣候</text>
+        <text x="290" y="50" font-size="14" font-weight="700" fill="#1c2b26">夏乾冬雨</text>
+        <text x="430" y="150" text-anchor="middle" font-size="16" font-weight="900" fill="#1c2b26">撒哈拉沙漠</text>
+        <text x="430" y="176" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">世界最大的熱沙漠</text>
+        <text x="430" y="200" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">約 920 萬平方公里</text>
+        <text x="430" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">熱帶沙漠氣候</text>
+        <text x="430" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">分布最廣</text>
+        <ellipse cx="180" cy="240" rx="52" ry="20" fill="#7fb069"/>
+        <text x="180" y="246" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">綠洲・椰棗</text>
+        <path d="M700 165 C 695 125, 705 80, 700 40" fill="none" stroke="#2b5f8a" stroke-width="6"/>
+        <path d="M640 310 C 660 255, 682 205, 699 168" fill="none" stroke="#2b5f8a" stroke-width="4"/>
+        <path d="M770 310 C 750 255, 722 205, 702 168" fill="none" stroke="#2b5f8a" stroke-width="4"/>
+        <text x="790" y="140" font-size="14" font-weight="900" fill="#2b5f8a">尼羅河</text>
+        <text x="790" y="162" font-size="14" font-weight="700" fill="#2b5f8a">世界最長</text>
+        <text x="790" y="184" font-size="14" font-weight="700" fill="#2b5f8a">約 6,650 公里</text>
+        <text x="600" y="345" font-size="14" font-weight="700" fill="#2b5f8a">白尼羅河</text>
+        <text x="745" y="345" font-size="14" font-weight="700" fill="#2b5f8a">青尼羅河</text>
+        <text x="480" y="385" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">匯流後注入</text>
+        <text x="480" y="409" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">地中海</text>
+      </svg>
+      <figcaption>圖 5：撒哈拉與尼羅河。黃色沙海是世界最大的「熱」沙漠（「熱」字不能省）；右邊的尼羅河由白、青兩河匯流，北流注入地中海。</figcaption>
+    </figure>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 430" role="img" aria-label="伊斯蘭教擴張路徑圖：自麥加向西、向東與海路擴張">
+        <defs><marker id="arrT" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#0d6e63"/></marker></defs>
+        <circle cx="480" cy="200" r="46" fill="#0d6e63"/>
+        <text x="480" y="194" text-anchor="middle" font-size="15" font-weight="900" fill="#ffffff">麥加</text>
+        <text x="480" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">7 世紀創立</text>
+        <rect x="560" y="105" width="170" height="60" rx="10" fill="#dcefe9" stroke="#0d6e63" stroke-width="2"/>
+        <text x="645" y="130" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">麥地那</text>
+        <text x="645" y="152" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">兩大聖城之一</text>
+        <path d="M440 180 C 340 130, 250 120, 160 130" fill="none" stroke="#0d6e63" stroke-width="4" marker-end="url(#arrT)"/>
+        <text x="270" y="105" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">向西</text>
+        <text x="270" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">北非、伊比利半島</text>
+        <path d="M525 175 C 620 120, 700 105, 800 110" fill="none" stroke="#0d6e63" stroke-width="4" marker-end="url(#arrT)"/>
+        <text x="720" y="70" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">向東</text>
+        <text x="720" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">中亞、南亞</text>
+        <path d="M510 240 C 580 310, 660 340, 760 350" fill="none" stroke="#2b5f8a" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#arrT)"/>
+        <text x="600" y="300" text-anchor="middle" font-size="14" font-weight="900" fill="#2b5f8a">海路</text>
+        <text x="600" y="322" text-anchor="middle" font-size="14" font-weight="700" fill="#2b5f8a">東南亞</text>
+        <rect x="770" y="320" width="160" height="84" rx="10" fill="#e0ecf5" stroke="#2b5f8a" stroke-width="2"/>
+        <text x="850" y="348" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">印尼</text>
+        <text x="850" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">穆斯林人口</text>
+        <text x="850" y="390" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">世界最多</text>
+        <text x="140" y="330" font-size="13" fill="#43564e">擴張方式：阿拉伯帝國征服</text>
+        <text x="140" y="354" font-size="13" fill="#43564e">＋商隊貿易＋海路傳播</text>
+      </svg>
+      <figcaption>圖 6：伊斯蘭教擴張路徑。從麥加出發：陸路向西到北非與伊比利半島、向東到中亞與南亞，海路再傳到東南亞——印尼因此成為穆斯林人口最多的國家。</figcaption>
+    </figure>
+  </article>
+
+  <article class="station" id="st4">
+    <div class="st-head"><span class="st-no">第 4 站</span><h3>石油、水與聖城的紛爭——L4 西亞與北非的動盪與展望</h3><span class="st-where">位置記憶：站在耶路撒冷的城牆下，一手拿著油桶、一手拿著水杯——兩樣東西都在搶</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 D｜L4 西亞與北非的動盪與展望</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>宗教衝突</td><td>以阿衝突：1947 年聯合國通過巴勒斯坦分治決議（第 181 號決議）；1948 年 5 月 14 日以色列建國，隨即爆發第一次以阿戰爭；耶路撒冷為猶太教、基督教、伊斯蘭教三大宗教聖地，歸屬爭議至今未解；加薩走廊、西岸地區為爭議焦點</td></tr>
+        <tr><td>種族衝突</td><td>庫德族是西亞人數最多的無國家民族，分布於土耳其、伊拉克、伊朗、敘利亞交界山區，爭取自治與建國；遜尼派與什葉派教派對立（伊朗什葉派 vs 沙烏地阿拉伯遜尼派）</td></tr>
+        <tr><td>資源衝突</td><td>石油：波斯灣沿岸是世界重要產油區；OPEC 1960 年在巴格達成立，創始國伊朗、伊拉克、科威特、沙烏地阿拉伯、委內瑞拉，總部在維也納，宗旨是協調產量、穩定油價（現有會員國數待查證，不寫死數字）</td></tr>
+        <tr><td>水資源衝突</td><td>水比油更稀缺：幼發拉底河、底格里斯河上游築壩影響下游（土耳其、敘利亞、伊拉克）；約旦河水源分配是以色列與約旦、巴勒斯坦的爭議點；尼羅河水權是埃及與上游國家（衣索比亞復興大壩）的爭議點</td></tr>
+        <tr><td>歷史背景</td><td>一戰後鄂圖曼帝國瓦解，英法依賽克斯—皮科協定劃分勢力範圍，埋下族群與邊界爭議；殖民邊界未考慮族群分布（補充，低頻）</td></tr>
+        <tr><td>石油經濟與貧富差距</td><td>波斯灣產油國（沙烏地阿拉伯、阿拉伯聯合大公國、科威特、卡達）靠石油致富，建設現代化都市（杜拜、杜哈）；非產油國（埃及、約旦、葉門）相對貧窮，區域內貧富差距大；油價波動大</td></tr>
+        <tr><td>經濟多元化</td><td>杜拜發展金融、觀光、航空轉運；沙烏地阿拉伯推動「2030 願景」發展非石油產業（補充，低頻）；以色列發展高科技產業（補充，低頻）</td></tr>
+        <tr><td>傳統社會開放</td><td>沙烏地阿拉伯 2018 年開放女性駕車；女性受教育與就業機會增加，但各地進程不一</td></tr>
+        <tr><td>民主運動</td><td>阿拉伯之春：2010 年底自突尼西亞開始的民主抗爭浪潮，蔓延至埃及、利比亞、敘利亞等地；部分國家政權更迭，部分陷入長期內戰，民主化進程未竟</td></tr>
+        <tr><td>都市化與移工</td><td>石油經濟吸引大量外籍移工（南亞、東南亞勞工），移工占海灣國家人口相當比例；都市快速擴張，水資源與就業壓力加劇</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>D-1 以阿衝突時間線與耶路撒冷</h3>
+        <p class="story">想像一條時間軸上有兩個紅色圖釘：第一個釘在 1947 年，聯合國通過巴勒斯坦分治決議（第 181 號決議）；第二個釘在 1948 年 5 月 14 日，以色列建國，隔天就爆發第一次以阿戰爭。時間軸盡頭是一座城——耶路撒冷，猶太教、基督教、伊斯蘭教三把鑰匙都想開同一扇門，歸屬爭議至今未解；加薩走廊與西岸地區是爭議焦點。</p>
+        <div class="vs"><b>對照：</b>1947 年是分治決議 ↔ 1948 年是以色列建國（年份不要寫反）；耶路撒冷是三大宗教聖地 ↔ 不是單一宗教的聖地。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>一九四七分治、一九四八建國；耶路撒冷三教聖地，加薩西岸爭議點。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 4 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 D-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>D-2 庫德族、教派對立、OPEC、水比油稀缺</h3>
+        <p class="story">想像一座山區裡住著一個大家族，叫庫德族，是西亞人數最多的無國家民族，家裡的房子橫跨土耳其、伊拉克、伊朗、敘利亞四國的交界山區，卻沒有一間以自己名字命名的國家。隔壁兩戶人家（伊朗什葉派、沙烏地阿拉伯遜尼派）為了教派吵架；村裡還有一口油井（波斯灣）與一口水井（幼發拉底河、底格里斯河、約旦河、尼羅河），油井有五個股東在 1960 年巴格達開會成立 OPEC、總部在維也納，管油價；水井卻沒人管，上游一築壩，下游就沒水——水比油更稀缺。</p>
+        <p class="story"><strong>生動圖像：三把鑰匙搶一把鎖</strong>——耶路撒冷一座城門上掛著三把鑰匙（猶太教、基督教、伊斯蘭教），城門旁放著一桶石油與一杯水，城門外四國交界的山區裡站著一群沒有自己房子的庫德族人。</p>
+        <div class="vs"><b>對照：</b>庫德族是「無國家民族」↔ 不是「有自己的國家」；OPEC 創始 5 國含委內瑞拉（南美洲）↔ 不是只有西亞國家；石油有 OPEC 協調 ↔ 水資源沒有同等組織，四條河都是爭議點。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>庫德四國交界山、無國家民族人最多；OPEC 一九六〇巴格達、創始五國總部維也納；水比油稀缺，四河都爭水。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 4 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 D-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>D-3 石油財富的兩面、多元化、阿拉伯之春、移工</h3>
+        <p class="story">想像波斯灣沿岸的產油國中了樂透：沙烏地阿拉伯、阿拉伯聯合大公國、科威特、卡達拿石油換來杜拜、杜哈的摩天大樓；但樂透獎金看油價臉色，油價一跌就縮水，隔壁沒中獎的埃及、約旦、葉門相對貧窮。聰明的中獎者開始找第二份工作：杜拜改做金融、觀光、航空轉運。2010 年底，突尼西亞點起一把火叫阿拉伯之春，燒到埃及、利比亞、敘利亞，有的換了政府，有的燒成長期內戰。與此同時，蓋大樓的工人大批來自南亞、東南亞，移工占海灣國家人口相當比例；2018 年，沙烏地阿拉伯女性終於可以自己開車。</p>
+        <div class="vs"><b>對照：</b>產油國現代化 ↔ 非產油國相對貧窮，區域內貧富差距大；阿拉伯之春 2010 年底自突尼西亞開始 ↔ 不是只發生在埃及，也不是 2011 年在埃及開始。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>產油富、非產油窮，杜拜轉型金融觀光；之春突尼西亞起頭、二〇一〇年底；女性駕車二〇一八。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 4 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 D-2）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 D-1 紛爭三類對照</caption>
+      <thead><tr><th>衝突類型</th><th>代表</th><th>關鍵詞</th></tr></thead>
+      <tbody>
+        <tr><td>宗教衝突</td><td>以阿衝突、耶路撒冷三大聖地</td><td>1947 年分治決議、1948 年建國</td></tr>
+        <tr><td>種族衝突</td><td>庫德族、遜尼 vs 什葉</td><td>無國家民族、四國交界山區</td></tr>
+        <tr><td>資源衝突</td><td>石油與水</td><td>波斯灣產油、OPEC、四條河的水權</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 D-2 產油國 vs 非產油國對照</caption>
+      <thead><tr><th>類型</th><th>國家</th><th>處境</th></tr></thead>
+      <tbody>
+        <tr><td>產油國</td><td>沙烏地阿拉伯、阿拉伯聯合大公國、科威特、卡達</td><td>靠石油致富、建現代化都市（杜拜、杜哈），但油價波動大</td></tr>
+        <tr><td>非產油國</td><td>埃及、約旦、葉門</td><td>相對貧窮</td></tr>
+        <tr><td>共同出路</td><td>經濟多元化</td><td>杜拜金融、觀光、航空轉運</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="station" id="st5">
+    <div class="st-head"><span class="st-no">第 5 站</span><h3>赤道鏡子下的高原大陸——L5 漠南非洲的自然環境與傳統文化</h3><span class="st-where">位置記憶：站在赤道上，面前放一面鏡子——鏡子兩邊的氣候帶對稱排列，背後是東非大裂谷</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 E｜L5 漠南非洲的自然環境與傳統文化</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>範圍</td><td>撒哈拉沙漠以南的非洲，約占非洲面積四分之三；不含北非五國（埃及、利比亞、突尼西亞、阿爾及利亞、摩洛哥）</td></tr>
+        <tr><td>地形</td><td>以高原為主體：東非高原、南非高原；東非大裂谷縱貫東部（板塊張裂形成，湖泊眾多）；吉力馬札羅山海拔 5,895 公尺，是非洲最高峰，位於坦尚尼亞</td></tr>
+        <tr><td>氣候</td><td>以熱帶氣候為主，氣候帶以赤道為中心南北對稱：赤道附近熱帶雨林氣候（剛果盆地）—其外熱帶莽原氣候（乾濕季分明）—南北回歸線附近熱帶沙漠氣候（納米比沙漠、喀拉哈里沙漠）—南端地中海型氣候（南非開普敦一帶）</td></tr>
+        <tr><td>雨林與河流</td><td>剛果雨林是世界第二大熱帶雨林（僅次於亞馬孫雨林），分布於剛果盆地；剛果河是非洲第二長河（僅次於尼羅河），流量大、水力豐富；尼羅河發源於東非高原，維多利亞湖是白尼羅河源頭</td></tr>
+        <tr><td>湖泊</td><td>維多利亞湖是非洲最大的湖、世界第二大淡水湖（僅次於北美蘇必略湖），由肯亞、坦尚尼亞、烏干達三國共有；東非大裂谷湖泊眾多（坦干伊喀湖、馬拉威湖）</td></tr>
+        <tr><td>自然資源</td><td>礦產豐富：南非的黃金、鑽石，尚比亞、剛果民主共和國的銅，奈及利亞的石油，幾內亞的鋁土（課本常見舉例，世界排名不寫）；野生動物資源豐富，國家公園與觀光業發達</td></tr>
+        <tr><td>傳統產業</td><td>游牧（東非馬賽人逐水草放牧牛群，牛是財富與地位象徵）；游耕（焚林開墾、輪耕休耕，雨林與莽原區常見）；採集與狩獵（雨林區俾格米人等）；漁業（維多利亞湖、沿海）</td></tr>
+        <tr><td>農業作物</td><td>小米、高粱是莽原區傳統糧食作物（耐旱）；木薯、山藥是雨林區主食；咖啡原產於衣索比亞高原（補充，低頻）；花生、棉花為經濟作物</td></tr>
+        <tr><td>族群與文化</td><td>族群眾多（數百個部族），語言上千種；班圖人是分布最廣的族群（由西非向東、南遷徙擴散）；部落組織、口述傳統、音樂舞蹈、面具藝術是文化特色；祖靈信仰與泛靈信仰普遍</td></tr>
+        <tr><td>外來宗教</td><td>伊斯蘭教由北非經撒哈拉商隊傳入西非與東非沿海（東非史瓦希里海岸）；基督教隨歐洲殖民傳入，現為漠南非洲主要宗教之一；傳統信仰與外來宗教並存、融合</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>E-1 高原大陸、東非大裂谷、吉力馬札羅山</h3>
+        <p class="story">想像非洲是一塊高高隆起的大餅，撒哈拉以南的部分幾乎全是高原，東非高原、南非高原是餅的兩端。餅的東邊裂開一道長長的口子，叫東非大裂谷，是板塊被拉開撕出來的，裂縫裡積滿了湖。餅的最高點上插著一根蠟燭，叫吉力馬札羅山，5,895 公尺高，是非洲最高峰，站在坦尚尼亞。</p>
+        <div class="vs"><b>對照：</b>漠南非洲是撒哈拉以南 ↔ 不含北非五國（埃及、利比亞、突尼西亞、阿爾及利亞、摩洛哥）；吉力馬札羅山在坦尚尼亞（東非）↔ 不是在北非，高度是 5,895 公尺。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>高原大陸、裂谷縱貫；吉力五八九五、坦尚尼亞最高峰。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 5 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 E-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>E-2 氣候帶對稱、剛果雨林、剛果河、維多利亞湖</h3>
+        <p class="story">想像赤道是一面鏡子，放在非洲正中間：鏡子正中央是剛果盆地的熱帶雨林，往南北兩邊照出去，第一圈是乾濕季分明的莽原，再往外是回歸線附近的沙漠（納米比、喀拉哈里），最南端還照出一小塊地中海型氣候（開普敦）。鏡子裡還有兩條河：剛果河是非洲第二長河，流量大、水力豐富；尼羅河從東非高原出發，源頭是維多利亞湖——非洲最大的湖、世界第二大淡水湖，由肯亞、坦尚尼亞、烏干達三國共有。</p>
+        <p class="story"><strong>生動圖像：赤道鏡子</strong>——一面直立的大鏡子立在赤道線上，鏡面正中是綠色的剛果雨林，鏡子南北兩邊對稱映出莽原（黃綠草原）、沙漠（黃色）、最南端一小片地中海型氣候（藍綠海岸）；鏡子旁一座高山（吉力馬札羅山）與一個大湖（維多利亞湖）作陪襯。</p>
+        <div class="vs"><b>對照：</b>氣候帶以赤道為中心南北對稱 ↔ 不是「愈往南愈熱」；剛果雨林是世界第二大熱帶雨林 ↔ 不是最大（最大是亞馬孫雨林）；維多利亞湖是世界第二大淡水湖 ↔ 世界最大淡水湖是北美蘇必略湖（第五冊）；剛果河是非洲第二長河 ↔ 僅次於尼羅河。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>雨林莽原沙漠、地中海在南端，赤道鏡子兩邊照；剛果雨林第二、剛果河第二、維多利亞湖第二。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 5 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 E-2、表 E-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>E-3 游牧、游耕、班圖人、外來宗教</h3>
+        <p class="story">想像漠南非洲的傳統生活是「靠天吃飯」的三種姿勢：馬賽人趕著牛群逐水草而居，牛群就是他們的銀行存款，牛愈多、地位愈高；雨林與莽原的農夫燒掉一小片林子、種幾年、再換一塊地輪耕休耕；雨林裡還有人靠採集與狩獵過活。吃的主食也分兩邊：莽原吃耐旱的小米、高粱，雨林吃木薯、山藥。這裡有數百個部族、語言上千種，班圖人分布最廣，像一場持續數百年的大遷徙，從西非向東、向南擴散。外來宗教是跟著商隊與殖民者走進來的：伊斯蘭教經撒哈拉商隊與東非海岸傳入，基督教隨歐洲殖民傳入，傳統的祖靈信仰與泛靈信仰則留下來，和它們並存、融合。</p>
+        <div class="vs"><b>對照：</b>游牧（馬賽人、牛是財富象徵）↔ 游耕（焚林輪耕）↔ 採集狩獵（三型不要混為一談）；莽原主食小米、高粱（耐旱）↔ 雨林主食木薯、山藥；伊斯蘭教經商隊傳入 ↔ 基督教隨殖民傳入（傳入路徑不同）。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>馬賽牛是財、游耕焚林輪；小米高粱耐旱、木薯山藥雨林；班圖最廣、伊斯蘭商隊來、基督殖民來。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 5 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 E-3）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 E-1 漠南非洲地標對照</caption>
+      <thead><tr><th>地標</th><th>地位</th><th>位置</th></tr></thead>
+      <tbody>
+        <tr><td>吉力馬札羅山</td><td>非洲最高峰、5,895 公尺</td><td>坦尚尼亞</td></tr>
+        <tr><td>東非大裂谷</td><td>縱貫東部、板塊張裂形成</td><td>東非</td></tr>
+        <tr><td>維多利亞湖</td><td>非洲最大的湖、世界第二大淡水湖</td><td>肯亞、坦尚尼亞、烏干達共有</td></tr>
+        <tr><td>剛果河</td><td>非洲第二長河</td><td>剛果盆地</td></tr>
+        <tr><td>剛果雨林</td><td>世界第二大熱帶雨林</td><td>剛果盆地</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 E-2 氣候帶對稱對照</caption>
+      <thead><tr><th>由赤道向南（北）</th><th>氣候</th><th>代表</th></tr></thead>
+      <tbody>
+        <tr><td>赤道</td><td>熱帶雨林氣候</td><td>剛果盆地</td></tr>
+        <tr><td>其外</td><td>熱帶莽原氣候</td><td>疏林草原、乾濕季分明</td></tr>
+        <tr><td>回歸線附近</td><td>熱帶沙漠氣候</td><td>納米比沙漠、喀拉哈里沙漠</td></tr>
+        <tr><td>南端</td><td>地中海型氣候</td><td>南非開普敦一帶（夏乾冬雨）</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 E-3 傳統維生三型對照</caption>
+      <thead><tr><th>類型</th><th>代表</th><th>關鍵詞</th></tr></thead>
+      <tbody>
+        <tr><td>游牧</td><td>東非馬賽人</td><td>逐水草放牧牛群，牛是財富與地位象徵</td></tr>
+        <tr><td>游耕</td><td>雨林與莽原區</td><td>焚林開墾、輪耕休耕</td></tr>
+        <tr><td>採集與狩獵</td><td>雨林區俾格米人等</td><td>漁業在維多利亞湖與沿海</td></tr>
+        <tr><td colspan="3">主食對照：莽原區小米、高粱（耐旱）↔ 雨林區木薯、山藥</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 580" role="img" aria-label="漠南非洲氣候帶對稱示意圖：以赤道為中心，雨林、莽原、沙漠南北對稱，南端地中海型氣候">
+        <rect x="180" y="30" width="440" height="64" rx="8" fill="#efdfae" stroke="#a97b12" stroke-width="2"/>
+        <text x="400" y="58" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">熱帶沙漠氣候</text>
+        <text x="400" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">回歸線附近</text>
+        <rect x="180" y="104" width="440" height="64" rx="8" fill="#d9e6a3" stroke="#7a8c2f" stroke-width="2"/>
+        <text x="400" y="132" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">熱帶莽原氣候</text>
+        <text x="400" y="154" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">乾濕季分明</text>
+        <rect x="180" y="178" width="440" height="72" rx="8" fill="#7fb069" stroke="#3e7d3a" stroke-width="2"/>
+        <text x="400" y="208" text-anchor="middle" font-size="14" font-weight="900" fill="#ffffff">熱帶雨林氣候</text>
+        <text x="400" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">剛果盆地</text>
+        <line x1="60" y1="260" x2="900" y2="260" stroke="#b3352b" stroke-width="4"/>
+        <text x="880" y="248" text-anchor="middle" font-size="15" font-weight="900" fill="#b3352b">赤道</text>
+        <rect x="180" y="270" width="440" height="72" rx="8" fill="#7fb069" stroke="#3e7d3a" stroke-width="2"/>
+        <text x="400" y="300" text-anchor="middle" font-size="14" font-weight="900" fill="#ffffff">熱帶雨林氣候</text>
+        <text x="400" y="322" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">剛果盆地</text>
+        <rect x="180" y="352" width="440" height="64" rx="8" fill="#d9e6a3" stroke="#7a8c2f" stroke-width="2"/>
+        <text x="400" y="380" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">熱帶莽原氣候</text>
+        <text x="400" y="402" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">乾濕季分明</text>
+        <rect x="180" y="426" width="440" height="64" rx="8" fill="#efdfae" stroke="#a97b12" stroke-width="2"/>
+        <text x="400" y="454" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">熱帶沙漠氣候</text>
+        <text x="400" y="476" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">納米比、喀拉哈里</text>
+        <rect x="180" y="500" width="440" height="64" rx="8" fill="#bcd6ea" stroke="#2b5f8a" stroke-width="2"/>
+        <text x="400" y="528" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">地中海型氣候</text>
+        <text x="400" y="550" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">開普敦一帶</text>
+        <path d="M700 480 L760 380 L820 480 Z" fill="#8fb8a8" stroke="#0d6e63" stroke-width="2"/>
+        <text x="760" y="510" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">吉力馬札羅山</text>
+        <text x="760" y="532" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">5,895 公尺</text>
+        <ellipse cx="760" cy="300" rx="95" ry="34" fill="#bcd6ea" stroke="#2b5f8a" stroke-width="2"/>
+        <text x="760" y="296" text-anchor="middle" font-size="14" font-weight="900" fill="#1c2b26">維多利亞湖</text>
+        <text x="760" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2b26">非洲最大湖</text>
+        <path d="M680 180 C 720 150, 780 140, 840 150" fill="none" stroke="#2b5f8a" stroke-width="5"/>
+        <text x="845" y="92" text-anchor="middle" font-size="14" font-weight="900" fill="#2b5f8a">剛果河</text>
+        <text x="845" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#2b5f8a">非洲第二長河</text>
+      </svg>
+      <figcaption>圖 7：漠南非洲氣候帶對稱。赤道是鏡面：雨林在正中央，莽原、沙漠依序向南北複製，最南端多出一小塊地中海型氣候。右邊三個地標一起記：山最高、湖最大、河第二長。</figcaption>
+    </figure>
+  </article>
+
+  <article class="station" id="st6">
+    <div class="st-head"><span class="st-no">第 6 站</span><h3>單一出口與公平貿易的出路——L6 漠南非洲的發展與挑戰</h3><span class="st-where">位置記憶：站在可可田邊，一手拿可可豆、一手拿巧克力——中間的價差，就是整個故事</span></div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>精華表 F｜L6 漠南非洲的發展與挑戰</caption>
+      <thead><tr><th>要點</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td>殖民地式經濟</td><td>殖民時期宗主國為取得原料，將殖民地建成單一作物或單一礦產出口經濟（可可、咖啡、花生、棉花、銅、鑽石）；獨立後結構未改，經濟命脈受制於國際市場</td></tr>
+        <tr><td>單一出口依賴</td><td>出口以農礦初級產品為主，價格由國際市場決定，波動大；進口工業製品價格高，貿易條件長期不利；入超（進口大於出口）常見</td></tr>
+        <tr><td>不公平的貿易</td><td>已開發國家以關稅與補貼保護本國農業，漠南非洲農產品難以公平競爭；跨國企業掌握加工與銷售利潤，生產國僅得微薄收購價</td></tr>
+        <tr><td>政治紛擾</td><td>獨立後族群衝突、內戰與政變頻仍（殖民邊界未考慮族群分布是遠因）；貪腐與治理問題削弱發展；盧安達、剛果民主共和國為課本常見舉例（細節以課本為準）</td></tr>
+        <tr><td>人口與糧食</td><td>人口成長快速，糧食生產追不上人口成長，糧食自給不足；乾旱（薩赫勒地區）加劇饑荒；愛滋病與醫療不足削弱勞動力（課本提及）</td></tr>
+        <tr><td>基礎建設不足</td><td>交通、電力、供水等基礎建設落後，內陸國家出海困難；教育與醫療資源不足，人力素質提升受限</td></tr>
+        <tr><td>改善三條路</td><td>促進產業發展：農產品加工（可可→巧克力、咖啡烘焙後再出口，提高附加價值）、發展製造業與服務業、觀光業（野生動物、生態旅遊）是具潛力的外匯來源；強化基礎設施：修建公路、鐵路、港口，改善內陸國家對外通道，普及電力、供水與通訊；公平貿易：以保證收購價向小農收購咖啡、可可、香蕉等，減少中間剝削，讓生產者獲得合理報酬</td></tr>
+        <tr><td>區域合作與基礎工作</td><td>非洲聯盟（AU）：2002 年成立，取代非洲統一組織（OAU，1963 年成立），總部在衣索比亞阿迪斯阿貝巴，現有 55 個會員國，推動政治經濟整合與和平維繫；國際援助須配合當地需求、避免依賴；普及基礎教育（尤其女性教育）、防治愛滋病與瘧疾、改善飲水衛生是基礎工作</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="cards">
+      <div class="mcard">
+        <h3>F-1 殖民地式經濟與單一出口依賴</h3>
+        <p class="story">想像一座農場只種一種作物：可可田一眼望不到邊，銅礦坑深不見底。農場主人不是農夫，是遠方的宗主國——殖民時期它把這塊地設計成「只生產原料、只賣一種東西」的農場。獨立後農場換了主人，但設計圖沒換：出口還是那幾樣初級產品，價格由國際市場說了算，今年漲、明年跌；想買的工業製品卻很貴，賣的便宜、買的貴，長期入超。最慘的是，農場裡明明有金、鑽石、銅、石油，窮的原因不是沒有資源，是結構不對。</p>
+        <div class="vs"><b>對照：</b>貧窮主因是殖民定型的單一出口結構與貿易條件不利 ↔ 不是「資源不足」（漠南非洲礦產豐富）；殖民地式經濟是殖民時期定型的結構 ↔ 不是獨立後才形成的。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>單一出口、價格別人定；賣的便宜、買的貴，入超常見。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 6 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 F-1）</span></div>
+      </div>
+      <div class="mcard">
+        <h3>F-2 不公平貿易、政治紛擾、人口糧食、基建不足</h3>
+        <p class="story">想像可可豆的旅程：農夫在田裡摘下可可豆，賣給中間商的價格微薄；豆子被運到已開發國家，加工成巧克力、打上品牌，利潤留在加工與銷售那一端。已開發國家還用關稅與補貼保護自己的農業，漠南非洲的農產品連公平上場的機會都沒有。與此同時，獨立後的國家裡，殖民時期畫的邊界沒考慮族群分布，族群衝突、內戰、政變不斷；人口長得比糧食快，薩赫勒地區一乾旱就饑荒；路、電、水都不夠，內陸國家連出海都困難。</p>
+        <div class="vs"><b>對照：</b>已開發國家關稅與補貼保護本國農業 ↔ 漠南非洲農產品難以公平競爭；跨國企業掌握加工與銷售利潤 ↔ 生產國僅得微薄收購價；殖民邊界未考慮族群分布是政治紛擾的遠因 ↔ 不是獨立後才憑空出現的衝突。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>關稅補貼擋農產、跨國企業拿利潤；邊界沒看族群、人口快糧食慢、薩赫勒乾旱、基建落後。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 6 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span></div>
+      </div>
+      <div class="mcard">
+        <h3>F-3 改善三條路——加工、基建、公平貿易與非盟</h3>
+        <p class="story">想像農夫終於拿到三把工具：第一把是加工——把可可做成巧克力、把咖啡烘焙後再出口，同樣的豆子，賣出更高的價錢；第二把是修路——公路、鐵路、港口、電力、供水、通訊，把內陸國家接到出海口；第三把是公平貿易——有人用保證收購價直接向小農買咖啡、可可、香蕉，跳過中間剝削，讓生產者拿到合理報酬，消費者買有公平貿易標章的產品就是支持。三把工具之外，還有一個聯盟：非洲聯盟（AU）2002 年成立，取代 1963 年的非洲統一組織，總部在衣索比亞阿迪斯阿貝巴，55 個會員國一起推動整合與和平；加上普及教育、防治愛滋病與瘧疾、改善飲水衛生這些基礎工作。但要記住：單靠援助解決不了結構問題（此為課本方向加上補充推理，不是課本定論），主導權必須回到非洲人自己手上。</p>
+        <p class="story"><strong>生動圖像：可可豆變巧克力的天平</strong>——天平左邊是一大袋可可豆（農夫所得：微薄收購價），右邊是一小塊包裝精美的巧克力（售價高昂），天平明顯向巧克力那端傾斜；天平中間站著一位農夫，伸手想把天平扶平。</p>
+        <div class="vs"><b>對照：</b>公平貿易是以保證收購價向小農收購、讓生產者獲得合理報酬的貿易制度 ↔ 不是免費援助或慈善捐款；非洲聯盟 2002 年成立 ↔ 1963 年成立的是前身非洲統一組織（OAU）；改善需內外配合 ↔ 單靠援助無法解決結構問題。</div>
+        <div class="kou"><span class="kou-label">口訣：</span>可可變巧克力、加工才有價；公平保證價、標章認產品；非盟二〇〇二、阿迪斯阿貝巴五十五國。</div>
+        <div class="tags"><span class="tag">組塊</span><span class="tag">位置記憶（第 6 站）</span><span class="tag">故事串連</span><span class="tag">諧音／口訣</span><span class="tag">對比表格（表 F-2）</span></div>
+      </div>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 F-1 殖民地式經濟結構對照</caption>
+      <thead><tr><th>環節</th><th>殖民時期定型</th><th>獨立後結果</th></tr></thead>
+      <tbody>
+        <tr><td>出口什麼</td><td>單一作物或單一礦產（可可、咖啡、花生、棉花、銅、鑽石）</td><td>結構未改，命脈受制於國際市場</td></tr>
+        <tr><td>價格誰定</td><td>國際市場</td><td>波動大、貿易條件不利、入超常見</td></tr>
+        <tr><td>利潤誰拿</td><td>跨國企業掌握加工與銷售</td><td>生產國僅得微薄收購價</td></tr>
+        <tr><td>根源</td><td>宗主國為取得原料而設計</td><td>貧窮主因是結構與貿易條件，不是資源不足（礦產豐富）</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tblwrap">
+    <table class="cmp">
+      <caption>表 F-2 改善三條路對照</caption>
+      <thead><tr><th>路</th><th>做法</th><th>代表</th></tr></thead>
+      <tbody>
+        <tr><td>產業升級</td><td>農產品加工提高附加價值（可可→巧克力）、發展製造業與服務業、觀光業</td><td>野生動物、生態旅遊</td></tr>
+        <tr><td>基礎建設</td><td>公路、鐵路、港口、電力、供水、通訊</td><td>改善內陸國家對外通道</td></tr>
+        <tr><td>公平貿易＋合作</td><td>保證收購價、減少中間剝削、非洲聯盟 AU 2002 年、55 國、總部阿迪斯阿貝巴</td><td>咖啡、可可、香蕉</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 960 370" role="img" aria-label="殖民地式經濟產銷鏈圖：小農生產、微薄收購價、跨國企業加工銷售、巧克力高價，對照公平貿易">
+        <defs><marker id="arrB" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#43564e"/></marker></defs>
+        <rect x="20" y="50" width="200" height="110" rx="10" fill="#dcefe9" stroke="#0d6e63" stroke-width="2"/>
+        <text x="120" y="96" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">小農生產</text>
+        <text x="120" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">可可、咖啡</text>
+        <path d="M225 105 L265 105" stroke="#43564e" stroke-width="4" marker-end="url(#arrB)"/>
+        <rect x="275" y="50" width="180" height="110" rx="10" fill="#fbe9dd" stroke="#bc5227" stroke-width="2"/>
+        <text x="365" y="96" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">收購價</text>
+        <text x="365" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">微薄</text>
+        <path d="M460 105 L500 105" stroke="#43564e" stroke-width="4" marker-end="url(#arrB)"/>
+        <rect x="510" y="50" width="200" height="110" rx="10" fill="#fbe9dd" stroke="#bc5227" stroke-width="2"/>
+        <text x="610" y="96" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">跨國企業</text>
+        <text x="610" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">加工與銷售</text>
+        <path d="M715 105 L755 105" stroke="#43564e" stroke-width="4" marker-end="url(#arrB)"/>
+        <rect x="765" y="50" width="180" height="110" rx="10" fill="#f7ecd2" stroke="#a97b12" stroke-width="2"/>
+        <text x="855" y="96" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">巧克力售價</text>
+        <text x="855" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">利潤在外</text>
+        <rect x="180" y="220" width="600" height="118" rx="10" fill="#e2f3e8" stroke="#177245" stroke-width="2"/>
+        <text x="480" y="262" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">公平貿易</text>
+        <text x="480" y="288" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">保證收購價</text>
+        <text x="480" y="312" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">減少中間剝削</text>
+        <path d="M120 165 C 160 220, 240 250, 330 268" fill="none" stroke="#177245" stroke-width="3" stroke-dasharray="7 5"/>
+      </svg>
+      <figcaption>圖 8：殖民地式經濟產銷鏈。價值在鏈條後段被拿走；公平貿易的做法是跳過中間剝削、用保證收購價直接向小農收購——它是貿易制度，不是免費援助。</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section id="master-tables">
+  <div class="sec-head"><span class="kicker">備份組塊 G ・ 對照與掃描</span><h2>全冊對照總表與易錯陷阱表</h2></div>
+  <p>組塊 G 不是第 7 站，不進六站路徑——它是考前快速橫向對齊用的「掃描區」：四個區域並排對照、跨章連結、出題角度，加上全冊 30 條易錯陷阱。考前 5 分鐘先看這一區。</p>
+
+  <h3>G-1 全冊對照總表（考前 5 分鐘看這一張）</h3>
+  <div class="tblwrap">
+  <table class="cmp">
+    <thead><tr><th>主題</th><th>L1 東南亞</th><th>L2 南亞</th><th>L3–L4 西亞與北非</th><th>L5–L6 漠南非洲</th></tr></thead>
+    <tbody>
+      <tr><td>地形骨架</td><td>中南半島多山、馬來群島多火山地震</td><td>喜馬拉雅山—印度河恆河平原—德干高原</td><td>高原為主（阿拉伯、安納托利亞、伊朗高原）</td><td>高原為主體＋東非大裂谷</td></tr>
+      <tr><td>代表河流／湖泊</td><td>湄公河（東南亞最長）、伊洛瓦底江</td><td>印度河、恆河、布拉馬普特拉河</td><td>尼羅河（世界最長）、幼發拉底河、底格里斯河</td><td>剛果河（非洲第二長）、維多利亞湖（非洲最大湖）</td></tr>
+      <tr><td>氣候主體</td><td>熱帶雨林＋熱帶季風（高溫多雨）</td><td>熱帶季風（乾濕季、熱雨涼三季）</td><td>熱帶沙漠為主；地中海沿岸地中海型</td><td>熱帶為主，氣候帶以赤道為中心南北對稱</td></tr>
+      <tr><td>文化</td><td>多元交融（中華、印度、伊斯蘭、西方）</td><td>印度教、佛教發源地；種姓制度</td><td>伊斯蘭文化核心區；阿拉伯語</td><td>部族文化＋伊斯蘭教、基督教並存</td></tr>
+      <tr><td>農業</td><td>稻米、橡膠、油棕等熱帶栽培業</td><td>雨季稻、旱季小麥棉花；黃麻、茶葉</td><td>綠洲農業（椰棗）、游牧、灌溉農業</td><td>游牧、游耕；小米、高粱、木薯</td></tr>
+      <tr><td>工業／礦產</td><td>產業代工（紡織、電子組裝）；錫、石油</td><td>軟體外包（邦加羅爾）、紡織、製藥</td><td>石油（波斯灣）、OPEC</td><td>金、鑽石、銅、石油；單一礦產出口</td></tr>
+      <tr><td>經濟地位</td><td>新興市場，東協整合中</td><td>新興市場，印度為區域龍頭</td><td>產油國富裕 vs 非產油國貧窮，差距大</td><td>開發中國家為主，依賴初級產品出口</td></tr>
+      <tr><td>區域組織</td><td>東協 ASEAN（1967 年，10 國）</td><td>SAARC（1985 年，8 國）</td><td>OPEC（1960 年，協調油價）（現有會員國數待查證，不寫死數字）；阿拉伯聯盟（補充，低頻）</td><td>非洲聯盟 AU（2002 年，55 國）</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>G-2 跨章連結表（一）全冊內部連結：同一個概念，四個區域怎麼考</h3>
+  <div class="tblwrap">
+  <table class="cmp">
+    <thead><tr><th>概念</th><th>L1 東南亞</th><th>L2 南亞</th><th>L3–L4 西亞與北非</th><th>L5–L6 漠南非洲</th></tr></thead>
+    <tbody>
+      <tr><td>季風</td><td>熱帶季風影響中南半島農業（稻米）與乾濕季</td><td>季風最顯著：西南季風帶來雨水，決定農業成敗；雨季稻、旱季麥</td><td>季風影響小；乾燥氣候主導，農業靠灌溉與綠洲</td><td>季風影響東非沿海；內陸以莽原乾濕季為主</td></tr>
+      <tr><td>殖民歷史</td><td>荷、英、法、西、葡殖民，留下語言、宗教與邊界</td><td>英國殖民印度，留下英語、鐵路與行政制度，印巴分治埋下對立</td><td>英法劃分鄂圖曼遺產，埋下族群與邊界爭議</td><td>歐洲列強瓜分非洲，殖民邊界未考慮族群，定型單一出口經濟</td></tr>
+      <tr><td>宗教與文化</td><td>伊斯蘭教（印尼世界最多穆斯林）、佛教、華人文化</td><td>印度教、佛教發源地；伊斯蘭教在巴基斯坦、孟加拉為多數</td><td>伊斯蘭文化核心區，阿拉伯語為共通語言</td><td>伊斯蘭教經商隊傳入，基督教隨殖民傳入，傳統信仰並存</td></tr>
+      <tr><td>初級產品出口</td><td>稻米、橡膠、油棕、錫、石油出口導向</td><td>黃麻、茶葉、棉紡織出口；軟體服務出口是新方向</td><td>石油出口主導經濟，油價波動牽動全局</td><td>可可、咖啡、銅、金、鑽石單一出口，貿易條件不利</td></tr>
+      <tr><td>區域組織</td><td>東協 ASEAN（1967 年，10 國）</td><td>SAARC（1985 年，8 國），印巴對立拖累成效</td><td>OPEC（1960 年，協調油價）；阿拉伯聯盟（補充，低頻）</td><td>非洲聯盟 AU（2002 年，55 國）</td></tr>
+      <tr><td>人口議題</td><td>印尼人口世界第四，人口多集中爪哇島</td><td>印度人口世界第一，年輕勞動力多，就業壓力大</td><td>人口集中於河谷、綠洲與沿海；海灣國家大量引進外籍移工</td><td>人口成長快速、年齡結構年輕，都市化快但就業不足</td></tr>
+      <tr><td>環境議題</td><td>熱帶雨林濫伐、霾害（補充，低頻）</td><td>恆河污染、德里空污、孟加拉水患、地下水超抽</td><td>沙漠化、水資源短缺、石油污染</td><td>沙漠化（薩赫勒）、雨林濫伐、乾旱饑荒</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>G-2 跨章連結表（二）與前面冊次、後面冊次的對照：會考跨冊題的出題點</h3>
+  <div class="tblwrap">
+  <table class="cmp">
+    <thead><tr><th>冊次</th><th>內容</th><th>與第四冊 L1–L6 的對照點</th></tr></thead>
+    <tbody>
+      <tr><td>第一、二冊（臺灣地理）</td><td>位置、地形、氣候、水文、人口、產業、聚落、區域發展</td><td>對照基準：氣候類型（臺灣副熱帶季風 vs 東南亞熱帶季風）、產業結構、人口議題的比較對象；地圖判讀技能（等高線、經緯度）全冊通用</td></tr>
+      <tr><td>第三冊（中國、東北亞）</td><td>區域地理讀法（自然→人口→產業→區域特色）；中國季風氣候、東北亞經濟</td><td>同一套讀法套用在東南亞、南亞、西亞北非、漠南非洲；中國與東南亞、南亞的經貿競合常跨冊出題；喜馬拉雅山是中國與南亞的共同邊界</td></tr>
+      <tr><td>第五冊（歐洲、俄羅斯、北美洲、中南美洲）</td><td>溫帶大陸、移民文化、區域整合、初級產品出口</td><td>殖民、語言、初級產品出口等概念在中南美洲重複出現，可跨冊對照：同樣講熱帶栽培業（東南亞 vs 中南美洲）、石油出口（西亞 vs 委內瑞拉、俄羅斯）、區域組織（東協／SAARC／非盟 vs 歐盟／USMCA）、雨林議題（剛果雨林 vs 亞馬孫雨林）</td></tr>
+      <tr><td>第五冊 L5–L6（不在本件範圍）</td><td>大洋洲、兩極地區與全球氣候變遷</td><td>氣候變遷議題與 L2-3 南亞環境問題、L6 漠南非洲乾旱前後呼應；總複習時須另排進度</td></tr>
+      <tr><td>第六冊（部分考）</td><td>臺灣地名文化、農業與食品安全</td><td>與第四冊無直接內容關連；會考只考部分</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>G-3 會考出題角度提示（不是猜題，是出題角度的歸納）</h3>
+  <p><strong>題量定位：</strong>113–115 年會考社會科每年 54 題，其中地理題約 15–20 題；九年級範圍（漠南非洲、歐洲、俄羅斯、北美洲、中南美洲）三年合計約 11 題（113 年 4 題、114 年 4 題、115 年 3 題），其中第四冊 L5–L6 漠南非洲即占九年級區塊的一部分。第四冊 L1–L4（東南亞、南亞、西亞北非）屬八年級範圍，在歷年會考中亦有固定題量，多以圖表素養題出現，不能放掉。</p>
+  <p><strong>圖表判讀為主：</strong>113–115 年地理題約六成附地圖、統計圖表或衛星影像。第四冊題常給一張地圖或氣候圖，問成因或影響（例如看圖判斷季風風向、氣候帶分布、石油產區、宗教分布），只背結論不夠，要練「看圖找線索」。</p>
+  <div class="angle">
+    <h3>L1 東南亞</h3>
+    <p><strong>季風與農業配對：</strong>給氣候圖或降水圖，問中南半島乾濕季與稻米分布的關係；赤道雨林區與季風區的氣候對照是固定題型。</p>
+    <p><strong>東協與區域整合：</strong>東協成立年份、會員國數、經濟共同體，常與歐盟、USMCA 對照出題；東帝汶不在東協 10 國之內是常見陷阱。</p>
+    <p><strong>麻六甲海峽與新加坡：</strong>給地圖問海峽位置與轉口貿易的關係；印尼人口與群島特徵亦常入題。</p>
+  </div>
+  <div class="angle">
+    <h3>L2 南亞</h3>
+    <p><strong>季風風向與農業：</strong>給風向圖問夏季西南季風、冬季東北季風的方向與雨量影響；雨季稻、旱季麥的因地制宜配對是固定題型。</p>
+    <p><strong>印度人口與產業：</strong>印度超越中國成為世界人口第一國（2023 年）是近年時事考點；邦加羅爾軟體外包、SAARC 成員與成效亦常入題。</p>
+    <p><strong>環境問題：</strong>恆河污染、孟加拉水患、德里空污常以情境題出現，問成因（人口壓力＋季風不穩定）而非背誦數據。</p>
+  </div>
+  <div class="angle">
+    <h3>L3–L4 西亞與北非</h3>
+    <p><strong>以阿衝突：</strong>1947 年分治決議 → 1948 年以色列建國的時間線、耶路撒冷三大宗教聖地，是歷年固定考點；常以地圖問以色列周邊國家與爭議地區。</p>
+    <p><strong>石油與 OPEC：</strong>波斯灣產油區分布、OPEC 成立年份與宗旨，常與油價波動、能源政策結合出題；注意不要背死現有會員國數。</p>
+    <p><strong>水資源與沙漠氣候：</strong>撒哈拉沙漠成因（副熱帶高壓）、尼羅河與兩河水權爭議、地中海型氣候（夏乾冬雨）分布，常以氣候圖入題。</p>
+  </div>
+  <div class="angle">
+    <h3>L5–L6 漠南非洲</h3>
+    <p><strong>氣候帶對稱分布：</strong>給非洲氣候圖問以赤道為中心南北對稱的氣候帶順序（雨林—莽原—沙漠），是第四冊最具鑑別度的圖表題之一。</p>
+    <p><strong>殖民地式經濟與公平貿易：</strong>單一出口依賴、不公平貿易的成因，常以咖啡、可可的產銷鏈圖入題，問生產者所得偏低的原因與公平貿易的解方。</p>
+    <p><strong>地形與水文：</strong>東非大裂谷、吉力馬札羅山、維多利亞湖、剛果雨林的地標配對，常以地圖問位置；尼羅河源頭在東非高原亦為考點。</p>
+  </div>
+
+  <h3>G-4 課末探究活動清單（僅列查到的三項）</h3>
+  <div class="inquiry">
+    <p><strong>L2：</strong>「臺灣企業前往東南亞投資的合適地點在何處？」</p>
+    <p><strong>L4：</strong>「伊斯蘭國家與西方國家如何互動？——以『以阿衝突』為例」</p>
+    <p><strong>L6：</strong>「公平貿易制度替漠南非洲農民的生活解決了哪些問題？」</p>
+    <p class="small">附註：L1、L3、L5 是否有課末探究活動，查到的計畫表未列出，未確認，不編造。</p>
+  </div>
+
+  <h3>易錯陷阱表（30 條，看到題目先對一遍）</h3>
+  <div class="tblwrap">
+  <table class="cmp">
+    <thead><tr><th>#</th><th>陷阱</th><th>正確說法</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>東南亞只有 10 國</td><td>地理上的東南亞共 11 國，東協 10 國不含東帝汶；問「東協有幾國」才答 10 國</td></tr>
+      <tr><td>2</td><td>東協成立寫成 2015 年</td><td>東協 1967 年成立；2015 年底成立的是「東協經濟共同體（AEC）」，不是東協本身</td></tr>
+      <tr><td>3</td><td>東南亞全境都是熱帶雨林氣候</td><td>赤道附近才是熱帶雨林氣候；中南半島內陸是熱帶季風氣候，有乾濕季</td></tr>
+      <tr><td>4</td><td>麻六甲海峽連接太平洋與印度洋寫反</td><td>麻六甲海峽連接印度洋與太平洋（經南海）；新加坡扼其要衝</td></tr>
+      <tr><td>5</td><td>湄公河只流經一兩國</td><td>湄公河是東南亞最長的河流，流經中、緬、寮、泰、柬、越六國</td></tr>
+      <tr><td>6</td><td>南亞季風方向寫反</td><td>夏季西南季風（海洋→陸地，帶來雨水）；冬季東北季風（陸地→海洋，乾燥少雨）</td></tr>
+      <tr><td>7</td><td>東南亞季風與南亞季風混為一談</td><td>兩地都是季風氣候，但南亞季風影響最顯著、雨季與旱季對比最強；東南亞赤道地區終年多雨、季風對比不明顯</td></tr>
+      <tr><td>8</td><td>聖母峰寫 8,848 公尺就當精確值</td><td>2020 年中尼共同公布為 8,848.86 公尺；課本若寫 8,848 公尺是約數，兩者不要互相否定</td></tr>
+      <tr><td>9</td><td>印度河注入孟加拉灣</td><td>印度河注入阿拉伯海；恆河注入孟加拉灣</td></tr>
+      <tr><td>10</td><td>印度還是世界第二人口大國</td><td>印度 2023 年已超越中國，成為世界人口最多的國家（聯合國估計）</td></tr>
+      <tr><td>11</td><td>SAARC 與東協的成立年份、成員數混淆</td><td>SAARC 1985 年成立、8 國、總部加德滿都；東協 1967 年成立、10 國</td></tr>
+      <tr><td>12</td><td>邦加羅爾寫成美國矽谷</td><td>邦加羅爾是「印度矽谷」，在印度；矽谷在美國加州，是第五冊內容</td></tr>
+      <tr><td>13</td><td>撒哈拉寫成「世界最大的沙漠」不加條件</td><td>撒哈拉是「世界最大的熱沙漠」；若計入南極與北極寒漠，它是世界第三大沙漠</td></tr>
+      <tr><td>14</td><td>尼羅河長度寫死一個數字</td><td>標準量測值約 6,650 公里；另有衛星量測 7,088 公里之說，且與亞馬孫河的長短之爭未定論，答題以課本數字為準</td></tr>
+      <tr><td>15</td><td>蘇伊士運河連接地中海與印度洋</td><td>蘇伊士運河連接地中海與紅海（1869 年通航）；巴拿馬運河才連接太平洋與大西洋（第五冊）</td></tr>
+      <tr><td>16</td><td>西亞與北非全境都是沙漠氣候</td><td>以熱帶沙漠氣候為主沒錯，但地中海沿岸是地中海型氣候（夏乾冬雨），高原山區溫差大</td></tr>
+      <tr><td>17</td><td>伊斯蘭教五功背錯或漏項</td><td>五功：念、禮、齋、課、朝；經典是《古蘭經》；禁食豬肉、禁酒</td></tr>
+      <tr><td>18</td><td>遜尼派與什葉派分布寫反</td><td>遜尼派為多數；什葉派集中於伊朗、伊拉克等地</td></tr>
+      <tr><td>19</td><td>耶路撒冷只寫成伊斯蘭教聖地</td><td>耶路撒冷是猶太教、基督教、伊斯蘭教三大宗教的聖地</td></tr>
+      <tr><td>20</td><td>以色列建國寫成 1947 年</td><td>1947 年是聯合國分治決議；以色列建國是 1948 年 5 月 14 日</td></tr>
+      <tr><td>21</td><td>OPEC 成員國數寫死</td><td>OPEC 1960 年成立、創始 5 國、總部維也納是定數；現有會員國數因進出變動頻繁（安哥拉 2024 年退出後約 11–12 國），不要背死一個數字，見紅線清單</td></tr>
+      <tr><td>22</td><td>石油只寫「西亞產油」，忽略北非</td><td>北非的利比亞、阿爾及利亞也是重要產油國；OPEC 創始國含委內瑞拉（南美洲），不是只有西亞國家</td></tr>
+      <tr><td>23</td><td>水資源衝突只想到石油</td><td>西亞北非水比油更稀缺：幼發拉底河、底格里斯河、約旦河、尼羅河的水權都是爭議點</td></tr>
+      <tr><td>24</td><td>阿拉伯之春寫成只發生在埃及</td><td>阿拉伯之春 2010 年底自突尼西亞開始，蔓延至埃及、利比亞、敘利亞等多國</td></tr>
+      <tr><td>25</td><td>漠南非洲寫成「全非洲」</td><td>漠南非洲是撒哈拉以南，不含北非五國（埃及、利比亞、突尼西亞、阿爾及利亞、摩洛哥）</td></tr>
+      <tr><td>26</td><td>吉力馬札羅山寫到北非或寫錯高度</td><td>吉力馬札羅山在坦尚尼亞（東非），海拔 5,895 公尺，是非洲最高峰</td></tr>
+      <tr><td>27</td><td>維多利亞湖寫成世界最大淡水湖</td><td>維多利亞湖是非洲最大的湖、世界第二大淡水湖；世界最大淡水湖是北美蘇必略湖（第五冊）</td></tr>
+      <tr><td>28</td><td>剛果雨林寫成世界最大雨林</td><td>剛果雨林是世界第二大熱帶雨林，僅次於亞馬孫雨林；剛果河是非洲第二長河，僅次於尼羅河</td></tr>
+      <tr><td>29</td><td>漠南非洲氣候帶寫成「愈往南愈熱」</td><td>漠南非洲氣候帶以赤道為中心南北對稱：雨林—莽原—沙漠，南端還有地中海型氣候</td></tr>
+      <tr><td>30</td><td>公平貿易寫成「免費援助」或「慈善捐款」</td><td>公平貿易是以保證收購價向小農收購，讓生產者獲得合理報酬的貿易制度，不是捐款；非洲聯盟（AU）2002 年成立、總部阿迪斯阿貝巴，不要與 SAARC、東協混淆</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 960 330" role="img" aria-label="四大區域組織時間軸：OPEC 1960 年、東協 1967 年、SAARC 1985 年、非洲聯盟 2002 年">
+      <line x1="60" y1="150" x2="910" y2="150" stroke="#43564e" stroke-width="4"/>
+      <polygon points="910,150 890,140 890,160" fill="#43564e"/>
+      <circle cx="150" cy="150" r="14" fill="#bc5227"/>
+      <text x="150" y="105" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">OPEC</text>
+      <text x="150" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">1960 年</text>
+      <text x="150" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">協調油價</text>
+      <text x="150" y="195" text-anchor="middle" font-size="13" fill="#43564e">現有會員國數</text>
+      <text x="150" y="215" text-anchor="middle" font-size="13" fill="#43564e">待查證</text>
+      <circle cx="380" cy="150" r="14" fill="#0d6e63"/>
+      <text x="380" y="105" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">東協</text>
+      <text x="380" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">1967 年</text>
+      <text x="380" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">10 國</text>
+      <circle cx="610" cy="150" r="14" fill="#2b5f8a"/>
+      <text x="610" y="105" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">SAARC</text>
+      <text x="610" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">1985 年</text>
+      <text x="610" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">8 國</text>
+      <circle cx="840" cy="150" r="14" fill="#a97b12"/>
+      <text x="840" y="105" text-anchor="middle" font-size="15" font-weight="900" fill="#1c2b26">非洲聯盟</text>
+      <text x="840" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">2002 年</text>
+      <text x="840" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2b26">55 國</text>
+      <text x="840" y="195" text-anchor="middle" font-size="13" fill="#43564e">非洲統一組織</text>
+      <text x="840" y="215" text-anchor="middle" font-size="13" fill="#43564e">1963 年（前身）</text>
+      <text x="480" y="290" text-anchor="middle" font-size="13" fill="#43564e">注意順序：OPEC（1960）比東協（1967）早——時間軸照年份排，不照課次排</text>
+    </svg>
+    <figcaption>圖 9：四大區域組織時間軸。四個組織、四個年份、四個成員數（OPEC 只記定數：1960 年成立、創始 5 國、總部維也納；現有會員國數待查證，不背死數字）。</figcaption>
+  </figure>
+</section>
+
+<section id="flips">
+  <div class="sec-head"><span class="kicker">提取練習 ・ FLIP CARDS</span><h2>翻牌卡 30 張：先想，再翻</h2></div>
+  <p>每課 5 張，共 30 張。先在心裡說出答案，再點卡片翻面對照——「先想再翻」就是提取練習，比重讀課本有效得多。翻牌卡刻意覆蓋測驗沒測到的核心點（聖母峰、維多利亞湖、阿拉伯之春、女性駕車、遜尼／什葉、單一出口商品、農產品加工等），兩邊合起來才是全冊。</p>
+  <div class="flipgrid" id="flipgrid"></div>
+</section>
+
+<section id="quiz">
+  <div class="sec-head"><span class="kicker">提取練習 ・ QUIZ</span><h2>測驗 60 題：每課 10 題，逐字取自題庫</h2></div>
+  <p>60 題全部逐字取自第四冊題庫（684 題），按題庫編號順序出題、不洗牌；答題後立刻看詳解與知識點。題型混合觀念陷阱 33 題、地圖判讀 12 題、圖表判讀 11 題、跨章綜合 4 題；「何者正確」40 題、「何者錯誤」20 題；答案分布 A、B、C、D 各 15 題。題幹中「」「」開頭的判讀題照題庫原文保留，練習時請自己對照課本地圖與圖表找線索。</p>
+  <div class="quizbox">
+    <p class="small" id="qcount"></p>
+    <div class="progress"><div class="bar" id="qbar"></div></div>
+    <div id="qarea"></div>
+    <div class="feedback" id="qfb"></div>
+    <div id="qresult"></div>
+    <div class="btn-row">
+      <button type="button" class="btn" id="qnext" style="display:none">下一題</button>
+      <button type="button" class="btn btn-sub" id="qrestart">重新開始（重置路徑）</button>
+    </div>
+  </div>
+</section>
+
+<section id="coding">
+  <div class="sec-head"><span class="kicker">編碼活動 ・ ENCODING</span><h2>編碼活動：把「看過」變成「記得」</h2></div>
+  <p>以下 6 個活動任選 3 個做完（每個都有計時）。最短組合：活動 2（10 分）＋活動 5（10 分）＋活動 3（12 分）＝32 分鐘；最完整組合：活動 1（15 分）＋活動 4（15 分）＋活動 6（12 分）＝42 分鐘。</p>
+  <div class="actgrid">
+    <div class="act"><h3>活動 1：默畫六站路徑圖</h3><p>合上頁面，憑記憶畫出六站路徑（麻六甲→印度→波斯灣→撒哈拉→東非→開普敦）與每站一句因果，再打開第 1 站對照補漏。畫不出的站就是沒編碼成功的站。</p><p class="time">15 分鐘</p></div>
+    <div class="act"><h3>活動 2：自編一條口訣</h3><p>挑最容易混的一組配對（例如印度河／恆河注入海域、東協／SAARC／非盟的成立年與成員數、撒哈拉「熱」沙漠的「熱」字），自己編一句有押韻或畫面的口訣，寫在課本空白處。自己編的比背現成的記得久。</p><p class="time">10 分鐘</p></div>
+    <div class="act"><h3>活動 3：對比表遮蓋自問</h3><p>遮住任一張對比表的右欄，只看左欄說出內容；說錯的格子圈起來，隔天再測一次。優先遮表 B-1（季風）、表 E-2（氣候帶對稱）、表 F-1（殖民地式經濟）。</p><p class="time">12 分鐘</p></div>
+    <div class="act"><h3>活動 4：故事接龍口述</h3><p>用每站的生動圖像（兩隻手、三層蛋糕、沙漠綠洲、三把鑰匙、赤道鏡子、可可天平），從第 1 站一路口述到第 6 站，中間卡住就回該站重看圖像再接下去，直到能一口氣講完。</p><p class="time">15 分鐘</p></div>
+    <div class="act"><h3>活動 5：陷阱改錯練習</h3><p>把紅線句故意改錯一句（例如把「世界最大的熱沙漠」改成「世界最大的沙漠」、把「1947 年分治決議」改成「1947 年以色列建國」、把「地理 11 國」改成「東南亞只有 10 國」），再自己抓出錯在哪、正確寫法是什麼。能出題改錯，就不會被題目騙。</p><p class="time">10 分鐘</p></div>
+    <div class="act"><h3>活動 6：地圖指認快問快答</h3><p>對著圖 2（東南亞）、圖 3（南亞）、圖 4（西亞北非）、圖 7（漠南非洲氣候帶），隨手指一個區塊，3 秒內說出它的地形、氣候或產業招牌；慢的區塊標記起來重練。</p><p class="time">12 分鐘</p></div>
+  </div>
+
+  <h3 style="margin-top:26px">為什麼追問鏈 3 條（把「背起來」變「想得通」）</h3>
+  <div class="why">
+    <h3>追問鏈 1：東南亞為什麼能靠代工崛起？</h3>
+    <p class="step">為什麼東南亞能承接代工？<span class="arrow"> → </span>因為有低廉勞力與優惠政策，外資設廠做紡織、成衣、電子組裝。</p>
+    <p class="step">為什麼外資願意來？<span class="arrow"> → </span>因為勞力便宜、政策優惠，設廠能帶動出口與就業。</p>
+    <p class="step">那為什麼不是永遠靠代工就好？<span class="arrow"> → </span>因為農礦出口導向、受國際價格波動大，基礎建設不足、城鄉差距還在；所以要靠東協區域結盟提升談判力。</p>
+  </div>
+  <div class="why">
+    <h3>追問鏈 2：西亞與北非為什麼水比油更稀缺？</h3>
+    <p class="step">為什麼這裡缺水？<span class="arrow"> → </span>因為以乾燥氣候為主，副熱帶高壓籠罩，河流稀少且多為內流河。</p>
+    <p class="step">為什麼水會變成紛爭？<span class="arrow"> → </span>因為幼發拉底河、底格里斯河上游一築壩，下游（土耳其、敘利亞、伊拉克）就沒水；約旦河、尼羅河的水權也是爭議點。</p>
+    <p class="step">所以紛爭只有宗教原因嗎？<span class="arrow"> → </span>不是。宗教、族群、資源三股力量交織：以阿衝突是宗教，庫德族是族群，石油與水是資源——三類成因要分開答。</p>
+  </div>
+  <div class="why">
+    <h3>追問鏈 3：漠南非洲為什麼資源豐富卻貧窮？</h3>
+    <p class="step">為什麼礦產豐富還會窮？<span class="arrow"> → </span>因為窮的原因不是資源不足，是殖民時期定型的單一出口結構：只賣初級產品，價格由國際市場決定。</p>
+    <p class="step">為什麼單一出口會一直窮？<span class="arrow"> → </span>因為貿易條件長期不利（賣的便宜、買的貴、入超常見），加工與銷售的利潤被跨國企業拿走，生產國只拿到微薄收購價。</p>
+    <p class="step">公平貿易怎麼解？<span class="arrow"> → </span>用保證收購價直接向小農買咖啡、可可、香蕉，減少中間剝削；但單靠援助不夠，還要農產品加工、基礎建設、教育與治理，主導權回到非洲人自己手上。</p>
+  </div>
+
+  <h3 style="margin-top:26px">自問任務（做完一輪，逐項自問，共 8 項）</h3>
+  <ul class="checks">
+    <li>我能不看頁面，依序說出六站站名與每站一句因果嗎？</li>
+    <li>我能說出東南亞地理 11 國與東協 10 國的差別、東協三個數字（1967、10 國、2015 年經濟共同體）嗎？</li>
+    <li>我能說出南亞季風方向（夏西南、冬東北）與雨季稻、旱季麥的配對，並說出印度河、恆河各注入哪個海嗎？</li>
+    <li>我能正確說出撒哈拉是世界最大的「熱」沙漠、尼羅河是世界最長的河流（約 6,650 公里）嗎？</li>
+    <li>我能背出伊斯蘭教五功（念、禮、齋、課、朝），並分清遜尼派（多數）與什葉派（伊朗、伊拉克）的分布嗎？</li>
+    <li>我能說出以阿衝突時間線（1947 年分治決議、1948 年建國）與 OPEC 三個定數（1960 年、創始 5 國、總部維也納）嗎？</li>
+    <li>我能由赤道向南背出漠南非洲氣候帶的對稱順序（雨林—莽原—沙漠—南端地中海型），並說出維多利亞湖與剛果雨林的「第二」嗎？</li>
+    <li>我能說出殖民地式經濟的定義、公平貿易的定義（保證收購價，不是捐款），以及非洲聯盟三個數字（2002、阿迪斯阿貝巴、55 國）嗎？</li>
+  </ul>
+
+  <h3 style="margin-top:26px">紅線自查（看到這些寫法先警覺）</h3>
+  <div class="redline">
+    <p>「東南亞只有 10 國」錯——地理 11 國、東協 10 國；「東協 2015 年成立」錯——1967 年成立，2015 年底是經濟共同體；「印度還是世界第二人口大國」錯——2023 年已超越中國；「夏季東北季風帶來雨水」錯——夏季是西南季風；「印度河注入孟加拉灣」錯——印度河注入阿拉伯海；「撒哈拉是世界最大的沙漠」錯——要加「熱」字；「蘇伊士運河連接地中海與印度洋」錯——連接地中海與紅海；「以色列 1947 年建國」錯——1947 年是分治決議，建國是 1948 年；「OPEC 現有會員國數背死一個數字」錯——待查證，不寫死；「維多利亞湖是世界最大淡水湖」錯——是非洲最大、世界第二大；「剛果雨林是世界最大雨林」錯——是世界第二大；「公平貿易是免費援助」錯——是保證收購價的貿易制度；「非洲聯盟 1963 年成立」錯——1963 年是前身非洲統一組織，非洲聯盟是 2002 年。</p>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="sec-head"><span class="kicker">衝刺計畫 ・ SPRINT PLAN</span><h2>會考衝刺計畫：五階段</h2></div>
+  <p>會考在 2027 年 5 月 15 日。第四冊是八年級下學期的內容，寒假（考前 16–12 週）是第四冊總複習的關鍵期；以下計畫以「輪」為單位排進各階段，每個階段標明必做與選做的分鐘數。計畫裡提到的每一張表、每一節，都在本頁找得到。</p>
+
+  <div class="phase">
+    <h3>階段一：基礎重建（考前 16–12 週，寒假） <span class="ph-total">必做 150 分鐘＋選做 37 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做</h4><ul>
+        <li>六站因果鏈精讀＋默畫路徑 <span class="min">60 分鐘</span></li>
+        <li>翻牌卡 30 張做兩輪 <span class="min">60 分鐘</span></li>
+        <li>9 張 SVG 圖逐張口述重點 <span class="min">30 分鐘</span></li>
+      </ul></div>
+      <div class="col"><h4>選做</h4><ul>
+        <li>編碼活動任選 3 個（活動 1＋2＋3＝15＋10＋12） <span class="min">37 分鐘</span></li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="phase">
+    <h3>階段二：分課刷題（考前 11–8 週） <span class="ph-total">必做 180 分鐘＋選做 25 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做</h4><ul>
+        <li>本頁測驗 L1、L2 共 20 題＋看詳解 <span class="min">50 分鐘</span></li>
+        <li>本頁測驗 L3、L4 共 20 題＋看詳解 <span class="min">50 分鐘</span></li>
+        <li>本頁測驗 L5、L6 共 20 題＋看詳解 <span class="min">50 分鐘</span></li>
+        <li>錯題回組塊重讀並重做 <span class="min">30 分鐘</span></li>
+      </ul></div>
+      <div class="col"><h4>選做</h4><ul>
+        <li>為什麼追問鏈 3 條口述練習 <span class="min">25 分鐘</span></li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="phase">
+    <h3>階段三：跨冊綜合（考前 7–4 週） <span class="ph-total">必做 150 分鐘＋選做 30 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做</h4><ul>
+        <li>全冊對照總表（G-1）＋跨章連結表（G-2）自問 <span class="min">40 分鐘</span></li>
+        <li>題型攻略五節逐節演練 <span class="min">50 分鐘</span></li>
+        <li>歷屆圖表判讀題練習（113–115 年角度） <span class="min">40 分鐘</span>＋會考出題角度提示（G-3）對照 <span class="min">20 分鐘</span></li>
+      </ul></div>
+      <div class="col"><h4>選做</h4><ul>
+        <li>自問任務 8 項全套檢核 <span class="min">30 分鐘</span></li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="phase">
+    <h3>階段四：考前衝刺（考前 2 週） <span class="ph-total">必做 130 分鐘＋選做 15 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做</h4><ul>
+        <li>易錯陷阱 30 條＋紅線自查快速掃描 <span class="min">45 分鐘</span></li>
+        <li>本頁測驗 60 題限時重測 <span class="min">60 分鐘</span></li>
+        <li>錯題最後掃描，只看詳解與知識點 <span class="min">25 分鐘</span></li>
+      </ul></div>
+      <div class="col"><h4>選做</h4><ul>
+        <li>六站口訣總複誦（鏈上口訣） <span class="min">15 分鐘</span></li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="phase">
+    <h3>階段五：考前三天 <span class="ph-total">必做 60 分鐘＋選做 10 分鐘</span></h3>
+    <div class="cols">
+      <div class="col"><h4>必做</h4><ul>
+        <li>只看因果鏈路徑圖（圖 1）＋陷阱表，不學新東西 <span class="min">30 分鐘</span></li>
+        <li>翻牌卡 30 張快速輪 <span class="min">30 分鐘</span></li>
+      </ul></div>
+      <div class="col"><h4>選做</h4><ul>
+        <li>故事版口述全冊主線一遍（六站圖像接龍） <span class="min">10 分鐘</span></li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="tblwrap">
+  <table class="cmp">
+    <caption>五階段分鐘數合計</caption>
+    <thead><tr><th>階段</th><th>必做</th><th>選做</th></tr></thead>
+    <tbody>
+      <tr><td>一：基礎重建</td><td>150</td><td>37</td></tr>
+      <tr><td>二：分課刷題</td><td>180</td><td>25</td></tr>
+      <tr><td>三：跨冊綜合</td><td>150</td><td>30</td></tr>
+      <tr><td>四：考前衝刺</td><td>130</td><td>15</td></tr>
+      <tr><td>五：考前三天</td><td>60</td><td>10</td></tr>
+      <tr><td><strong>合計</strong></td><td><strong>670</strong></td><td><strong>117</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="totalbar"><span class="grand">總計 787 分鐘</span>＝必做 670 分鐘＋選做 117 分鐘。必做做完是基本盤，選做是把手感磨到考場能直接提取的加分項。</div>
+</section>
+
+<section id="strategy">
+  <div class="sec-head"><span class="kicker">題型攻略 ・ STRATEGY</span><h2>題型攻略 5 節</h2></div>
+  <p>113–115 年會考社會科每年 54 題，地理約 15–20 題，約六成附地圖、統計圖表或衛星影像；第四冊題常給一張地圖或氣候圖，問成因或影響，只背結論不夠，要練「看圖找線索」。以下五節的例題題號都指第四冊題庫編號（Q1–Q684）。</p>
+
+  <div class="strat">
+    <h3>一、觀念陷阱題</h3>
+    <p><span class="lbl">辨識特徵：</span>題幹看似正確，選項藏一個詞的差別（最大／之一、全部／多數、注入海域、成立年份、建國年份）。</p>
+    <p><span class="lbl">解題步驟：</span>1. 圈出選項的限定詞（全部、都、只、最、第一）；2. 逐字對照精華檔易錯陷阱表 30 條；3. 先找最可疑的絕對化表述；4. 用反例驗證。</p>
+    <p><span class="lbl">檢查清單：</span><label class="chk"><input type="checkbox">限定詞圈起來了</label>　<label class="chk"><input type="checkbox">對過陷阱表</label>　<label class="chk"><input type="checkbox">絕對化表述有反例嗎</label>　<label class="chk"><input type="checkbox">正確表述的條件完整嗎</label></p>
+    <p><span class="lbl">常見錯誤：</span>看到熟悉詞就選；忽略「之一」「熱沙漠」「約」等條件；把「東南亞 11 國」與「東協 10 國」混淆；把 1947 年分治決議當成以色列建國年；把 2015 年經濟共同體當成東協成立年。</p>
+    <p><span class="lbl">例題題號索引：</span>各章每核心事實第 1 問（V1），如 Q1、Q4、Q7；反向第 3 問（V3）如 Q3、Q6、Q9。（題號指題庫編號）</p>
+  </div>
+
+  <div class="strat">
+    <h3>二、圖表判讀題</h3>
+    <p><span class="lbl">辨識特徵：</span>題目附地圖、氣候圖、統計圖或表格，問成因、分布或影響；113–115 年地理題約六成附圖。</p>
+    <p><span class="lbl">解題步驟：</span>1. 先看圖名、圖例、座標與單位；2. 找出圖中最高／最低、集中／分散的規律；3. 用課本成因解釋規律；4. 對照選項，圖上沒有的不要腦補。</p>
+    <p><span class="lbl">檢查清單：</span><label class="chk"><input type="checkbox">圖名圖例看過了</label>　<label class="chk"><input type="checkbox">規律用一句話說得出來</label>　<label class="chk"><input type="checkbox">成因能對上課本</label>　<label class="chk"><input type="checkbox">選項有圖上依據</label></p>
+    <p><span class="lbl">常見錯誤：</span>只背結論不看圖；把圖例看反；把季風風向讀反（夏季西南、冬季東北）；把氣候帶對稱順序讀反。</p>
+    <p><span class="lbl">例題題號索引：</span>各章每核心事實第 2 問（V2），如 Q2、Q5、Q8；跨章圖表題如 Q614、Q617、Q620。</p>
+  </div>
+
+  <div class="strat">
+    <h3>三、數字與年份題</h3>
+    <p><span class="lbl">辨識特徵：</span>題目考年份、高度、面積、會員國數等數字，選項只差一個數字。</p>
+    <p><span class="lbl">解題步驟：</span>1. 圈出題目給的數字與單位；2. 先寫出課本數字再對選項；3. 區分「成立年」與「共同體／組織更替年」；4. 待查證的數字不要硬背，改記定性概念。</p>
+    <p><span class="lbl">檢查清單：</span><label class="chk"><input type="checkbox">數字與單位圈起來了</label>　<label class="chk"><input type="checkbox">課本數字寫對了</label>　<label class="chk"><input type="checkbox">成立年與更替年分清楚了</label>　<label class="chk"><input type="checkbox">待查證數字沒有硬背</label></p>
+    <p><span class="lbl">常見錯誤：</span>東協 1967 年寫成 2015 年；SAARC 1985 年與東協混淆；非洲聯盟 2002 年寫成 1963 年（那是前身非洲統一組織）；聖母峰只寫 8,848 公尺就否定 8,848.86 公尺；尼羅河長度寫死衛星量測的那個較長數字；OPEC 現有會員國數背死一個數字。</p>
+    <p><span class="lbl">例題題號索引：</span>L1 東協題 Q82–Q90；L2 SAARC 題 Q163–Q168、Q199–Q201；L4 OPEC 題 Q331–Q339；L6 非洲聯盟題 Q580–Q588。</p>
+  </div>
+
+  <div class="strat">
+    <h3>四、跨章綜合題</h3>
+    <p><span class="lbl">辨識特徵：</span>題目同時用到兩課以上概念作比較（季風、殖民、宗教、初級產品出口、區域組織），每章最後 12 題＋全冊跨章 72 題。</p>
+    <p><span class="lbl">解題步驟：</span>1. 拆題：題目涉及哪兩課？2. 各寫一句課本事實；3. 比較相同點與不同點；4. 選「兩邊都對」的選項，單邊對的先排除。</p>
+    <p><span class="lbl">檢查清單：</span><label class="chk"><input type="checkbox">涉及的課都列出來了</label>　<label class="chk"><input type="checkbox">每課一句事實寫對了</label>　<label class="chk"><input type="checkbox">相同／不同分清楚了</label>　<label class="chk"><input type="checkbox">選項兩邊都檢查過</label></p>
+    <p><span class="lbl">常見錯誤：</span>只記一課就作答；把兩課的代表混淆（湄公河 vs 恆河注入海域、剛果雨林 vs 亞馬孫雨林排名、維多利亞湖 vs 蘇必略湖排名）；用一課的結論套另一課。</p>
+    <p><span class="lbl">例題題號索引：</span>每章最後 12 題（L1 Q91–Q102、L2 Q193–Q204、L3 Q295–Q306、L4 Q397–Q408、L5 Q499–Q510、L6 Q601–Q612）；全冊跨章 Q613–Q684。</p>
+  </div>
+
+  <div class="strat">
+    <h3>五、地圖判讀題</h3>
+    <p><span class="lbl">辨識特徵：</span>題目給簡圖、位置描述或河流走向，問方位、順序或位置重要性。</p>
+    <p><span class="lbl">解題步驟：</span>1. 先定方位（上北下南、左西右東）；2. 按順序讀（由西向東、由北向南、由上游到下游）；3. 標出關鍵點（海峽、運河、河流注入海域、聖城）；4. 位置決定功能，再選答案。</p>
+    <p><span class="lbl">檢查清單：</span><label class="chk"><input type="checkbox">方位定好了</label>　<label class="chk"><input type="checkbox">順序讀對了</label>　<label class="chk"><input type="checkbox">關鍵點標出來了</label>　<label class="chk"><input type="checkbox">位置與功能連起來了</label></p>
+    <p><span class="lbl">常見錯誤：</span>方位顛倒；河流注入海域寫反（印度河→阿拉伯海、恆河→孟加拉灣）；把麻六甲海峽連接的兩洋寫反；把蘇伊士運河連接的兩海寫反；把庫德族分布寫成單一國家。</p>
+    <p><span class="lbl">例題題號索引：</span>各章 V2 地圖情境題（偶數題號的 V2），如 Q5、Q11；跨章地圖題如 Q615、Q623、Q629。</p>
+  </div>
+</section>
+
+<footer>
+  <p>康軒版地理第四冊 L1–L6 全冊高效記憶版｜116 年國中教育會考總複習（社會科 2027 年 5 月 15 日）。內容依據第四冊事實來源整理：六站因果鏈、組塊 A–F＋備份組塊 G、翻牌卡 30 張、測驗 60 題（逐字取自 684 題題庫）。三項待查證（OPEC 現有會員國數、波斯灣石油蘊藏量占比、泰國／越南稻米出口排名）全頁不寫成固定答案。範圍為推斷，教師公告為準。</p>
+</footer>
+
+</div>
+<script>
+var FLIPS = [{"lesson": "L1 東南亞", "q": "麻六甲海峽連接哪兩個洋？新加坡為什麼扼其要衝？", "a": "連接印度洋與太平洋（經南海）；新加坡扼其要衝，以轉口貿易、金融、航運發展為區域經貿中心，人均所得東南亞最高。"}, {"lesson": "L1 東南亞", "q": "地理上的東南亞有幾國？東協有幾國？差在哪一國？", "a": "地理 11 國（中南半島 5 國＋馬來群島 6 國）；東協 10 國，不含東帝汶。口訣：地理十一、東協十，東帝汶在門外等。"}, {"lesson": "L1 東南亞", "q": "湄公河是東南亞最長的河流，流經哪六國？注入哪個海？", "a": "流經中、緬、寮、泰、柬、越六國，注入南海。口訣：湄公串六國，中緬寮泰柬越。"}, {"lesson": "L1 東南亞", "q": "東南亞的氣候有哪兩型？各分布在哪裡？", "a": "赤道附近熱帶雨林氣候（終年高溫多雨）；中南半島內陸熱帶季風氣候（有乾濕季）。口訣：雨林終年雨，季風有乾濕。"}, {"lesson": "L1 東南亞", "q": "東協三個必背數字：成立年、創始國數、現有會員國數？經濟共同體是哪一年？", "a": "1967 年 8 月 8 日曼谷宣言成立，創始 5 國，現有 10 個會員國；2015 年底成立東協經濟共同體（AEC）。2015 年是共同體，不是東協本身。"}, {"lesson": "L2 南亞", "q": "南亞夏季吹什麼風？冬季吹什麼風？方向與雨量各是什麼？", "a": "夏季西南季風（海洋→陸地，帶來豐沛雨水）；冬季東北季風（陸地→海洋，乾燥少雨）。口訣：夏西南、冬東北，夏雨冬乾要分得。"}, {"lesson": "L2 南亞", "q": "聖母峰有多高？是世界第幾高峰？", "a": "8,848.86 公尺（2020 年中尼共同測量公布），世界最高峰。課本若寫 8,848 公尺是約數，兩者不要互相否定。"}, {"lesson": "L2 南亞", "q": "印度河與恆河各注入哪個海？", "a": "印度河注入阿拉伯海；恆河注入孟加拉灣。口訣：印度河阿拉伯、恆河孟加拉。"}, {"lesson": "L2 南亞", "q": "印度人口與產業的兩個「第一」是什麼？邦加羅爾為什麼叫「印度矽谷」？", "a": "印度 2023 年超越中國，成為世界人口最多的國家（約 14.29 億）；邦加羅爾承接歐美軟體外包，有「印度矽谷」之稱。口訣：二三超中人口一，班加羅爾印度矽谷。"}, {"lesson": "L2 南亞", "q": "SAARC 三個必背數字與總部？為什麼合作成效有限？", "a": "1985 年 12 月 8 日成立，創始 7 國，2007 年阿富汗加入後現有 8 國，總部在尼泊爾加德滿都；印度與巴基斯坦長期對立（喀什米爾爭議），合作成效有限。"}, {"lesson": "L3 西亞與北非的自然環境與文化", "q": "西亞與北非是「三洲五海之地」，三洲與五海各是什麼？蘇伊士運河連接哪兩海？", "a": "三洲：亞、歐、非；五海：地中海、紅海、阿拉伯海、黑海、裏海；蘇伊士運河 1869 年通航，連接地中海與紅海。"}, {"lesson": "L3 西亞與北非的自然環境與文化", "q": "撒哈拉沙漠的正確說法是什麼？面積多大？", "a": "世界最大的「熱」沙漠，約 920 萬平方公里，約占非洲三分之一；計入南極、北極寒漠後它是世界第三大沙漠。「熱」字不能省。"}, {"lesson": "L3 西亞與北非的自然環境與文化", "q": "尼羅河是哪一種「最長」？長度寫多少？由哪兩條河匯流？", "a": "世界最長的河流，標準量測值約 6,650 公里，由白尼羅河與青尼羅河匯流，注入地中海。答題以課本數字為準。"}, {"lesson": "L3 西亞與北非的自然環境與文化", "q": "伊斯蘭教五功是哪五功？經典與飲食禁忌是什麼？", "a": "五功：念、禮、齋、課、朝；經典為《古蘭經》；禁食豬肉、禁酒。口訣：五功念禮齋課朝。"}, {"lesson": "L3 西亞與北非的自然環境與文化", "q": "遜尼派與什葉派的分布怎麼分？分歧源於什麼？", "a": "遜尼派為多數；什葉派集中於伊朗、伊拉克等地；分歧源於先知繼承人問題。口訣：遜尼多數、什葉伊伊（伊朗、伊拉克）。"}, {"lesson": "L4 西亞與北非的動盪與展望", "q": "以阿衝突時間線：1947 年與 1948 年各發生什麼事？耶路撒冷是誰的聖地？", "a": "1947 年聯合國通過巴勒斯坦分治決議（第 181 號決議）；1948 年 5 月 14 日以色列建國，隨即爆發第一次以阿戰爭；耶路撒冷是猶太教、基督教、伊斯蘭教三大宗教聖地。"}, {"lesson": "L4 西亞與北非的動盪與展望", "q": "庫德族是什麼？分布在哪裡？", "a": "西亞人數最多的無國家民族，分布於土耳其、伊拉克、伊朗、敘利亞交界山區，爭取自治與建國。口訣：庫德四國交界山、無國家民族人最多。"}, {"lesson": "L4 西亞與北非的動盪與展望", "q": "OPEC 三個定數是什麼？現有會員國數要怎麼寫？", "a": "1960 年在巴格達成立，創始 5 國（伊朗、伊拉克、科威特、沙烏地阿拉伯、委內瑞拉），總部在維也納，宗旨是協調產量、穩定油價。現有會員國數待查證，絕不寫死一個數字（安哥拉 2024 年退出後約 11–12 國之間變動）。"}, {"lesson": "L4 西亞與北非的動盪與展望", "q": "西亞北非的水資源衝突有哪四條河？為什麼說「水比油更稀缺」？", "a": "幼發拉底河、底格里斯河（上游築壩影響下游）、約旦河（水源分配）、尼羅河（埃及與上游國家的水權，衣索比亞復興大壩）。河流稀少且多為內流河，水比油更稀缺。"}, {"lesson": "L4 西亞與北非的動盪與展望", "q": "阿拉伯之春從哪裡開始？哪一年？沙烏地阿拉伯女性哪一年可以駕車？", "a": "2010 年底自突尼西亞開始，蔓延至埃及、利比亞、敘利亞等地；沙烏地阿拉伯 2018 年開放女性駕車。"}, {"lesson": "L5 漠南非洲的自然環境與傳統文化", "q": "漠南非洲的範圍是什麼？不含哪五國？", "a": "撒哈拉沙漠以南的非洲，約占非洲面積四分之三；不含北非五國（埃及、利比亞、突尼西亞、阿爾及利亞、摩洛哥）。"}, {"lesson": "L5 漠南非洲的自然環境與傳統文化", "q": "吉力馬札羅山有多高？在哪裡？東非大裂谷是怎麼形成的？", "a": "海拔 5,895 公尺，非洲最高峰，位於坦尚尼亞；東非大裂谷是板塊張裂形成，縱貫東部、湖泊眾多。"}, {"lesson": "L5 漠南非洲的自然環境與傳統文化", "q": "漠南非洲氣候帶由赤道向南的順序是什麼？", "a": "雨林—莽原—沙漠，南端還有地中海型氣候（南非開普敦一帶）。口訣：雨林莽原沙漠、地中海在南端，赤道鏡子兩邊照。"}, {"lesson": "L5 漠南非洲的自然環境與傳統文化", "q": "剛果雨林與剛果河各是「第幾」？", "a": "剛果雨林是世界第二大熱帶雨林（僅次於亞馬孫雨林）；剛果河是非洲第二長河（僅次於尼羅河），流量大、水力豐富。"}, {"lesson": "L5 漠南非洲的自然環境與傳統文化", "q": "維多利亞湖是哪一種「最大」？由哪三國共有？", "a": "非洲最大的湖、世界第二大淡水湖（僅次於北美蘇必略湖），由肯亞、坦尚尼亞、烏干達三國共有；維多利亞湖是白尼羅河源頭。"}, {"lesson": "L6 漠南非洲的發展與挑戰", "q": "什麼是「殖民地式經濟」？", "a": "殖民時期宗主國為取得原料，將殖民地建成單一作物或單一礦產出口經濟（可可、咖啡、花生、棉花、銅、鑽石）；獨立後結構未改，經濟命脈受制於國際市場。"}, {"lesson": "L6 漠南非洲的發展與挑戰", "q": "單一出口依賴造成哪三個後果？", "a": "價格由國際市場決定、波動大；進口工業製品價格高，貿易條件長期不利；入超（進口大於出口）常見。口訣：單一出口、價格別人定；賣的便宜、買的貴，入超常見。"}, {"lesson": "L6 漠南非洲的發展與挑戰", "q": "不公平貿易的機制是什麼？誰拿走利潤？", "a": "已開發國家以關稅與補貼保護本國農業，漠南非洲農產品難以公平競爭；跨國企業掌握加工與銷售利潤，生產國僅得微薄收購價。"}, {"lesson": "L6 漠南非洲的發展與挑戰", "q": "公平貿易是什麼？代表產品有哪些？", "a": "以保證收購價向小農收購咖啡、可可、香蕉等，減少中間剝削，讓生產者獲得合理報酬的貿易制度——不是免費援助或慈善捐款。改善三路口訣：可可變巧克力、加工才有價；公平保證價、標章認產品。"}, {"lesson": "L6 漠南非洲的發展與挑戰", "q": "非洲聯盟三個必背數字與總部？前身是什麼？", "a": "2002 年成立，取代非洲統一組織（OAU，1963 年成立），總部在衣索比亞阿迪斯阿貝巴，現有 55 個會員國。口訣：非盟二〇〇二、阿迪斯阿貝巴五十五國。"}];
+var flipgrid = document.getElementById('flipgrid');
+FLIPS.forEach(function(f){
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'flip'; b.setAttribute('aria-label','翻牌卡：' + f.q);
+  b.innerHTML = '<span class="flip-inner"><span class="face front"><span class="lesson"></span><span class="q"></span><span class="hint">點一下翻面看答案</span></span><span class="face back"><span class="lesson"></span><span class="a"></span><span class="hint">再點一下翻回正面</span></span></span>';
+  b.querySelectorAll('.lesson').forEach(function(el){ el.textContent = f.lesson; });
+  b.querySelector('.q').textContent = f.q;
+  b.querySelector('.a').textContent = f.a;
+  b.addEventListener('click', function(){ b.classList.toggle('flip-on'); });
+  flipgrid.appendChild(b);
+});
+
+var QUIZ = [{"q": 5, "lesson": "L1", "stem": "【圖表判讀】小明看到課本一張與「麻六甲海峽」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "麻六甲海峽是連接大西洋與太平洋的航運要道", "B": "麻六甲海峽是連接印度洋與大西洋的航運要道", "C": "麻六甲海峽位在中南半島內陸，與海運無關", "D": "麻六甲海峽是連接印度洋與太平洋的航運要道", "ans": "D", "expl": "麻六甲海峽連接印度洋與太平洋（經南海），是海上交通要道。其餘選項與事實來源不符，故錯。", "kp": "麻六甲海峽", "type": "圖表判讀"}, {"q": 15, "lesson": "L1", "stem": "下列關於「中南半島五國」的敘述，何者錯誤？", "A": "中南半島 5 國為越南、寮國、柬埔寨、泰國、菲律賓", "B": "中南半島 5 國為越南、寮國、柬埔寨、泰國、緬甸", "C": "馬來群島 6 國為馬來西亞、新加坡、汶萊、印尼、菲律賓、東帝汶", "D": "地理上的東南亞共 11 國", "ans": "A", "expl": "「中南半島 5 國為越南、寮國、柬埔寨、泰國、緬甸」「馬來群島 6 國為馬來西亞、新加坡、汶萊、印尼、菲律賓、東帝汶」「地理上的東南亞共 11 國」三項皆為事實來源所述；「中南半島 5 國為越南、寮國、柬埔寨、泰國、菲律賓」與事實不符，是唯一錯誤的選項，故答案為A。", "kp": "中南半島五國", "type": "觀念陷阱"}, {"q": 26, "lesson": "L1", "stem": "【地圖判讀】小明看到課本一張與「伊洛瓦底江」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "伊洛瓦底江流經泰國", "B": "伊洛瓦底江流經越南", "C": "伊洛瓦底江流經緬甸", "D": "伊洛瓦底江注入地中海", "ans": "C", "expl": "伊洛瓦底江流經緬甸。其餘選項與事實來源不符，故錯。", "kp": "伊洛瓦底江", "type": "地圖判讀"}, {"q": 36, "lesson": "L1", "stem": "下列關於「印尼是群島國家」的敘述，何者錯誤？", "A": "印尼是世界上最大的群島國家", "B": "印尼人口約 2.8 億，是東南亞人口最多的國家", "C": "馬來群島多火山、地震，屬環太平洋火山地震帶", "D": "印尼是世界上最小的群島國家", "ans": "D", "expl": "「印尼是世界上最大的群島國家」「印尼人口約 2.8 億，是東南亞人口最多的國家」「馬來群島多火山、地震，屬環太平洋火山地震帶」三項皆為事實來源所述；「印尼是世界上最小的群島國家」與事實不符，是唯一錯誤的選項，故答案為D。", "kp": "印尼是群島國家", "type": "觀念陷阱"}, {"q": 70, "lesson": "L1", "stem": "下列關於「代工產業的種類」的敘述，何者正確？", "A": "東南亞承接的勞力密集產業包括紡織、成衣、電子組裝", "B": "東南亞承接的代工產業只有重工業煉鋼", "C": "東南亞承接的代工產業只有石油開採", "D": "東南亞完全沒有承接任何代工產業", "ans": "A", "expl": "東南亞承接的勞力密集產業包括紡織、成衣、電子組裝。其餘選項與事實來源不符，故錯。", "kp": "代工產業的種類", "type": "觀念陷阱"}, {"q": 80, "lesson": "L1", "stem": "【地圖判讀】小明看到課本一張與「新加坡的人均所得」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "新加坡人均所得為東南亞最高", "B": "新加坡人均所得為東南亞最低", "C": "新加坡人均所得與東南亞各國完全相同", "D": "新加坡的人均所得在東南亞排名最後一名", "ans": "A", "expl": "新加坡人均所得為東南亞最高。其餘選項與事實來源不符，故錯。", "kp": "新加坡的人均所得", "type": "地圖判讀"}, {"q": 82, "lesson": "L1", "stem": "下列關於「東協的成立」的敘述，何者正確？", "A": "東協於 1967 年 8 月 8 日以曼谷宣言成立，創始國為印尼、馬來西亞、菲律賓、新加坡、泰國", "B": "東協於 2015 年成立", "C": "東協於 1945 年成立", "D": "東協創始國只有印尼與泰國兩國", "ans": "A", "expl": "東協於 1967 年 8 月 8 日以曼谷宣言成立，創始國為印尼、馬來西亞、菲律賓、新加坡、泰國。其餘選項與事實來源不符，故錯。", "kp": "東協的成立", "type": "觀念陷阱"}, {"q": 86, "lesson": "L1", "stem": "【地圖判讀】小明看到課本一張與「東協的會員國」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "東協現有 11 個會員國", "B": "東協現有 5 個會員國", "C": "東協現有 10 個會員國", "D": "東協現有 15 個會員國", "ans": "C", "expl": "東協現有 10 個會員國。其餘選項與事實來源不符，故錯。", "kp": "東協的會員國", "type": "地圖判讀"}, {"q": 91, "lesson": "L1", "stem": "下列關於「麻六甲海峽與新加坡」的敘述，何者正確？", "A": "麻六甲海峽連接大西洋與太平洋，新加坡扼其要衝", "B": "麻六甲海峽連接印度洋與太平洋，新加坡扼其要衝，以轉口貿易、金融、航運發展為區域經貿與金融中心", "C": "新加坡以農業出口為主要產業", "D": "麻六甲海峽位在中南半島內陸、與海運無關", "ans": "B", "expl": "麻六甲海峽連接印度洋與太平洋，新加坡扼其要衝，以轉口貿易、金融、航運發展為區域經貿與金融中心。其餘選項與事實來源不符，故錯。", "kp": "麻六甲海峽與新加坡", "type": "觀念陷阱"}, {"q": 99, "lesson": "L1", "stem": "下列關於「東南亞氣候對照」的敘述，何者錯誤？", "A": "赤道附近為熱帶雨林氣候，終年高溫多雨；中南半島內陸為熱帶季風氣候，有明顯乾濕季", "B": "馬來半島、蘇門答臘、婆羅洲位在赤道附近", "C": "東南亞全境都是熱帶雨林氣候、沒有乾濕季", "D": "東南亞全境高溫多雨", "ans": "C", "expl": "「赤道附近為熱帶雨林氣候，終年高溫多雨；中南半島內陸為熱帶季風氣候，有明顯乾濕季」「馬來半島、蘇門答臘、婆羅洲位在赤道附近」「東南亞全境高溫多雨」三項皆為事實來源所述；「東南亞全境都是熱帶雨林氣候、沒有乾濕季」與事實不符，是唯一錯誤的選項，故答案為C。", "kp": "東南亞氣候對照", "type": "跨章綜合"}, {"q": 121, "lesson": "L2", "stem": "下列關於「夏季西南季風」的敘述，何者正確？", "A": "南亞夏季吹東北季風，由陸地吹向海洋，乾燥少雨", "B": "南亞夏季吹西南季風，由陸地吹向海洋，帶來乾燥空氣", "C": "南亞夏季完全沒有季風", "D": "南亞夏季吹西南季風，由海洋吹向陸地，帶來豐沛雨水", "ans": "D", "expl": "南亞夏季吹西南季風，由海洋吹向陸地，帶來豐沛雨水。其餘選項與事實來源不符，故錯。", "kp": "夏季西南季風", "type": "觀念陷阱"}, {"q": 130, "lesson": "L2", "stem": "下列關於「印度河」的敘述，何者正確？", "A": "印度河注入孟加拉灣", "B": "印度河流經印度北部，注入孟加拉灣", "C": "印度河流經巴基斯坦，注入阿拉伯海", "D": "印度河注入地中海", "ans": "C", "expl": "印度河流經巴基斯坦，注入阿拉伯海。其餘選項與事實來源不符，故錯。", "kp": "印度河", "type": "觀念陷阱"}, {"q": 134, "lesson": "L2", "stem": "【地圖判讀】小明看到課本一張與「恆河」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "恆河流經印度北部，注入孟加拉灣", "B": "恆河注入阿拉伯海", "C": "恆河流經巴基斯坦，注入阿拉伯海", "D": "恆河注入地中海", "ans": "A", "expl": "恆河流經印度北部，注入孟加拉灣。其餘選項與事實來源不符，故錯。", "kp": "恆河", "type": "地圖判讀"}, {"q": 143, "lesson": "L2", "stem": "【圖表判讀】小明看到課本一張與「印度的人口紅利」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "印度人口老化嚴重、勞動力不足", "B": "印度年輕人口多，但對經濟完全沒有幫助", "C": "印度勞動力充足，所以完全沒有就業壓力", "D": "印度人口年輕、勞動力充足，是人口紅利，也是就業壓力", "ans": "D", "expl": "印度人口年輕、勞動力充足，是人口紅利，也是就業壓力。其餘選項與事實來源不符，故錯。", "kp": "印度的人口紅利", "type": "圖表判讀"}, {"q": 150, "lesson": "L2", "stem": "下列關於「邦加羅爾」的敘述，何者錯誤？", "A": "印度邦加羅爾有印度矽谷之稱，承接歐美軟體外包", "B": "印度資訊軟體業與服務業為出口主力", "C": "印度高等教育發達、英語普及", "D": "邦加羅爾是美國矽谷，位在美國加州", "ans": "D", "expl": "「印度邦加羅爾有印度矽谷之稱，承接歐美軟體外包」「印度資訊軟體業與服務業為出口主力」「印度高等教育發達、英語普及」三項皆為事實來源所述；「邦加羅爾是美國矽谷，位在美國加州」與事實不符，是唯一錯誤的選項，故答案為D。", "kp": "邦加羅爾", "type": "觀念陷阱"}, {"q": 163, "lesson": "L2", "stem": "下列關於「南亞區域合作聯盟」的敘述，何者正確？", "A": "南亞區域合作聯盟於 1967 年成立", "B": "南亞區域合作聯盟於 1985 年 12 月 8 日成立，創始 7 國", "C": "南亞區域合作聯盟創始國只有印度與巴基斯坦兩國", "D": "南亞區域合作聯盟總部在印度新德里", "ans": "B", "expl": "南亞區域合作聯盟於 1985 年 12 月 8 日成立，創始 7 國。其餘選項與事實來源不符，故錯。", "kp": "南亞區域合作聯盟", "type": "觀念陷阱"}, {"q": 169, "lesson": "L2", "stem": "下列關於「南亞環境問題的根源」的敘述，何者正確？", "A": "南亞環境問題的根源是人口太少、發展太慢", "B": "南亞環境問題與人口、發展速度完全無關", "C": "南亞人口已經停止成長、環境負荷很小", "D": "南亞環境問題的根源是人口太多、發展太快，環境負荷超過承載力", "ans": "D", "expl": "南亞環境問題的根源是人口太多、發展太快，環境負荷超過承載力。其餘選項與事實來源不符，故錯。", "kp": "南亞環境問題的根源", "type": "觀念陷阱"}, {"q": 184, "lesson": "L2", "stem": "下列關於「南亞的乾旱」的敘述，何者正確？", "A": "南亞旱季缺水乾旱，季風雨量不穩定使水患與乾旱並存", "B": "南亞全年雨量穩定、從不乾旱", "C": "南亞旱季雨水豐沛、完全不缺水", "D": "南亞的乾旱與季風完全無關", "ans": "A", "expl": "南亞旱季缺水乾旱，季風雨量不穩定使水患與乾旱並存。其餘選項與事實來源不符，故錯。", "kp": "南亞的乾旱", "type": "觀念陷阱"}, {"q": 189, "lesson": "L2", "stem": "下列關於「濫伐與過度放牧」的敘述，何者錯誤？", "A": "南亞森林愈砍愈多、土地愈來愈肥沃", "B": "南亞在人口壓力下濫伐森林開墾農地、過度放牧，造成水土流失與土地劣化", "C": "南亞人口多、發展快，環境負荷超過承載力", "D": "恆河受生活污水、工業廢水與宗教活動污染", "ans": "A", "expl": "「南亞在人口壓力下濫伐森林開墾農地、過度放牧，造成水土流失與土地劣化」「南亞人口多、發展快，環境負荷超過承載力」「恆河受生活污水、工業廢水與宗教活動污染」三項皆為事實來源所述；「南亞森林愈砍愈多、土地愈來愈肥沃」與事實不符，是唯一錯誤的選項，故答案為A。", "kp": "濫伐與過度放牧", "type": "觀念陷阱"}, {"q": 201, "lesson": "L2", "stem": "下列關於「南亞區域合作聯盟與印巴對立」的敘述，何者錯誤？", "A": "南亞區域合作聯盟於 1985 年成立，現有 8 個會員國，總部在尼泊爾加德滿都，但印度與巴基斯坦長期對立使合作成效有限", "B": "阿富汗於 2007 年加入南亞區域合作聯盟", "C": "南亞區域合作聯盟於 1967 年成立，有 10 國、總部在新德里", "D": "印度與巴基斯坦長期對立，喀什米爾是爭議點", "ans": "C", "expl": "「南亞區域合作聯盟於 1985 年成立，現有 8 個會員國，總部在尼泊爾加德滿都，但印度與巴基斯坦長期對立使合作成效有限」「阿富汗於 2007 年加入南亞區域合作聯盟」「印度與巴基斯坦長期對立，喀什米爾是爭議點」三項皆為事實來源所述；「南亞區域合作聯盟於 1967 年成立，有 10 國、總部在新德里」與事實不符，是唯一錯誤的選項，故答案為C。", "kp": "南亞區域合作聯盟與印巴對立", "type": "跨章綜合"}, {"q": 213, "lesson": "L3", "stem": "下列關於「西亞北非的地形」的敘述，何者錯誤？", "A": "西亞與北非的地形以高原為主，包括阿拉伯高原、安納托利亞高原、伊朗高原", "B": "山地環繞在高原邊緣", "C": "西亞與北非的地形以平原為主、沒有高原", "D": "美索不達米亞平原位在幼發拉底河與底格里斯河之間", "ans": "C", "expl": "「西亞與北非的地形以高原為主，包括阿拉伯高原、安納托利亞高原、伊朗高原」「山地環繞在高原邊緣」「美索不達米亞平原位在幼發拉底河與底格里斯河之間」三項皆為事實來源所述；「西亞與北非的地形以平原為主、沒有高原」與事實不符，是唯一錯誤的選項，故答案為C。", "kp": "西亞北非的地形", "type": "觀念陷阱"}, {"q": 230, "lesson": "L3", "stem": "【地圖判讀】小明看到課本一張與「白尼羅河與青尼羅河」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "尼羅河由黃尼羅河與黑尼羅河匯流", "B": "尼羅河由白尼羅河與青尼羅河匯流，注入阿拉伯海", "C": "尼羅河由白尼羅河與青尼羅河匯流，注入地中海", "D": "尼羅河只有一條源流、沒有支流匯合", "ans": "C", "expl": "尼羅河由白尼羅河與青尼羅河匯流，注入地中海。其餘選項與事實來源不符，故錯。", "kp": "白尼羅河與青尼羅河", "type": "地圖判讀"}, {"q": 235, "lesson": "L3", "stem": "下列關於「綠洲農業」的敘述，何者正確？", "A": "綠洲農業的代表作物是水稻，需要大量水分", "B": "綠洲農業的代表作物是小麥，只種在寒冷高山", "C": "西亞北非完全沒有綠洲農業", "D": "西亞與北非的綠洲農業以椰棗為代表作物，椰棗耐旱", "ans": "D", "expl": "西亞與北非的綠洲農業以椰棗為代表作物，椰棗耐旱。其餘選項與事實來源不符，故錯。", "kp": "綠洲農業", "type": "觀念陷阱"}, {"q": 248, "lesson": "L3", "stem": "【地圖判讀】小明看到課本一張與「尼羅河與兩河古文明」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "尼羅河流域的古埃及與兩河流域的美索不達米亞是世界古文明發源地", "B": "古埃及文明發源於兩河流域", "C": "美索不達米亞文明發源於尼羅河流域", "D": "尼羅河與兩河流域都不是古文明發源地", "ans": "A", "expl": "尼羅河流域（古埃及）、兩河流域（美索不達米亞）是世界古文明發源地，農業仰賴河水灌溉。其餘選項與事實來源不符，故錯。", "kp": "尼羅河與兩河古文明", "type": "地圖判讀"}, {"q": 251, "lesson": "L3", "stem": "【圖表判讀】小明看到課本一張與「伊斯蘭教的起源」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "伊斯蘭教於公元 6 世紀創立", "B": "伊斯蘭教於公元 7 世紀由穆罕默德在阿拉伯半島的麥加創立，後遷至麥地那", "C": "伊斯蘭教於公元 8 世紀創立", "D": "伊斯蘭教由耶穌在耶路撒冷創立", "ans": "B", "expl": "伊斯蘭教於公元 7 世紀由穆罕默德在阿拉伯半島的麥加創立。其餘選項與事實來源不符，故錯。", "kp": "伊斯蘭教的起源", "type": "圖表判讀"}, {"q": 260, "lesson": "L3", "stem": "【地圖判讀】小明看到課本一張與「伊斯蘭教五功」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "伊斯蘭教五功為念、禮、齋、課、朝", "B": "伊斯蘭教五功為念、禮、齋、課、朝，其中沒有朝覲", "C": "伊斯蘭教五功只有念、禮、齋三項", "D": "伊斯蘭教五功為拜佛、吃素、布施、禪坐、朝山", "ans": "A", "expl": "伊斯蘭教五功為念（唸清真言）、禮（每日五次禮拜）、齋（齋月白天禁食）、課（天課，濟貧）、朝（有生之年朝覲麥加一次）。其餘選項與事實來源不符，故錯。", "kp": "伊斯蘭教五功", "type": "地圖判讀"}, {"q": 281, "lesson": "L3", "stem": "【圖表判讀】小明看到課本一張與「伊斯蘭教向西向東擴張」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "伊斯蘭教向西只到阿拉伯半島、向東只到埃及", "B": "伊斯蘭教向西擴張到南美洲、向東擴張到北美洲", "C": "伊斯蘭教從未離開麥加", "D": "伊斯蘭教向西擴張到北非、伊比利半島，向東擴張到中亞、南亞", "ans": "D", "expl": "伊斯蘭教向西擴張到北非、伊比利半島，向東擴張到中亞、南亞。其餘選項與事實來源不符，故錯。", "kp": "伊斯蘭教向西向東擴張", "type": "圖表判讀"}, {"q": 294, "lesson": "L3", "stem": "下列關於「耶路撒冷」的敘述，何者錯誤？", "A": "耶路撒冷是猶太教、基督教、伊斯蘭教三大宗教的聖地", "B": "耶路撒冷只是伊斯蘭教的聖地，與猶太教、基督教無關", "C": "耶路撒冷的歸屬爭議至今未解", "D": "麥加、麥地那是伊斯蘭教兩大聖城", "ans": "B", "expl": "「耶路撒冷是猶太教、基督教、伊斯蘭教三大宗教的聖地」「耶路撒冷的歸屬爭議至今未解」「麥加、麥地那是伊斯蘭教兩大聖城」三項皆為事實來源所述；「耶路撒冷只是伊斯蘭教的聖地，與猶太教、基督教無關」與事實不符，是唯一錯誤的選項，故答案為B。", "kp": "耶路撒冷", "type": "觀念陷阱"}, {"q": 295, "lesson": "L3", "stem": "下列關於「三洲五海與蘇伊士運河」的敘述，何者正確？", "A": "西亞與北非位在亞、美、澳三洲之間，蘇伊士運河連接地中海與印度洋", "B": "西亞與北非位在亞、歐、非三洲之間，蘇伊士運河於 1869 年通航，連接地中海與紅海，是歐亞航運捷徑", "C": "蘇伊士運河於 1859 年通航、連接太平洋與大西洋", "D": "西亞與北非只靠一個海洋、沒有五海環繞", "ans": "B", "expl": "西亞與北非位在亞、歐、非三洲之間，蘇伊士運河於 1869 年通航，連接地中海與紅海。其餘選項與事實來源不符，故錯。", "kp": "三洲五海與蘇伊士運河", "type": "觀念陷阱"}, {"q": 299, "lesson": "L3", "stem": "【圖表判讀】小明看到課本一張與「撒哈拉沙漠與尼羅河」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "撒哈拉沙漠是世界最大的沙漠、不用加熱字，尼羅河注入阿拉伯海", "B": "尼羅河是世界第二長的河流、僅次於亞馬孫河", "C": "撒哈拉沙漠位在南美洲、尼羅河位在東南亞", "D": "撒哈拉沙漠是世界最大的熱沙漠，尼羅河是世界最長的河流，約 6,650 公里，由白尼羅河與青尼羅河匯流注入地中海", "ans": "D", "expl": "撒哈拉沙漠是世界最大的熱沙漠，尼羅河是世界最長的河流（約 6,650 公里）。其餘選項與事實來源不符，故錯。", "kp": "撒哈拉沙漠與尼羅河", "type": "圖表判讀"}, {"q": 312, "lesson": "L4", "stem": "下列關於「以色列建國」的敘述，何者錯誤？", "A": "1948 年 5 月 14 日以色列建國，隨即爆發第一次以阿戰爭", "B": "以色列於 1947 年建國", "C": "1947 年聯合國通過巴勒斯坦分治決議", "D": "耶路撒冷為三大宗教聖地，歸屬爭議至今未解", "ans": "B", "expl": "「1948 年 5 月 14 日以色列建國，隨即爆發第一次以阿戰爭」「1947 年聯合國通過巴勒斯坦分治決議」「耶路撒冷為三大宗教聖地，歸屬爭議至今未解」三項皆為事實來源所述；「以色列於 1947 年建國」與事實不符，是唯一錯誤的選項，故答案為B。", "kp": "以色列建國", "type": "觀念陷阱"}, {"q": 324, "lesson": "L4", "stem": "下列關於「庫德族的分布」的敘述，何者錯誤？", "A": "庫德族分布於土耳其、伊拉克、伊朗、敘利亞交界山區", "B": "庫德族只分布在土耳其一個國家", "C": "庫德族是西亞人數最多的無國家民族", "D": "庫德族爭取自治與建國", "ans": "B", "expl": "「庫德族分布於土耳其、伊拉克、伊朗、敘利亞交界山區」「庫德族是西亞人數最多的無國家民族」「庫德族爭取自治與建國」三項皆為事實來源所述；「庫德族只分布在土耳其一個國家」與事實不符，是唯一錯誤的選項，故答案為B。", "kp": "庫德族的分布", "type": "觀念陷阱"}, {"q": 338, "lesson": "L4", "stem": "【地圖判讀】小明看到課本一張與「OPEC 的總部與宗旨」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "OPEC 總部在維也納，以協調產量、穩定油價為宗旨", "B": "OPEC 總部在巴格達", "C": "OPEC 的宗旨是提高油價、讓油價無限上漲", "D": "OPEC 的宗旨是分配石油給歐盟國家", "ans": "A", "expl": "OPEC 總部在維也納（1965 年起），以協調產量、穩定油價為宗旨。其餘選項與事實來源不符，故錯。", "kp": "OPEC 的總部與宗旨", "type": "地圖判讀"}, {"q": 351, "lesson": "L4", "stem": "下列關於「殖民邊界的後遺症」的敘述，何者錯誤？", "A": "第一次世界大戰後鄂圖曼帝國瓦解，英法依賽克斯—皮科協定劃分勢力範圍，埋下族群與邊界爭議", "B": "殖民邊界未考慮族群分布", "C": "鄂圖曼帝國至今仍然存在、沒有瓦解", "D": "西亞北非的紛爭有宗教、族群與資源三股力量交織", "ans": "C", "expl": "「第一次世界大戰後鄂圖曼帝國瓦解，英法依賽克斯—皮科協定劃分勢力範圍，埋下族群與邊界爭議」「殖民邊界未考慮族群分布」「西亞北非的紛爭有宗教、族群與資源三股力量交織」三項皆為事實來源所述；「鄂圖曼帝國至今仍然存在、沒有瓦解」與事實不符，是唯一錯誤的選項，故答案為C。", "kp": "殖民邊界的後遺症", "type": "觀念陷阱"}, {"q": 359, "lesson": "L4", "stem": "【圖表判讀】小明看到課本一張與「非產油國的貧窮」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "西亞北非各國都同樣富裕、沒有貧富差距", "B": "埃及、約旦、葉門都是富裕的產油國", "C": "區域內貧富差距是因為產油國太少、不是石油分配問題", "D": "非產油國如埃及、約旦、葉門相對貧窮，區域內貧富差距大", "ans": "D", "expl": "非產油國（埃及、約旦、葉門）相對貧窮，區域內貧富差距大。其餘選項與事實來源不符，故錯。", "kp": "非產油國的貧窮", "type": "圖表判讀"}, {"q": 380, "lesson": "L4", "stem": "【地圖判讀】小明看到課本一張與「阿拉伯之春的起點」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "阿拉伯之春只發生在埃及", "B": "阿拉伯之春於 2011 年在埃及開始", "C": "阿拉伯之春於 2010 年底自突尼西亞開始，是民主抗爭浪潮", "D": "阿拉伯之春是 2010 年底自沙烏地阿拉伯開始的", "ans": "C", "expl": "阿拉伯之春於 2010 年底自突尼西亞開始。其餘選項與事實來源不符，故錯。", "kp": "阿拉伯之春的起點", "type": "地圖判讀"}, {"q": 385, "lesson": "L4", "stem": "下列關於「阿拉伯之春的結果」的敘述，何者正確？", "A": "阿拉伯之春後所有國家都完成民主化、沒有內戰", "B": "阿拉伯之春完全沒有造成任何政權更迭", "C": "阿拉伯之春只造成經濟成長、沒有政治影響", "D": "阿拉伯之春有的國家政權更迭，有的陷入長期內戰，民主化進程未竟", "ans": "D", "expl": "阿拉伯之春有的國家政權更迭，有的陷入長期內戰，民主化進程未竟。其餘選項與事實來源不符，故錯。", "kp": "阿拉伯之春的結果", "type": "觀念陷阱"}, {"q": 393, "lesson": "L4", "stem": "下列關於「都市化與移工的壓力」的敘述，何者錯誤？", "A": "海灣國家都市化完全沒有帶來任何壓力", "B": "海灣國家都市快速擴張，水資源與就業壓力加劇", "C": "石油經濟吸引大量外籍移工，占海灣國家人口相當比例", "D": "波斯灣產油國靠石油致富", "ans": "A", "expl": "「海灣國家都市快速擴張，水資源與就業壓力加劇」「石油經濟吸引大量外籍移工，占海灣國家人口相當比例」「波斯灣產油國靠石油致富」三項皆為事實來源所述；「海灣國家都市化完全沒有帶來任何壓力」與事實不符，是唯一錯誤的選項，故答案為A。", "kp": "都市化與移工的壓力", "type": "觀念陷阱"}, {"q": 401, "lesson": "L4", "stem": "【圖表判讀】小明看到課本一張與「石油組織與水資源」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "OPEC 於 2015 年成立、總部在巴格達，水資源在西亞北非完全沒有爭議", "B": "水比油更充足、西亞北非完全不缺水", "C": "OPEC 的宗旨是分配石油給歐盟國家", "D": "OPEC 於 1960 年在巴格達成立，宗旨是協調產量、穩定油價；西亞與北非水比油更稀缺，幼發拉底河、底格里斯河、約旦河與尼羅河都有水權爭議", "ans": "D", "expl": "OPEC 於 1960 年在巴格達成立，宗旨是協調產量、穩定油價；西亞北非水比油更稀缺。其餘選項與事實來源不符，故錯。", "kp": "石油組織與水資源", "type": "圖表判讀"}, {"q": 406, "lesson": "L4", "stem": "下列關於「石油財富與經濟轉型」的敘述，何者正確？", "A": "波斯灣產油國靠石油致富，但油價波動大、區域貧富差距大；杜拜發展金融、觀光、航空轉運推動經濟多元化", "B": "波斯灣產油國都很貧窮，杜拜只發展石油產業", "C": "西亞北非各國都同樣富裕、沒有貧富差距", "D": "油價從不波動、對區域經濟沒有影響", "ans": "A", "expl": "波斯灣產油國靠石油致富，但油價波動大、貧富差距大；杜拜發展金融、觀光、航空轉運推動經濟多元化。其餘選項與事實來源不符，故錯。", "kp": "石油財富與經濟轉型", "type": "觀念陷阱"}, {"q": 421, "lesson": "L5", "stem": "下列關於「吉力馬札羅山」的敘述，何者正確？", "A": "吉力馬札羅山海拔 5,895 公尺，位於肯亞境內", "B": "吉力馬札羅山海拔 5,895 公尺，是非洲最高峰，位於坦尚尼亞", "C": "吉力馬札羅山海拔 8,848.86 公尺，是世界最高峰", "D": "吉力馬札羅山位在北非", "ans": "B", "expl": "吉力馬札羅山海拔 5,895 公尺，是非洲最高峰，位於坦尚尼亞。其餘選項與事實來源不符，故錯。", "kp": "吉力馬札羅山", "type": "觀念陷阱"}, {"q": 426, "lesson": "L5", "stem": "下列關於「漠南非洲氣候帶對稱」的敘述，何者錯誤？", "A": "漠南非洲氣候帶以赤道為中心南北對稱", "B": "漠南非洲氣候帶是愈往南愈熱", "C": "赤道附近為熱帶雨林氣候，其外為熱帶莽原氣候", "D": "南北回歸線附近為熱帶沙漠氣候，南端為地中海型氣候", "ans": "B", "expl": "「漠南非洲氣候帶以赤道為中心南北對稱」「赤道附近為熱帶雨林氣候，其外為熱帶莽原氣候」「南北回歸線附近為熱帶沙漠氣候，南端為地中海型氣候」三項皆為事實來源所述；「漠南非洲氣候帶是愈往南愈熱」與事實不符，是唯一錯誤的選項，故答案為B。", "kp": "漠南非洲氣候帶對稱", "type": "觀念陷阱"}, {"q": 428, "lesson": "L5", "stem": "【地圖判讀】小明看到課本一張與「剛果盆地的熱帶雨林氣候」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "赤道附近的剛果盆地為熱帶雨林氣候", "B": "剛果盆地為熱帶沙漠氣候、終年乾燥", "C": "剛果盆地為地中海型氣候、夏乾冬雨", "D": "剛果盆地為寒帶氣候、終年寒冷", "ans": "A", "expl": "赤道附近的剛果盆地為熱帶雨林氣候。其餘選項與事實來源不符，故錯。", "kp": "剛果盆地的熱帶雨林氣候", "type": "地圖判讀"}, {"q": 447, "lesson": "L5", "stem": "下列關於「尼羅河的源頭」的敘述，何者錯誤？", "A": "尼羅河發源於撒哈拉沙漠", "B": "尼羅河發源於東非高原，維多利亞湖是白尼羅河源頭", "C": "尼羅河由白尼羅河與青尼羅河匯流，注入地中海", "D": "尼羅河是世界最長的河流，約 6,650 公里", "ans": "A", "expl": "「尼羅河發源於東非高原，維多利亞湖是白尼羅河源頭」「尼羅河由白尼羅河與青尼羅河匯流，注入地中海」「尼羅河是世界最長的河流，約 6,650 公里」三項皆為事實來源所述；「尼羅河發源於撒哈拉沙漠」與事實不符，是唯一錯誤的選項，故答案為A。", "kp": "尼羅河的源頭", "type": "觀念陷阱"}, {"q": 455, "lesson": "L5", "stem": "【圖表判讀】小明看到課本一張與「馬賽人游牧」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "馬賽人是定居農民、以種稻為生", "B": "東非馬賽人逐水草放牧牛群，牛是財富與地位的象徵", "C": "馬賽人以羊為財富象徵、牛完全不重要", "D": "馬賽人分布在西非沿海、不是東非", "ans": "B", "expl": "東非馬賽人逐水草放牧牛群，牛是財富與地位的象徵。其餘選項與事實來源不符，故錯。", "kp": "馬賽人游牧", "type": "圖表判讀"}, {"q": 459, "lesson": "L5", "stem": "下列關於「游耕」的敘述，何者錯誤？", "A": "游耕是固定在一塊田裡年年耕作、從不休耕", "B": "游耕是焚林開墾、輪耕休耕，在雨林與莽原區常見", "C": "游牧是馬賽人逐水草放牧牛群", "D": "採集與狩獵在雨林區常見", "ans": "A", "expl": "「游耕是焚林開墾、輪耕休耕，在雨林與莽原區常見」「游牧是馬賽人逐水草放牧牛群」「採集與狩獵在雨林區常見」三項皆為事實來源所述；「游耕是固定在一塊田裡年年耕作、從不休耕」與事實不符，是唯一錯誤的選項，故答案為A。", "kp": "游耕", "type": "觀念陷阱"}, {"q": 485, "lesson": "L5", "stem": "【圖表判讀】小明看到課本一張與「部落文化」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "漠南非洲完全沒有部落組織與口述傳統", "B": "漠南非洲的文化特色是文字典籍與石造宮殿", "C": "面具藝術是東南亞的文化特色、與漠南非洲無關", "D": "部落組織、口述傳統、音樂舞蹈、面具藝術是漠南非洲的文化特色", "ans": "D", "expl": "部落組織、口述傳統、音樂舞蹈、面具藝術是漠南非洲的文化特色。其餘選項與事實來源不符，故錯。", "kp": "部落文化", "type": "圖表判讀"}, {"q": 494, "lesson": "L5", "stem": "【地圖判讀】小明看到課本一張與「基督教傳入漠南非洲」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "基督教是漠南非洲的本土傳統宗教、不是外來宗教", "B": "基督教從未傳入漠南非洲", "C": "基督教隨歐洲殖民傳入漠南非洲，現為漠南非洲主要宗教之一", "D": "基督教是隨阿拉伯商隊傳入漠南非洲的", "ans": "C", "expl": "基督教隨歐洲殖民傳入漠南非洲，現為漠南非洲主要宗教之一。其餘選項與事實來源不符，故錯。", "kp": "基督教傳入漠南非洲", "type": "地圖判讀"}, {"q": 504, "lesson": "L5", "stem": "下列關於「漠南非洲氣候帶對稱」的敘述，何者錯誤？", "A": "漠南非洲氣候帶以赤道為中心南北對稱：赤道雨林、其外莽原、回歸線附近沙漠，南端為地中海型氣候", "B": "漠南非洲氣候帶是愈往南愈熱", "C": "赤道附近的剛果盆地為熱帶雨林氣候", "D": "南非開普敦一帶為地中海型氣候", "ans": "B", "expl": "「漠南非洲氣候帶以赤道為中心南北對稱：赤道雨林、其外莽原、回歸線附近沙漠，南端為地中海型氣候」「赤道附近的剛果盆地為熱帶雨林氣候」「南非開普敦一帶為地中海型氣候」三項皆為事實來源所述；「漠南非洲氣候帶是愈往南愈熱」與事實不符，是唯一錯誤的選項，故答案為B。", "kp": "漠南非洲氣候帶對稱", "type": "跨章綜合"}, {"q": 509, "lesson": "L5", "stem": "【圖表判讀】小明看到課本一張與「漠南非洲傳統生活」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "漠南非洲傳統產業只有定居農業、沒有游牧與游耕", "B": "漠南非洲傳統產業為游牧、游耕與採集狩獵，馬賽人以牛為財富象徵，莽原區主食為耐旱的小米、高粱", "C": "馬賽人以羊為財富象徵、牛完全不重要", "D": "小米、高粱是雨林區的主食、需要大量水分", "ans": "B", "expl": "漠南非洲傳統產業為游牧、游耕與採集狩獵，馬賽人以牛為財富象徵，莽原區主食為耐旱的小米、高粱。其餘選項與事實來源不符，故錯。", "kp": "漠南非洲傳統生活", "type": "圖表判讀"}, {"q": 517, "lesson": "L6", "stem": "下列關於「獨立後結構未改」的敘述，何者正確？", "A": "漠南非洲獨立後立刻擺脫單一出口、轉為多樣化經濟", "B": "漠南非洲獨立後經濟命脈完全不受國際市場影響", "C": "漠南非洲獨立前是多樣化經濟、獨立後才變單一出口", "D": "漠南非洲獨立後單一出口結構未改，經濟命脈受制於國際市場", "ans": "D", "expl": "漠南非洲獨立後單一出口結構未改，經濟命脈受制於國際市場。其餘選項與事實來源不符，故錯。", "kp": "獨立後結構未改", "type": "觀念陷阱"}, {"q": 521, "lesson": "L6", "stem": "【圖表判讀】小明看到課本一張與「出口價格波動」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "漠南非洲出口價格由生產國自己決定、完全不受國際市場影響", "B": "漠南非洲出口以農礦初級產品為主，價格由國際市場決定，波動大", "C": "漠南非洲出口價格穩定、從不波動", "D": "漠南非洲出口以工業製品為主、價格由本國決定", "ans": "B", "expl": "漠南非洲出口以農礦初級產品為主，價格由國際市場決定，波動大。其餘選項與事實來源不符，故錯。", "kp": "出口價格波動", "type": "圖表判讀"}, {"q": 534, "lesson": "L6", "stem": "下列關於「獨立後的政治紛擾」的敘述，何者錯誤？", "A": "漠南非洲獨立後族群衝突、內戰與政變頻仍", "B": "殖民邊界未考慮族群分布，是政治紛擾的遠因", "C": "貪腐與治理問題削弱發展", "D": "漠南非洲獨立後政治完全穩定、沒有任何衝突", "ans": "D", "expl": "「漠南非洲獨立後族群衝突、內戰與政變頻仍」「殖民邊界未考慮族群分布，是政治紛擾的遠因」「貪腐與治理問題削弱發展」三項皆為事實來源所述；「漠南非洲獨立後政治完全穩定、沒有任何衝突」與事實不符，是唯一錯誤的選項，故答案為D。", "kp": "獨立後的政治紛擾", "type": "觀念陷阱"}, {"q": 538, "lesson": "L6", "stem": "下列關於「貪腐與治理問題」的敘述，何者正確？", "A": "漠南非洲完全沒有貪腐與治理問題", "B": "貪腐與治理問題促進了漠南非洲的發展", "C": "貪腐與治理問題削弱漠南非洲的發展", "D": "漠南非洲的治理問題與發展完全無關", "ans": "C", "expl": "貪腐與治理問題削弱漠南非洲的發展。其餘選項與事實來源不符，故錯。", "kp": "貪腐與治理問題", "type": "觀念陷阱"}, {"q": 562, "lesson": "L6", "stem": "下列關於「觀光業」的敘述，何者正確？", "A": "漠南非洲完全沒有觀光資源", "B": "漠南非洲的觀光業以滑雪為主", "C": "觀光業是漠南非洲具潛力的外匯來源，以野生動物、生態旅遊為主", "D": "觀光業對漠南非洲的外匯完全沒有幫助", "ans": "C", "expl": "觀光業（野生動物、生態旅遊）是漠南非洲具潛力的外匯來源。其餘選項與事實來源不符，故錯。", "kp": "觀光業", "type": "觀念陷阱"}, {"q": 576, "lesson": "L6", "stem": "下列關於「公平貿易」的敘述，何者錯誤？", "A": "公平貿易制度以保證收購價向小農收購咖啡、可可、香蕉等，減少中間剝削，讓生產者獲得合理報酬", "B": "公平貿易是免費援助或慈善捐款", "C": "公平貿易的代表產品有咖啡、可可、香蕉", "D": "消費者購買公平貿易標章產品即為支持", "ans": "B", "expl": "「公平貿易制度以保證收購價向小農收購咖啡、可可、香蕉等，減少中間剝削，讓生產者獲得合理報酬」「公平貿易的代表產品有咖啡、可可、香蕉」「消費者購買公平貿易標章產品即為支持」三項皆為事實來源所述；「公平貿易是免費援助或慈善捐款」與事實不符，是唯一錯誤的選項，故答案為B。", "kp": "公平貿易", "type": "觀念陷阱"}, {"q": 584, "lesson": "L6", "stem": "【地圖判讀】小明看到課本一張與「非洲聯盟的成立」有關的地圖（或統計圖、氣候圖），想用圖上的線索判斷。下列敘述何者正確？", "A": "非洲聯盟於 1963 年成立", "B": "非洲聯盟取代的是東協、不是非洲統一組織", "C": "非洲聯盟於 2002 年成立，取代非洲統一組織（非洲統一組織於 1963 年成立）", "D": "非洲聯盟於 1985 年成立", "ans": "C", "expl": "非洲聯盟於 2002 年成立，取代非洲統一組織（1963 年成立）。其餘選項與事實來源不符，故錯。", "kp": "非洲聯盟的成立", "type": "地圖判讀"}, {"q": 591, "lesson": "L6", "stem": "下列關於「非洲聯盟的目標」的敘述，何者錯誤？", "A": "非洲聯盟推動政治經濟整合與和平維繫", "B": "非洲聯盟於 2002 年成立，總部在阿迪斯阿貝巴", "C": "非洲聯盟的目標是推動各國分裂、各自為政", "D": "非洲聯盟現有 55 個會員國", "ans": "C", "expl": "「非洲聯盟推動政治經濟整合與和平維繫」「非洲聯盟於 2002 年成立，總部在阿迪斯阿貝巴」「非洲聯盟現有 55 個會員國」三項皆為事實來源所述；「非洲聯盟的目標是推動各國分裂、各自為政」與事實不符，是唯一錯誤的選項，故答案為C。", "kp": "非洲聯盟的目標", "type": "觀念陷阱"}, {"q": 601, "lesson": "L6", "stem": "下列關於「殖民地式經濟」的敘述，何者正確？", "A": "殖民地式經濟是獨立後才形成的結構，與殖民歷史無關", "B": "殖民地式經濟是殖民時期定型的單一作物或單一礦產出口結構，獨立後未改，經濟命脈受制於國際市場", "C": "殖民地式經濟是多樣化出口的結構", "D": "漠南非洲獨立後立刻擺脫單一出口", "ans": "B", "expl": "殖民地式經濟是殖民時期定型的單一出口結構，獨立後未改。其餘選項與事實來源不符，故錯。", "kp": "殖民地式經濟", "type": "觀念陷阱"}, {"q": 609, "lesson": "L6", "stem": "下列關於「人口糧食與基礎建設」的敘述，何者錯誤？", "A": "漠南非洲人口成長快速，糧食生產追不上人口成長，乾旱與基礎建設落後加劇貧窮", "B": "薩赫勒地區的乾旱加劇饑荒", "C": "漠南非洲糧食生產遠遠超過人口成長、完全自給自足", "D": "交通、電力、供水等基礎建設落後，內陸國家出海困難", "ans": "C", "expl": "「漠南非洲人口成長快速，糧食生產追不上人口成長，乾旱與基礎建設落後加劇貧窮」「薩赫勒地區的乾旱加劇饑荒」「交通、電力、供水等基礎建設落後，內陸國家出海困難」三項皆為事實來源所述；「漠南非洲糧食生產遠遠超過人口成長、完全自給自足」與事實不符，是唯一錯誤的選項，故答案為C。", "kp": "人口糧食與基礎建設", "type": "跨章綜合"}];
+var qi = 0, score = 0, answered = false, wrong = [];
+var qarea = document.getElementById('qarea'), qfb = document.getElementById('qfb'),
+    qnext = document.getElementById('qnext'), qcount = document.getElementById('qcount'),
+    qbar = document.getElementById('qbar'), qresult = document.getElementById('qresult');
+var LESSON_NAME = {L1:'L1 東南亞', L2:'L2 南亞', L3:'L3 西亞與北非的自然環境與文化', L4:'L4 西亞與北非的動盪與展望', L5:'L5 漠南非洲的自然環境與傳統文化', L6:'L6 漠南非洲的發展與挑戰'};
+function renderQ(){
+  answered = false;
+  var q = QUIZ[qi];
+  qcount.textContent = '第 ' + (qi+1) + ' / ' + QUIZ.length + ' 題（題庫 Q' + q.q + '）';
+  qbar.style.width = (qi / QUIZ.length * 100) + '%';
+  qfb.className = 'feedback'; qfb.innerHTML = '';
+  qnext.style.display = 'none'; qresult.innerHTML = '';
+  var html = '<div class="qmeta"><span class="pill pill-lesson">' + LESSON_NAME[q.lesson] + '</span><span class="pill">題型：' + q.type + '</span><span class="pill">知識點：' + q.kp + '</span></div>';
+  html += '<p class="stem"></p><div class="opts">';
+  ['A','B','C','D'].forEach(function(L){
+    html += '<button type="button" class="opt" data-l="' + L + '"><span class="letter">' + L + '</span><span class="otext"></span></button>';
+  });
+  html += '</div>';
+  qarea.innerHTML = html;
+  qarea.querySelector('.stem').textContent = q.stem;
+  qarea.querySelectorAll('.opt').forEach(function(btn){
+    btn.querySelector('.otext').textContent = q[btn.getAttribute('data-l')];
+    btn.addEventListener('click', function(){ pick(btn, q); });
+  });
+}
+function pick(btn, q){
+  if (answered) return;
+  answered = true;
+  var chosen = btn.getAttribute('data-l');
+  var right = chosen === q.ans;
+  qarea.querySelectorAll('.opt').forEach(function(b){
+    b.disabled = true;
+    if (b.getAttribute('data-l') === q.ans) b.classList.add('opt-right');
+  });
+  if (right) { score++; } else { btn.classList.add('opt-wrong'); wrong.push(q); }
+  qfb.className = 'feedback fb-show ' + (right ? 'fb-ok' : 'fb-no');
+  qfb.innerHTML = '<p class="verdict">' + (right ? '答對了！' : '答錯了，正確答案是 ' + q.ans) + '</p><p></p><p class="small"></p>';
+  qfb.querySelectorAll('p')[1].textContent = '詳解：' + q.expl;
+  qfb.querySelectorAll('p')[2].textContent = '知識點：' + q.kp + '｜題型：' + q.type + '｜題庫編號 Q' + q.q;
+  qbar.style.width = ((qi+1) / QUIZ.length * 100) + '%';
+  qnext.textContent = (qi === QUIZ.length - 1) ? '看成績' : '下一題';
+  qnext.style.display = 'inline-flex';
+}
+qnext.addEventListener('click', function(){
+  if (qi < QUIZ.length - 1) { qi++; renderQ(); }
+  else {
+    qarea.innerHTML = ''; qfb.className = 'feedback'; qnext.style.display = 'none';
+    qcount.textContent = '測驗完成';
+    var html = '<p class="score-big">' + score + ' / ' + QUIZ.length + ' 分</p>';
+    if (wrong.length === 0) { html += '<p>全對！把這股手感帶進考場：先走一遍六站路徑，再逐題圈限定詞。</p>'; }
+    else {
+      html += '<p>錯題知識點（回對應站重讀故事與對比表）：</p><ul>';
+      wrong.forEach(function(q){ html += '<li>Q' + q.q + '（' + LESSON_NAME[q.lesson] + '）' + q.kp + '——正確答案 ' + q.ans + '</li>'; });
+      html += '</ul>';
+    }
+    qresult.innerHTML = html;
+  }
+});
+document.getElementById('qrestart').addEventListener('click', function(){
+  qi = 0; score = 0; wrong = []; renderQ();
+});
+renderQ();
+</script>
+</body>
+</html>
